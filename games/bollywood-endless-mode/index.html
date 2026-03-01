@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Endless Bollywood Emoji Challenge 🎬 | 100+ Random Puzzles | SmileyMeaning</title>
+
+    <meta name="description" content="Play the Ultimate Endless Bollywood Emoji Challenge! Test your movie knowledge with 100+ random emoji puzzles covering classic and modern Hindi cinema.">
+    <meta name="keywords" content="bollywood emoji game, guess the bollywood movie, endless bollywood quiz, hindi movie emoji challenge, play bollywood game online">
+    <meta name="author" content="SmileyMeaning">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://smileymeaning.com/games/bollywood-endless-mode/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Endless Bollywood Emoji Challenge 🎬">
+    <meta property="og:description" content="How many Hindi movie puzzles can you solve? Guess the Bollywood blockbusters in this infinite random emoji game!">
+    <meta property="og:url" content="https://smileymeaning.com/games/bollywood-endless-mode/">
+    <meta property="og:image" content="https://smileymeaning.com/assets/bollywood-endless-cover.png">
+    <meta property="og:site_name" content="SmileyMeaning">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Endless Bollywood Emoji Challenge 🎬">
+    <meta name="twitter:description" content="Can you beat the endless mode? Guess the Bollywood movies from just emojis! Play for free.">
+    <meta name="twitter:image" content="https://smileymeaning.com/assets/bollywood-endless-cover.png">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            /* Vibrant Bollywood Theme: Saffron Orange to Deep Magenta */
+            background: linear-gradient(135deg, #FF512F 0%, #DD2476 100%);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            cursor: pointer; 
+            user-select: none;
+            overflow: hidden;
+            box-sizing: border-box;
+            padding: 20px;
+        }
+
+        .back-link {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            text-decoration: none;
+            color: #fff;
+            background: rgba(0,0,0,0.25);
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 1rem;
+            z-index: 100;
+            transition: background 0.2s;
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        .back-link:hover { background: rgba(0,0,0,0.5); }
+
+        #progress {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 215, 0, 0.25);
+            border: 1px solid #ffd700;
+            color: #ffd700;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+        }
+
+        #category {
+            font-size: clamp(1.2rem, 3.5vw, 2.5rem);
+            color: #ffd700;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 60px;
+            margin-bottom: 10px;
+            font-weight: 900;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        #puzzle {
+            font-size: clamp(3rem, 10vw, 8rem); 
+            margin: 10px 0;
+            line-height: 1.3;
+            text-shadow: 0 0 30px rgba(255,255,255,0.4);
+            background: rgba(0,0,0,0.25);
+            padding: 20px 30px;
+            border-radius: 30px;
+            border: 3px solid rgba(255, 215, 0, 0.4); /* Gold Border */
+            max-width: 95vw; 
+            display: inline-block;
+            word-wrap: break-word; 
+            box-shadow: inset 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        #answer-container {
+            opacity: 0; 
+            transition: opacity 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 120px;
+            margin-top: 20px;
+        }
+
+        #answer {
+            font-size: clamp(2rem, 6vw, 4.5rem);
+            color: #a8ff78; /* Bright mint green for contrast */
+            font-weight: 900;
+            text-shadow: 3px 3px 5px rgba(0,0,0,0.6);
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        #explanation {
+            font-size: clamp(1rem, 2.5vw, 1.5rem);
+            color: #f1f2f6;
+            font-style: italic;
+            max-width: 90%;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+        }
+
+        .hint {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.2rem;
+            color: rgba(255,255,255,0.7);
+            font-weight: bold;
+            animation: pulse 2s infinite;
+            width: 100%;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.5);
+        }
+
+        #play-again {
+            display: none;
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 2rem;
+            background: linear-gradient(135deg, #ffd700, #ff8c00);
+            border: none;
+            border-radius: 40px;
+            color: #111;
+            font-weight: 900;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+            transition: transform 0.2s;
+            z-index: 10;
+        }
+        #play-again:hover { transform: scale(1.05); }
+
+        @keyframes pulse {
+            0% { opacity: 0.5; }
+            50% { opacity: 1; }
+            100% { opacity: 0.5; }
+        }
+
+        @media (max-width: 768px) {
+            #progress {
+                top: 70px;
+                right: auto;
+                left: 50%;
+                transform: translateX(-50%);
+                font-size: 1rem;
+                padding: 5px 15px;
+            }
+            #category { margin-top: 110px; } 
+            #puzzle { padding: 15px; } 
+        }
+    </style>
+</head>
+<body>
+
+    <a href="/games/" class="back-link">⬅️ Back to Games</a>
+
+    <div id="progress">Puzzle 1 of 20</div>
+    <div id="category">BOLLYWOOD</div>
+    <div id="puzzle">❓</div>
+    
+    <div id="answer-container">
+        <div id="answer"></div> 
+        <div id="explanation"></div>
+    </div>
+    
+    <button id="play-again">Roll New Game 🎲</button>
+    <div class="hint">(Tap anywhere to Reveal / Next)</div>
+
+    <script>
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        
+        function playPopSound() {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(600, audioCtx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(1200, audioCtx.currentTime + 0.1);
+            gain.gain.setValueAtTime(0.3, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.1);
+            osc.start();
+            osc.stop(audioCtx.currentTime + 0.1);
+        }
+
+        function playWinSound() {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            [440, 554, 659, 880].forEach((freq, i) => {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.frequency.value = freq;
+                osc.type = 'triangle';
+                gain.gain.setValueAtTime(0.2, audioCtx.currentTime + (i*0.1));
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 1.2);
+                osc.start(audioCtx.currentTime + (i*0.1));
+                osc.stop(audioCtx.currentTime + 1.2);
+            });
+        }
+
+        // --- BOLLYWOOD MASTER POOL (100 Unique Questions, No Overlaps) ---
+        const masterPool = [
+            // Classics & 90s (25)
+            { cat: "🎬 Bollywood", puzzle: "🪙 🛵 🔫", ans: "Sholay", note: "Coin Toss + Scooter + Gun" },
+            { cat: "🎬 Bollywood", puzzle: "🏀 🎸 🌟", ans: "Kuch Kuch Hota Hai", note: "Basketball + Guitar + Stars" },
+            { cat: "🎬 Bollywood", puzzle: "🚂 🗣️ 🏔️", ans: "Jab We Met", note: "Train + Talking (Geet) + Mountains" },
+            { cat: "🎬 Bollywood", puzzle: "🚁 👟 🇬🇧", ans: "Kabhi Khushi Kabhie Gham", note: "Helicopter + Shoes + UK" },
+            { cat: "🎬 Bollywood", puzzle: "🍷 💃 🕯️", ans: "Devdas", note: "Wine + Dancer + Candle" },
+            { cat: "🎬 Bollywood", puzzle: "🌉 📖 ❤️", ans: "Kal Ho Naa Ho", note: "Bridge + Blank Diary + Heart" },
+            { cat: "🎬 Bollywood", puzzle: "🧱 🏗️ 🪙", ans: "Deewaar", note: "Wall + Construction + Badge/Coin" },
+            { cat: "🎬 Bollywood", puzzle: "🩸 ⛪ 🕌", ans: "Amar Akbar Anthony", note: "Blood + Church + Mosque" },
+            { cat: "🎬 Bollywood", puzzle: "🕶️ ⌚ 👻", ans: "Mr. India", note: "Sunglasses + Watch + Invisible/Ghost" },
+            { cat: "🎬 Bollywood", puzzle: "☕ 💎 🔫", ans: "Andaz Apna Apna", note: "Teacup + Diamonds + Gun" },
+            { cat: "🎬 Bollywood", puzzle: "🎸 🎤 🥁", ans: "Rock On", note: "Guitar + Mic + Drums" },
+            { cat: "🎬 Bollywood", puzzle: "🚗 🏖️ 💇‍♂️", ans: "Dil Chahta Hai", note: "Car Trip + Beach + Haircut" },
+            { cat: "🎬 Bollywood", puzzle: "🎬 👻 🏸", ans: "Om Shanti Om", note: "Clapperboard + Ghost + Badminton" },
+            { cat: "🎬 Bollywood", puzzle: "🏰 👻 🕯️", ans: "Mahal", note: "Mansion + Ghost + Candle" },
+            { cat: "🎬 Bollywood", puzzle: "🇮🇳 🏜️ 🪖", ans: "Border", note: "India + Desert + Soldier Helmet" },
+            { cat: "🎬 Bollywood", puzzle: "🚂 🚰 🇵🇰", ans: "Gadar", note: "Train + Handpump + Pakistan" },
+            { cat: "🎬 Bollywood", puzzle: "🕶️ 🚬 🚔", ans: "Don", note: "Sunglasses + Cigarette + Police" },
+            { cat: "🎬 Bollywood", puzzle: "⛓️ 👮 🐎", ans: "Zanjeer", note: "Chain + Police + Horse" },
+            { cat: "🎬 Bollywood", puzzle: "🕊️ 👦 👧", ans: "Maine Pyar Kiya", note: "Pigeon + Boy + Girl" },
+            { cat: "🎬 Bollywood", puzzle: "🎶 🥁 💑", ans: "Hum Aapke Hain Koun", note: "Music + Drum (Dhol) + Couple" },
+            { cat: "🎬 Bollywood", puzzle: "🐅 🏞️ 👨‍👦", ans: "Karan Arjun", note: "Tiger + Rebirth/Village + Two Brothers" },
+            { cat: "🎬 Bollywood", puzzle: "🏹 💃 ⚔️", ans: "Jodhaa Akbar", note: "Bow & Arrow + Dancer + Swords" },
+            { cat: "🎬 Bollywood", puzzle: "🕌 🇺🇸 🤝", ans: "My Name is Khan", note: "Mosque + USA Flag + Handshake" },
+            { cat: "🎬 Bollywood", puzzle: "🧥 🌧️ 🎤", ans: "Aashiqui 2", note: "Jacket + Rain + Singer Mic" },
+            { cat: "🎬 Bollywood", puzzle: "🏔️ 🎒 📘", ans: "Yeh Jawaani Hai Deewani", note: "Snow Mountains + Backpack + Book" },
+
+            // Modern & Blockbusters (25)
+            { cat: "🎬 Bollywood", puzzle: "🚐 👵 💡", ans: "Swades", note: "RV Camper + Old Woman + Lightbulb" },
+            { cat: "🎬 Bollywood", puzzle: "🏑 🇮🇳 👩‍👩‍👧‍👧", ans: "Chak De! India", note: "Hockey Stick + India + Girls" },
+            { cat: "🎬 Bollywood", puzzle: "🫂 🏥 📻", ans: "Munna Bhai M.B.B.S.", note: "Hug (Jadoo Ki Jhappi) + Hospital + Radio" },
+            { cat: "🎬 Bollywood", puzzle: "👓 📞 🐟", ans: "Hera Pheri", note: "Glasses (Baburao) + Telephone + Fish" },
+            { cat: "🎬 Bollywood", puzzle: "🤰 💻 🚇", ans: "Kahaani", note: "Pregnant + Laptop + Metro" },
+            { cat: "🎬 Bollywood", puzzle: "👰 🗼 🎸", ans: "Queen", note: "Bride + Eiffel Tower + Guitar" },
+            { cat: "🎬 Bollywood", puzzle: "🎤 🎧 📝", ans: "Gully Boy", note: "Mic + Headphones + Notepad (Rap)" },
+            { cat: "🎬 Bollywood", puzzle: "🎨 🖍️ 👦", ans: "Taare Zameen Par", note: "Paint Palette + Crayons + Boy" },
+            { cat: "🎬 Bollywood", puzzle: "🩺 🥃 🏍️", ans: "Kabir Singh", note: "Stethoscope + Whiskey + Motorcycle" },
+            { cat: "🎬 Bollywood", puzzle: "🧑‍🦲 🚇 👩‍✈️", ans: "Jawan", note: "Bald Man + Metro + Female Soldiers" },
+            { cat: "🎬 Bollywood", puzzle: "🚁 ⛸️ 🇷🇺", ans: "Pathaan", note: "Helicopter + Ice Skates + Russia" },
+            { cat: "🎬 Bollywood", puzzle: "🪓 🩸 👨‍👦", ans: "Animal", note: "Axe + Blood + Father & Son" },
+            { cat: "🎬 Bollywood", puzzle: "🪵 🪓 🩴", ans: "Pushpa", note: "Wood (Sandalwood) + Axe + Sandal" },
+            { cat: "🎬 Bollywood", puzzle: "⛏️ 🪙 🚁", ans: "K.G.F", note: "Pickaxe + Gold Coin + Helicopter" },
+            { cat: "🎬 Bollywood", puzzle: "⚔️ 🐘 👑", ans: "Baahubali", note: "Swords + Elephant + Crown" },
+            { cat: "🎬 Bollywood", puzzle: "👑 🪞 🔥", ans: "Padmaavat", note: "Crown + Mirror + Fire (Jauhar)" },
+            { cat: "🎬 Bollywood", puzzle: "⚔️ 🛡️ 💃", ans: "Bajirao Mastani", note: "Swords + Shield + Dancer" },
+            { cat: "🎬 Bollywood", puzzle: "🪖 🦅 🇮🇳", ans: "Uri: The Surgical Strike", note: "Helmet + Eagle + India" },
+            { cat: "🎬 Bollywood", puzzle: "📜 👮 ⚖️", ans: "Article 15", note: "Scroll/Constitution + Cop + Scales" },
+            { cat: "🎬 Bollywood", puzzle: "🔢 👨‍🏫 🌧️", ans: "Super 30", note: "Numbers + Teacher + Rain" },
+            { cat: "🎬 Bollywood", puzzle: "👩‍⚖️ 🚫 ⚖️", ans: "Pink", note: "Female Lawyer + No Symbol + Scales" },
+            { cat: "🎬 Bollywood", puzzle: "🩸 👶 🏥", ans: "Vicky Donor", note: "Blood/Sperm + Baby + Hospital" },
+            { cat: "🎬 Bollywood", puzzle: "🚗 🚽 👴", ans: "Piku", note: "Car Trip + Toilet + Old Man" },
+            { cat: "🎬 Bollywood", puzzle: "✈️ 🔫 👩‍✈️", ans: "Neerja", note: "Airplane + Gun + Stewardess" },
+            { cat: "🎬 Bollywood", puzzle: "📰 💇‍♂️ 🚔", ans: "Sanju", note: "Newspaper + Haircuts + Police" },
+
+            // Rom-Coms & Drama (25)
+            { cat: "🎬 Bollywood", puzzle: "🧑‍🤝‍🧑 ✈️ 🇸🇬", ans: "Badrinath Ki Dulhania", note: "Couple + Airplane + Singapore" },
+            { cat: "🎬 Bollywood", puzzle: "🏫 👗 🇬🇧", ans: "Hindi Medium", note: "School + Dress + English Flag" },
+            { cat: "🎬 Bollywood", puzzle: "☕ 🇺🇸 📝", ans: "English Vinglish", note: "Coffee + USA + Notepad" },
+            { cat: "🎬 Bollywood", puzzle: "🛋️ 🌊 🚲", ans: "Dear Zindagi", note: "Therapy Couch + Waves + Bicycle" },
+            { cat: "🎬 Bollywood", puzzle: "👨‍👩‍👦‍👦 📸 🔧", ans: "Kapoor & Sons", note: "Family + Camera + Plumber/Wrench" },
+            { cat: "🎬 Bollywood", puzzle: "🤰 👵 🏥", ans: "Badhaai Ho", note: "Pregnant + Old Lady + Hospital" },
+            { cat: "🎬 Bollywood", puzzle: "👻 👗 ✂️", ans: "Stree", note: "Ghost + Dress + Tailor/Scissors" },
+            { cat: "🎬 Bollywood", puzzle: "🏀 🏥 💧", ans: "Chhichhore", note: "Basketball + Hospital + Water Drop" },
+            { cat: "🎬 Bollywood", puzzle: "🐅 🇮🇳 🇵🇰", ans: "Ek Tha Tiger", note: "Tiger + India + Pakistan" },
+            { cat: "🎬 Bollywood", puzzle: "🐅 🏥 🔫", ans: "Tiger Zinda Hai", note: "Tiger + Hospital + Gun" },
+            { cat: "🎬 Bollywood", puzzle: "🏍️ 💰 🚔", ans: "Dhoom", note: "Motorcycle + Money Bag + Police Car" },
+            { cat: "🎬 Bollywood", puzzle: "💎 🎭 🚆", ans: "Dhoom 2", note: "Diamond + Mask + Train" },
+            { cat: "🎬 Bollywood", puzzle: "🎪 🏍️ 🤡", ans: "Dhoom 3", note: "Circus + Motorcycle + Clown Mask" },
+            { cat: "🎬 Bollywood", puzzle: "🏢 🪂 🇩🇪", ans: "Don 2", note: "Building + Parachute + Germany" },
+            { cat: "🎬 Bollywood", puzzle: "🎲 🔫 💰", ans: "Ludo", note: "Dice + Gun + Money Bag" },
+            { cat: "🎬 Bollywood", puzzle: "🤰 💃 🇺🇸", ans: "Mimi", note: "Pregnant + Dancer + USA" },
+            { cat: "🎬 Bollywood", puzzle: "⚪ 🚗 💃", ans: "Gangubai Kathiawadi", note: "White Clothes + Car + Dancer" },
+            { cat: "🎬 Bollywood", puzzle: "🔥 🕉️ 🌌", ans: "Brahmastra", note: "Fire + Om (Astra) + Universe" },
+            { cat: "🎬 Bollywood", puzzle: "📼 📖 🚔", ans: "Drishyam 2", note: "Video Tape + Book + Police" },
+            { cat: "🎬 Bollywood", puzzle: "🏋️‍♂️ 📰 ☕", ans: "Rocky Aur Rani Kii Prem Kahaani", note: "Weightlifter + News Anchor + Coffee" },
+            { cat: "🎬 Bollywood", puzzle: "🏍️ ⚡ ⚖️", ans: "OMG (Oh My God!)", note: "Motorcycle + Lightning + Scales" },
+            { cat: "🎬 Bollywood", puzzle: "🕉️ 🏫 🧑‍⚖️", ans: "OMG 2", note: "Shiva + School + Judge" },
+            { cat: "🎬 Bollywood", puzzle: "🚽 👰 🚲", ans: "Toilet: Ek Prem Katha", note: "Toilet + Bride + Bicycle" },
+            { cat: "🎬 Bollywood", puzzle: "🩸 🚲 🏭", ans: "Padman", note: "Blood/Pad + Bicycle + Factory" },
+            { cat: "🎬 Bollywood", puzzle: "✈️ 🇰🇼 🇮🇳", ans: "Airlift", note: "Airplane + Kuwait + India" },
+
+            // Thrillers, Comedy & More (25)
+            { cat: "🎬 Bollywood", puzzle: "🔫 ⚓ ⚖️", ans: "Rustom", note: "Gun + Navy Anchor + Scales" },
+            { cat: "🎬 Bollywood", puzzle: "👶 🕵️‍♂️ 🏜️", ans: "Baby", note: "Baby + Spy + Desert" },
+            { cat: "🎬 Bollywood", puzzle: "📄 🕵️ 💼", ans: "Special 26", note: "Fake Document + Detective + Briefcase" },
+            { cat: "🎬 Bollywood", puzzle: "💣 📞 👮", ans: "A Wednesday!", note: "Bomb + Phone + Cop" },
+            { cat: "🎬 Bollywood", puzzle: "👨‍🦲 👦 🐵", ans: "Paa", note: "Bald + Boy + Monkey (Auro)" },
+            { cat: "🎬 Bollywood", puzzle: "🕶️ 👨‍🦯 ❄️", ans: "Black", note: "Sunglasses + Blind Man + Snow" },
+            { cat: "🎬 Bollywood", puzzle: "🛏️ 🎩 📻", ans: "Guzaarish", note: "Bed + Magician Hat + Radio" },
+            { cat: "🎬 Bollywood", puzzle: "📸 👕 🎂", ans: "Wake Up Sid", note: "Camera + T-shirt + Birthday Cake" },
+            { cat: "🎬 Bollywood", puzzle: "🎪 👰 🍞", ans: "Band Baaja Baaraat", note: "Wedding Tent + Bride + Bread (Pakoda)" },
+            { cat: "🎬 Bollywood", puzzle: "🍃 🎨 🔫", ans: "Lootera", note: "Leaf + Paintbrush + Gun" },
+            { cat: "🎬 Bollywood", puzzle: "🎸 💉 🌾", ans: "Udta Punjab", note: "Guitar + Syringe + Farm/Wheat" },
+            { cat: "🎬 Bollywood", puzzle: "❄️ 💀 🔫", ans: "Haider", note: "Snow + Skull + Gun" },
+            { cat: "🎬 Bollywood", puzzle: "🛣️ 🚚 ⛰️", ans: "Highway", note: "Highway + Truck + Mountains" },
+            { cat: "🎬 Bollywood", puzzle: "🎸 🐦 🎤", ans: "Rockstar", note: "Guitar + Bird (Jordan) + Mic" },
+            { cat: "🎬 Bollywood", puzzle: "🎭 🇫🇷 📖", ans: "Tamasha", note: "Mask + France + Book" },
+            { cat: "🎬 Bollywood", puzzle: "💎 💩 🚗", ans: "Delhi Belly", note: "Diamonds + Poop + Car" },
+            { cat: "🎬 Bollywood", puzzle: "🛌 🐎 🎫", ans: "Fukrey", note: "Bed/Dreams + Horse + Lottery Ticket" },
+            { cat: "🎬 Bollywood", puzzle: "🧟 🚬 🏖️", ans: "Go Goa Gone", note: "Zombie + Smoke + Beach" },
+            { cat: "🎬 Bollywood", puzzle: "🧅 🔫 🐴", ans: "Welcome", note: "Onions + Gun + Fake Horse" },
+            { cat: "🎬 Bollywood", puzzle: "🎭 🏃‍♂️ 🇬🇧", ans: "Bhagam Bhag", note: "Theater + Running + UK" },
+            { cat: "🎬 Bollywood", puzzle: "🤐 🚤 👞", ans: "Chup Chup Ke", note: "Zip Mouth + Boat + Shoes" },
+            { cat: "🎬 Bollywood", puzzle: "🚗 🦯 🏠", ans: "Golmaal", note: "Car + Blind Stick + House" },
+            { cat: "🎬 Bollywood", puzzle: "✈️ 💰 🌳", ans: "Dhamaal", note: "Airplane + Money Bag + Big Tree (W)" },
+            { cat: "🎬 Bollywood", puzzle: "🎈 💀 💧", ans: "Masaan", note: "Balloon + Skull + Ganges Water" },
+            { cat: "🎬 Bollywood", puzzle: "⛰️ 🪖 ❤️", ans: "Shershaah", note: "Mountain (Kargil) + Helmet + Heart" }
+        ];
+
+        // --- GAME SETTINGS ---
+        const QUESTIONS_PER_ROUND = 20; 
+        let currentSession = [];
+        let currentIndex = 0;
+        let state = 0; 
+
+        const progressEl = document.getElementById('progress');
+        const catEl = document.getElementById('category');
+        const puzEl = document.getElementById('puzzle');
+        const ansContainer = document.getElementById('answer-container');
+        const ansEl = document.getElementById('answer');
+        const expEl = document.getElementById('explanation');
+        const hintEl = document.querySelector('.hint');
+        const playAgainBtn = document.getElementById('play-again');
+
+        // Shuffles the master array and picks the first 20
+        function generateNewRound() {
+            let shuffled = [...masterPool];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            currentSession = shuffled.slice(0, QUESTIONS_PER_ROUND);
+            currentIndex = 0;
+            state = 0;
+            
+            // Reset UI
+            progressEl.style.display = "block";
+            hintEl.style.display = "block";
+            playAgainBtn.style.display = "none";
+            catEl.style.color = "#ffd700";
+            
+            updateScreen();
+        }
+
+        function updateScreen() {
+            if (currentIndex >= currentSession.length) {
+                progressEl.style.display = "none";
+                catEl.innerText = "BLOCKBUSTER HIT!";
+                catEl.style.color = "#a8ff78";
+                puzEl.innerText = "🏆🎉";
+                ansEl.innerText = "You crushed it!";
+                expEl.innerText = "";
+                ansContainer.style.opacity = 1;
+                hintEl.style.display = "none";
+                playAgainBtn.style.display = "inline-block";
+                
+                if (typeof confetti === 'function') {
+                    confetti({ particleCount: 200, spread: 100, origin: { y: 0.6 } }); 
+                }
+                playWinSound(); 
+                return;
+            }
+
+            const q = currentSession[currentIndex];
+            progressEl.innerText = `Scene ${currentIndex + 1} of ${QUESTIONS_PER_ROUND}`;
+            catEl.innerText = q.cat;
+            puzEl.innerText = q.puzzle;
+            
+            if (state === 0) {
+                ansContainer.style.opacity = 0; 
+                ansEl.innerText = ""; 
+                expEl.innerText = "";
+            } else {
+                ansEl.innerText = q.ans;
+                expEl.innerText = "(" + q.note + ")";
+                ansContainer.style.opacity = 1; 
+                playPopSound(); 
+            }
+        }
+
+        // Handle Screen Taps
+        document.body.addEventListener('click', (e) => {
+            if(e.target.id === 'play-again' || e.target.className === 'back-link') return;
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            if (currentIndex >= currentSession.length) return;
+
+            if (state === 0) {
+                state = 1; 
+                updateScreen();
+            } else {
+                state = 0; 
+                currentIndex++;
+                updateScreen();
+            }
+        });
+
+        // Handle Roll New Game Button
+        playAgainBtn.addEventListener('click', () => {
+            generateNewRound();
+        });
+
+        // Initialize first game
+        generateNewRound();
+    </script>
+</body>
+</html>
