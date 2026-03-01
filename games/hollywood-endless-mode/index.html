@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Endless Hollywood Emoji Challenge 🍿 | 100+ Puzzles | SmileyMeaning</title>
+
+    <meta name="description" content="Play the Ultimate Endless Hollywood Emoji Challenge! Test your cinema knowledge with 100+ random emoji puzzles covering action, sci-fi, horror, and classic movies.">
+    <meta name="keywords" content="hollywood emoji game, guess the movie, endless movie quiz, cinema emoji challenge, play hollywood game online, pop culture trivia">
+    <meta name="author" content="SmileyMeaning">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://smileymeaning.com/games/hollywood-endless-mode/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Endless Hollywood Emoji Challenge 🍿">
+    <meta property="og:description" content="How many movie puzzles can you solve? Guess the Hollywood blockbusters in this infinite random emoji game!">
+    <meta property="og:url" content="https://smileymeaning.com/games/hollywood-endless-mode/">
+    <meta property="og:image" content="https://smileymeaning.com/assets/hollywood-endless-cover.png">
+    <meta property="og:site_name" content="SmileyMeaning">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Endless Hollywood Emoji Challenge 🍿">
+    <meta name="twitter:description" content="Can you beat the endless mode? Guess the Hollywood movies from just emojis! Play for free.">
+    <meta name="twitter:image" content="https://smileymeaning.com/assets/hollywood-endless-cover.png">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        body {
+            margin: 0;
+            /* Classic Hollywood/Oscars Theme: Deep Red to Black */
+            background: radial-gradient(circle at center, #3a0000 0%, #000000 100%);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            cursor: pointer; 
+            user-select: none;
+            overflow: hidden;
+            box-sizing: border-box;
+            padding: 20px;
+        }
+
+        .back-link {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            text-decoration: none;
+            color: #fff;
+            background: rgba(255,255,255,0.15);
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 1rem;
+            z-index: 100;
+            transition: background 0.2s;
+            border: 1px solid rgba(212, 175, 55, 0.4);
+        }
+        .back-link:hover { background: rgba(212, 175, 55, 0.3); }
+
+        #progress {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(212, 175, 55, 0.15);
+            border: 1px solid #d4af37;
+            color: #d4af37;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            z-index: 100;
+        }
+
+        #category {
+            font-size: clamp(1.2rem, 3.5vw, 2.5rem);
+            color: #d4af37; /* Hollywood Gold */
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            margin-top: 60px;
+            margin-bottom: 10px;
+            font-weight: 900;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+        }
+
+        #puzzle {
+            font-size: clamp(3rem, 10vw, 8rem); 
+            margin: 10px 0;
+            line-height: 1.3;
+            text-shadow: 0 0 40px rgba(212, 175, 55, 0.3);
+            background: rgba(0,0,0,0.6);
+            padding: 20px 30px;
+            border-radius: 30px;
+            border: 3px solid rgba(212, 175, 55, 0.5); /* Gold Border */
+            max-width: 95vw; 
+            display: inline-block;
+            word-wrap: break-word; 
+            box-shadow: inset 0 0 30px rgba(0,0,0,0.8);
+        }
+
+        #answer-container {
+            opacity: 0; 
+            transition: opacity 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 120px;
+            margin-top: 20px;
+        }
+
+        #answer {
+            font-size: clamp(2rem, 6vw, 4.5rem);
+            color: #f5f6fa; /* Crisp white for visibility */
+            font-weight: 900;
+            text-shadow: 0 0 10px #d4af37, 3px 3px 5px #000;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        #explanation {
+            font-size: clamp(1rem, 2.5vw, 1.5rem);
+            color: #dcdde1;
+            font-style: italic;
+            max-width: 90%;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+        }
+
+        .hint {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 1.2rem;
+            color: rgba(212, 175, 55, 0.7);
+            font-weight: bold;
+            animation: pulse 2s infinite;
+            width: 100%;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+        }
+
+        #play-again {
+            display: none;
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 2rem;
+            background: linear-gradient(135deg, #d4af37, #f1c40f);
+            border: none;
+            border-radius: 40px;
+            color: #111;
+            font-weight: 900;
+            cursor: pointer;
+            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.4);
+            transition: transform 0.2s;
+            z-index: 10;
+        }
+        #play-again:hover { transform: scale(1.05); }
+
+        @keyframes pulse {
+            0% { opacity: 0.4; }
+            50% { opacity: 1; }
+            100% { opacity: 0.4; }
+        }
+
+        @media (max-width: 768px) {
+            #progress {
+                top: 70px;
+                right: auto;
+                left: 50%;
+                transform: translateX(-50%);
+                font-size: 1rem;
+                padding: 5px 15px;
+            }
+            #category { margin-top: 110px; } 
+            #puzzle { padding: 15px; } 
+        }
+    </style>
+</head>
+<body>
+
+    <a href="/games/" class="back-link">⬅️ Back to Games</a>
+
+    <div id="progress">Puzzle 1 of 20</div>
+    <div id="category">HOLLYWOOD</div>
+    <div id="puzzle">❓</div>
+    
+    <div id="answer-container">
+        <div id="answer"></div> 
+        <div id="explanation"></div>
+    </div>
+    
+    <button id="play-again">Roll New Game 🎲</button>
+    <div class="hint">(Tap anywhere to Reveal / Next)</div>
+
+    <script>
+        const audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        
+        function playPopSound() {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(600, audioCtx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(1200, audioCtx.currentTime + 0.1);
+            gain.gain.setValueAtTime(0.3, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.1);
+            osc.start();
+            osc.stop(audioCtx.currentTime + 0.1);
+        }
+
+        function playWinSound() {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            [440, 554, 659, 880].forEach((freq, i) => {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.frequency.value = freq;
+                osc.type = 'triangle';
+                gain.gain.setValueAtTime(0.2, audioCtx.currentTime + (i*0.1));
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 1.2);
+                osc.start(audioCtx.currentTime + (i*0.1));
+                osc.stop(audioCtx.currentTime + 1.2);
+            });
+        }
+
+        // --- HOLLYWOOD MASTER POOL (100 Unique Questions, No Overlaps) ---
+        const masterPool = [
+            // Action & Adventure (20)
+            { cat: "🎬 Movie", puzzle: "🥊 🥩 🏃‍♂️", ans: "Rocky", note: "Boxing Glove + Meat + Running" },
+            { cat: "🎬 Movie", puzzle: "🚗 🕰️ ⚡", ans: "Back to the Future", note: "Car + Clock + Lightning" },
+            { cat: "🎬 Movie", puzzle: "🦍 🏢 ✈️", ans: "King Kong", note: "Gorilla + Skyscraper + Airplanes" },
+            { cat: "🎬 Movie", puzzle: "🤠 🐍 🏺", ans: "Indiana Jones", note: "Cowboy Hat + Snake + Ancient Artifact" },
+            { cat: "🎬 Movie", puzzle: "🏹 👧 🔥", ans: "The Hunger Games", note: "Bow & Arrow + Girl + Fire" },
+            { cat: "🎬 Movie", puzzle: "🗡️ 🛡️ 🏟️", ans: "Gladiator", note: "Sword + Shield + Colosseum" },
+            { cat: "🎬 Movie", puzzle: "🦍 🌍 🐴", ans: "Planet of the Apes", note: "Ape + Planet Earth + Horse" },
+            { cat: "🎬 Movie", puzzle: "👽 👾 🔫 🕶️", ans: "Men in Black", note: "Alien + Monster + Gun + Sunglasses" },
+            { cat: "🎬 Movie", puzzle: "🍫 🏃‍♂️ 🍤", ans: "Forrest Gump", note: "Chocolates + Running + Shrimp" },
+            { cat: "🎬 Movie", puzzle: "✈️ 🏝️ 🏐", ans: "Cast Away", note: "Airplane + Desert Island + Volleyball" },
+            { cat: "🎬 Movie", puzzle: "👨‍🚀 🥔 🔴", ans: "The Martian", note: "Astronaut + Potato + Red Planet" },
+            { cat: "🎬 Movie", puzzle: "👩‍🚀 👽 🥚", ans: "Alien", note: "Female Astronaut + Extraterrestrial + Egg" },
+            { cat: "🎬 Movie", puzzle: "🧙‍♂️ 🦁 🚪", ans: "The Chronicles of Narnia", note: "Magic + Lion + Wardrobe/Door" },
+            { cat: "🎬 Movie", puzzle: "🧛‍♂️ 🐺 🩸 🌑", ans: "Twilight", note: "Vampire + Wolf + Blood + Full Moon" },
+            { cat: "🎬 Movie", puzzle: "🎈 🏠 👴", ans: "Up", note: "Balloons + House + Old Man" },
+            { cat: "🎬 Movie", puzzle: "🔪 🚿 🩸", ans: "Psycho", note: "Knife + Shower + Blood" },
+            { cat: "🎬 Movie", puzzle: "❄️ 👸 ⛄", ans: "Frozen", note: "Snow + Princess + Snowman" },
+            { cat: "🎬 Movie", puzzle: "🧜‍♀️ 🦀 🍴", ans: "The Little Mermaid", note: "Mermaid + Crab + Fork (Dinglehopper)" },
+            { cat: "🎬 Movie", puzzle: "🐼 🥋 🍜", ans: "Kung Fu Panda", note: "Panda + Martial Arts Uniform + Noodles" },
+            { cat: "🎬 Movie", puzzle: "🐟 🔍 🌊", ans: "Finding Nemo", note: "Fish + Magnifying Glass + Ocean Wave" },
+
+            // Sci-Fi, Superheroes & Animation (30)
+            { cat: "🎬 Movie", puzzle: "🧸 🤠 🚀", ans: "Toy Story", note: "Teddy Bear (Toy) + Cowboy + Spaceship" },
+            { cat: "🎬 Movie", puzzle: "👹 🧅 🐴", ans: "Shrek", note: "Ogre + Onion Layers + Donkey" },
+            { cat: "🎬 Movie", puzzle: "🧞‍♂️ 🐒 🐅", ans: "Aladdin", note: "Genie + Monkey + Tiger" },
+            { cat: "🎬 Movie", puzzle: "👸 👠 🎃", ans: "Cinderella", note: "Princess + Glass Slipper + Pumpkin" },
+            { cat: "🎬 Movie", puzzle: "👹 🌹 🕰️", ans: "Beauty and the Beast", note: "Monster (Beast) + Rose + Clock" },
+            { cat: "🎬 Movie", puzzle: "🦁 🦓 🦒 🦛", ans: "Madagascar", note: "Lion + Zebra + Giraffe + Hippo" },
+            { cat: "🎬 Movie", puzzle: "🚗 ⚡ 🏆", ans: "Cars", note: "Car + Lightning + Trophy" },
+            { cat: "🎬 Movie", puzzle: "👨‍👩‍👧‍👦 🦸‍♂️ 🦸‍♀️ ❄️", ans: "The Incredibles", note: "Family + Superheroes + Ice Power" },
+            { cat: "🎬 Movie", puzzle: "👽 🔵 🌲 🐉", ans: "Avatar", note: "Alien + Blue Color + Forest + Dragon" },
+            { cat: "🎬 Movie", puzzle: "👻 🚫 🔫", ans: "Ghostbusters", note: "Ghost + No Symbol + Ray Gun" },
+            { cat: "🎬 Movie", puzzle: "🤖 🕶️ 🏍️", ans: "The Terminator", note: "Robot + Sunglasses + Motorcycle" },
+            { cat: "🎬 Movie", puzzle: "🦈 🏊‍♀️ 🩸", ans: "Jaws", note: "Shark + Swimmer + Blood" },
+            { cat: "🎬 Movie", puzzle: "👦 🏠 😱 🪤", ans: "Home Alone", note: "Boy + House + Screaming + Trap" },
+            { cat: "🎬 Movie", puzzle: "🐒 🌴 👦", ans: "Tarzan", note: "Monkey + Jungle Tree + Boy" },
+            { cat: "🎬 Movie", puzzle: "🐈‍⬛ 🐾 🦸‍♂️", ans: "Black Panther", note: "Black Cat + Paws + Superhero" },
+            { cat: "🎬 Movie", puzzle: "👨 ⚙️ 🔴", ans: "Iron Man", note: "Man + Gears + Red Color" },
+            { cat: "🎬 Movie", puzzle: "⚡ 🔨 👱‍♂️", ans: "Thor", note: "Lightning + Hammer + Blonde Man" },
+            { cat: "🎬 Movie", puzzle: "🟢 😡 💪", ans: "The Hulk", note: "Green Color + Angry Face + Muscles" },
+            { cat: "🎬 Movie", puzzle: "🛡️ 🇺🇸 👨", ans: "Captain America", note: "Shield + USA Flag + Man" },
+            { cat: "🎬 Movie", puzzle: "🦸‍♀️ 🛡️ ⚔️", ans: "Wonder Woman", note: "Superhero Woman + Shield + Swords" },
+            { cat: "🎬 Movie", puzzle: "🦸‍♂️ 🔴 🔵", ans: "Superman", note: "Superhero Man + Red Color + Blue Color" },
+            { cat: "🎬 Movie", puzzle: "⚡ 🏃‍♂️ 🔴", ans: "The Flash", note: "Lightning + Running Man + Red Color" },
+            { cat: "🎬 Movie", puzzle: "🤡 🃏 🏙️", ans: "Joker", note: "Clown + Playing Card + Gotham City" },
+            { cat: "🎬 Movie", puzzle: "🌊 🔱 👨", ans: "Aquaman", note: "Ocean + Trident + Man" },
+            { cat: "🎬 Movie", puzzle: "🐜 👨 🔍", ans: "Ant-Man", note: "Ant + Man + Shrinking Glass" },
+            { cat: "🎬 Movie", puzzle: "👨‍⚕️ 🌀 🕰️", ans: "Doctor Strange", note: "Doctor + Magic Portal + Time Clock" },
+            { cat: "🎬 Movie", puzzle: "🦝 🌳 🔫", ans: "Guardians of the Galaxy", note: "Raccoon + Tree (Groot) + Gun" },
+            { cat: "🎬 Movie", puzzle: "⚔️ ⭐ 🌌", ans: "Star Wars", note: "Swords (Lightsabers) + Star + Galaxy" },
+            { cat: "🎬 Movie", puzzle: "🖖 👽 🚀", ans: "Star Trek", note: "Vulcan Salute + Alien + Spaceship" },
+            { cat: "🎬 Movie", puzzle: "👨‍💼 💼 🔫", ans: "James Bond / 007", note: "Man in Suit + Briefcase + Gun" },
+
+            // Classics, Drama & Thrillers (50)
+            { cat: "🎬 Movie", puzzle: "🚗 💨 😡", ans: "Fast & Furious", note: "Car + Smoke/Speed + Angry" },
+            { cat: "🎬 Movie", puzzle: "🕵️‍♂️ 🔍 🎻", ans: "Sherlock Holmes", note: "Detective + Magnifying Glass + Violin" },
+            { cat: "🎬 Movie", puzzle: "👧 🌪️ 👠 🦁", ans: "The Wizard of Oz", note: "Girl + Tornado + Ruby Slippers + Lion" },
+            { cat: "🎬 Movie", puzzle: "☂️ 👜 🥄", ans: "Mary Poppins", note: "Umbrella + Magical Bag + Spoon (of sugar)" },
+            { cat: "🎬 Movie", puzzle: "🎶 ⛰️ 🏃‍♀️", ans: "The Sound of Music", note: "Music Notes + Mountains + Running Woman" },
+            { cat: "🎬 Movie", puzzle: "💃 🕺 🌃 🌟", ans: "La La Land", note: "Dancers + City Night + Stars" },
+            { cat: "🎬 Movie", puzzle: "🎪 🐘 🪶", ans: "Dumbo", note: "Circus Tent + Elephant + Magic Feather" },
+            { cat: "🎬 Movie", puzzle: "🐶 🍝 🐶", ans: "Lady and the Tramp", note: "Dog + Spaghetti + Dog" },
+            { cat: "🎬 Movie", puzzle: "🐕 🐾 1️⃣0️⃣1️⃣", ans: "101 Dalmatians", note: "Dog + Paws + 101" },
+            { cat: "🎬 Movie", puzzle: "🦌 🐰 🦨", ans: "Bambi", note: "Deer + Rabbit + Skunk" },
+            { cat: "🎬 Movie", puzzle: "🦊 🐰 🚔", ans: "Zootopia", note: "Fox + Rabbit + Police Car" },
+            { cat: "🎬 Movie", puzzle: "🐛 🦋 🐜", ans: "A Bug's Life", note: "Caterpillar + Butterfly + Ant" },
+            { cat: "🎬 Movie", puzzle: "💀 🎸 🌼", ans: "Coco", note: "Skeleton + Guitar + Marigold Flowers" },
+            { cat: "🎬 Movie", puzzle: "🧠 😡 😢 🤢", ans: "Inside Out", note: "Brain + Anger + Sadness + Disgust" },
+            { cat: "🎬 Movie", puzzle: "🤖 🗑️ 🌱", ans: "WALL-E", note: "Robot + Trash + Small Plant" },
+            { cat: "🎬 Movie", puzzle: "🐉 👦 ⚔️", ans: "How to Train Your Dragon", note: "Dragon + Boy + Sword" },
+            { cat: "🎬 Movie", puzzle: "🦇 🧛‍♂️ 🏨", ans: "Hotel Transylvania", note: "Bat + Vampire + Hotel" },
+            { cat: "🎬 Movie", puzzle: "🐷 🕷️ 🕸️", ans: "Charlotte's Web", note: "Pig + Spider + Web" },
+            { cat: "🎬 Movie", puzzle: "🐦 😠 🐷", ans: "The Angry Birds Movie", note: "Bird + Angry Face + Pig" },
+            { cat: "🎬 Movie", puzzle: "🎮 🔨 🧱", ans: "Wreck-It Ralph", note: "Video Game + Hammer + Bricks" },
+            { cat: "🎬 Movie", puzzle: "🟨 🍌 👓", ans: "Minions", note: "Yellow Square + Banana + Goggles" },
+            { cat: "🎬 Movie", puzzle: "🐧 💃 🧊", ans: "Happy Feet", note: "Penguin + Dancing + Ice" },
+            { cat: "🎬 Movie", puzzle: "🗡️ 🩸 👰", ans: "Kill Bill", note: "Katana Sword + Blood + Bride" },
+            { cat: "🎬 Movie", puzzle: "🥋 👦 🚗", ans: "The Karate Kid", note: "Martial Arts + Boy + Car (Wax on)" },
+            { cat: "🎬 Movie", puzzle: "🪓 🚪 😱", ans: "The Shining", note: "Axe + Broken Door + Screaming Face" },
+            { cat: "🎬 Movie", puzzle: "👧 📞 😱 🔪", ans: "Scream", note: "Girl + Phone Call + Mask + Knife" },
+            { cat: "🎬 Movie", puzzle: "🩸 🧛‍♂️ 🦇", ans: "Dracula", note: "Blood + Vampire + Bat" },
+            { cat: "🎬 Movie", puzzle: "🧟‍♂️ 🧠 🔫", ans: "Dawn of the Dead", note: "Zombie + Brains + Gun" },
+            { cat: "🎬 Movie", puzzle: "📼 📺 👧 👻", ans: "The Ring", note: "VHS Tape + TV + Girl + Ghost" },
+            { cat: "🎬 Movie", puzzle: "🛸 🌽 👽", ans: "Signs", note: "UFO + Cornfield Crop Circles + Alien" },
+            { cat: "🎬 Movie", puzzle: "🤫 🔇 👹", ans: "A Quiet Place", note: "Shushing Face + Muted Sound + Monster" },
+            { cat: "🎬 Movie", puzzle: "🚪 👧 👁️ 👹", ans: "Monsters, Inc.", note: "Door + Little Girl + One Eye + Monster" },
+            { cat: "🎬 Movie", puzzle: "🏢 🛗 🔫", ans: "Die Hard", note: "Nakatomi Plaza + Elevator Shaft + Gun" },
+            { cat: "🎬 Movie", puzzle: "🚁 🌴 🔫", ans: "Predator", note: "Helicopter + Jungle + Machine Gun" },
+            { cat: "🎬 Movie", puzzle: "🕰️ 🔁 🐿️", ans: "Groundhog Day", note: "Clock + Repeat Arrow + Groundhog" },
+            { cat: "🎬 Movie", puzzle: "🤠 🌵 🐴", ans: "The Good, the Bad and the Ugly", note: "Cowboy + Cactus/Desert + Horse" },
+            { cat: "🎬 Movie", puzzle: "🩸 🤵 🍊", ans: "The Godfather", note: "Blood + Don in Tuxedo + Oranges" },
+            { cat: "🎬 Movie", puzzle: "👦 🐅 🛶", ans: "Life of Pi", note: "Boy + Bengal Tiger + Lifeboat" },
+            { cat: "🎬 Movie", puzzle: "👨‍✈️ 🛩️ 🕶️", ans: "Top Gun", note: "Pilot + Fighter Jet + Aviator Sunglasses" },
+            { cat: "🎬 Movie", puzzle: "👦 ✂️ 👐", ans: "Edward Scissorhands", note: "Boy + Scissors + Hands" },
+            { cat: "🎬 Movie", puzzle: "👽 🤖 🚗", ans: "Transformers", note: "Alien + Robot + Car" },
+            { cat: "🎬 Movie", puzzle: "👨‍🦲 🚘 🎸", ans: "Mad Max: Fury Road", note: "Bald War Boy + Car + Flaming Guitar" },
+            { cat: "🎬 Movie", puzzle: "🎩 🐇 ☕", ans: "Alice in Wonderland", note: "Mad Hatter + White Rabbit + Tea Party" },
+            { cat: "🎬 Movie", puzzle: "👨‍🔬 🔬 🪰", ans: "The Fly", note: "Scientist + Microscope + Fly" },
+            { cat: "🎬 Movie", puzzle: "🐢 🥷 🍕", ans: "Teenage Mutant Ninja Turtles", note: "Turtle + Ninja + Pizza" },
+            { cat: "🎬 Movie", puzzle: "🎸 🏫 👦", ans: "School of Rock", note: "Guitar + School + Boy" },
+            { cat: "🎬 Movie", puzzle: "💇‍♀️ 👗 👠", ans: "The Devil Wears Prada", note: "Makeover/Hair + Dress + High Heels" },
+            { cat: "🎬 Movie", puzzle: "🕶️ 🔫 🐶", ans: "John Wick", note: "Suit/Sunglasses + Gun + Puppy" },
+            { cat: "🎬 Movie", puzzle: "👯‍♀️ 🎤 🏆", ans: "Pitch Perfect", note: "Girls + Acapella Mic + Trophy" },
+            { cat: "🎬 Movie", puzzle: "🎤 🎸 👑", ans: "Bohemian Rhapsody", note: "Microphone + Guitar + Crown (Queen)" }
+        ];
+
+        // --- GAME SETTINGS ---
+        const QUESTIONS_PER_ROUND = 20; 
+        let currentSession = [];
+        let currentIndex = 0;
+        let state = 0; 
+
+        const progressEl = document.getElementById('progress');
+        const catEl = document.getElementById('category');
+        const puzEl = document.getElementById('puzzle');
+        const ansContainer = document.getElementById('answer-container');
+        const ansEl = document.getElementById('answer');
+        const expEl = document.getElementById('explanation');
+        const hintEl = document.querySelector('.hint');
+        const playAgainBtn = document.getElementById('play-again');
+
+        // Shuffles the master array and picks the first 20
+        function generateNewRound() {
+            let shuffled = [...masterPool];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            currentSession = shuffled.slice(0, QUESTIONS_PER_ROUND);
+            currentIndex = 0;
+            state = 0;
+            
+            // Reset UI
+            progressEl.style.display = "block";
+            hintEl.style.display = "block";
+            playAgainBtn.style.display = "none";
+            catEl.style.color = "#d4af37";
+            
+            updateScreen();
+        }
+
+        function updateScreen() {
+            if (currentIndex >= currentSession.length) {
+                progressEl.style.display = "none";
+                catEl.innerText = "OSCAR WINNER!";
+                catEl.style.color = "#a8ff78";
+                puzEl.innerText = "🏆🎉";
+                ansEl.innerText = "You crushed it!";
+                expEl.innerText = "";
+                ansContainer.style.opacity = 1;
+                hintEl.style.display = "none";
+                playAgainBtn.style.display = "inline-block";
+                
+                if (typeof confetti === 'function') {
+                    confetti({ particleCount: 200, spread: 100, origin: { y: 0.6 }, colors: ['#d4af37', '#ffffff'] }); 
+                }
+                playWinSound(); 
+                return;
+            }
+
+            const q = currentSession[currentIndex];
+            progressEl.innerText = `Scene ${currentIndex + 1} of ${QUESTIONS_PER_ROUND}`;
+            catEl.innerText = q.cat;
+            puzEl.innerText = q.puzzle;
+            
+            if (state === 0) {
+                ansContainer.style.opacity = 0; 
+                ansEl.innerText = ""; 
+                expEl.innerText = "";
+            } else {
+                ansEl.innerText = q.ans;
+                expEl.innerText = "(" + q.note + ")";
+                ansContainer.style.opacity = 1; 
+                playPopSound(); 
+            }
+        }
+
+        // Handle Screen Taps
+        document.body.addEventListener('click', (e) => {
+            if(e.target.id === 'play-again' || e.target.className === 'back-link') return;
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            if (currentIndex >= currentSession.length) return;
+
+            if (state === 0) {
+                state = 1; 
+                updateScreen();
+            } else {
+                state = 0; 
+                currentIndex++;
+                updateScreen();
+            }
+        });
+
+        // Handle Roll New Game Button
+        playAgainBtn.addEventListener('click', () => {
+            generateNewRound();
+        });
+
+        // Initialize first game
+        generateNewRound();
+    </script>
+</body>
+</html>
