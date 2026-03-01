@@ -100,15 +100,32 @@
             word-wrap: break-word; 
         }
 
+        /* Container to group answer and explanation */
+        #answer-container {
+            opacity: 0; 
+            transition: opacity 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 120px;
+            margin-top: 20px;
+        }
+
         #answer {
             font-size: clamp(2rem, 6vw, 4rem);
             color: #a8ff78; 
             font-weight: bold;
-            opacity: 0; 
-            transition: opacity 0.2s ease;
-            min-height: 80px;
-            margin-top: 20px;
             text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+            margin-bottom: 5px;
+        }
+
+        /* Styling for the new explanation text */
+        #explanation {
+            font-size: clamp(1rem, 2.5vw, 1.5rem);
+            color: #dcdde1;
+            font-style: italic;
+            max-width: 90%;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
         }
 
         .hint {
@@ -167,7 +184,11 @@
     <div id="progress">Puzzle 1 of 20</div>
     <div id="category">TOPIC</div>
     <div id="puzzle">❓</div>
-    <div id="answer"></div> 
+    
+    <div id="answer-container">
+        <div id="answer"></div> 
+        <div id="explanation"></div>
+    </div>
     
     <button id="play-again">Roll New Game 🎲</button>
     <div class="hint">(Tap anywhere to Reveal / Next)</div>
@@ -206,118 +227,117 @@
             });
         }
 
-        // --- MASTER POOL (100 Unique Questions) ---
+        // --- MASTER POOL (100 Unique Questions with Explanations) ---
         const masterPool = [
             // Movies (20)
-            { cat: "🎬 Movie", puzzle: "🎈 ➕ 🏠 ➕ 👴", ans: "Up" },
-            { cat: "🎬 Movie", puzzle: "🤠 ➕ 🚀 ➕ 🧸", ans: "Toy Story" },
-            { cat: "🎬 Movie", puzzle: "🐼 ➕ 🥋", ans: "Kung Fu Panda" },
-            { cat: "🎬 Movie", puzzle: "🔍 ➕ 🐠", ans: "Finding Nemo" },
-            { cat: "🎬 Movie", puzzle: "🔵 ➕ 👽 ➕ 🌲", ans: "Avatar" },
-            { cat: "🎬 Movie", puzzle: "🦈 ➕ 🏊‍♀️ ➕ 🩸", ans: "Jaws" },
-            { cat: "🎬 Movie", puzzle: "👦 ➕ 🏠 ➕ 😱", ans: "Home Alone" },
-            { cat: "🎬 Movie", puzzle: "🧞‍♂️ ➕ 🐒 ➕ 🐅", ans: "Aladdin" },
-            { cat: "🎬 Movie", puzzle: "👻 ➕ 🚫 ➕ 🔫", ans: "Ghostbusters" },
-            { cat: "🎬 Movie", puzzle: "🤖 ➕ 🕶️ ➕ 🏍️", ans: "The Terminator" },
-            { cat: "🎬 Movie", puzzle: "🐒 ➕ 🌴 ➕ 👦", ans: "Tarzan" },
-            { cat: "🎬 Movie", puzzle: "👸 ➕ 👠 ➕ 🎃", ans: "Cinderella" },
-            { cat: "🎬 Movie", puzzle: "🐈‍⬛ ➕ 🐾 ➕ 🦸‍♂️", ans: "Black Panther" },
-            { cat: "🎬 Movie", puzzle: "👨 ➕ ⚙️ ➕ 🔴", ans: "Iron Man" },
-            { cat: "🎬 Movie", puzzle: "⚡ ➕ 🔨 ➕ 👱‍♂️", ans: "Thor" },
-            { cat: "🎬 Movie", puzzle: "🟢 ➕ 😡 ➕ 💪", ans: "The Hulk" },
-            { cat: "🎬 Movie", puzzle: "🛡️ ➕ 🇺🇸 ➕ 👨", ans: "Captain America" },
-            { cat: "🎬 Movie", puzzle: "🦸‍♀️ ➕ 🛡️ ➕ ⚔️", ans: "Wonder Woman" },
-            { cat: "🎬 Movie", puzzle: "🦸‍♂️ ➕ 🔴 ➕ 🔵", ans: "Superman" },
-            { cat: "🎬 Movie", puzzle: "⚡ ➕ 🏃‍♂️ ➕ 🔴", ans: "The Flash" },
+            { cat: "🎬 Movie", puzzle: "🎈 ➕ 🏠 ➕ 👴", ans: "Up", note: "Balloons + House + Old Man" },
+            { cat: "🎬 Movie", puzzle: "🤠 ➕ 🚀 ➕ 🧸", ans: "Toy Story", note: "Cowboy + Spaceman + Toy Bear" },
+            { cat: "🎬 Movie", puzzle: "🐼 ➕ 🥋", ans: "Kung Fu Panda", note: "Panda + Martial Arts" },
+            { cat: "🎬 Movie", puzzle: "🔍 ➕ 🐠", ans: "Finding Nemo", note: "Magnifying Glass (Finding) + Fish" },
+            { cat: "🎬 Movie", puzzle: "🔵 ➕ 👽 ➕ 🌲", ans: "Avatar", note: "Blue Color + Alien + Forest" },
+            { cat: "🎬 Movie", puzzle: "🦈 ➕ 🏊‍♀️ ➕ 🩸", ans: "Jaws", note: "Shark + Swimmer + Blood" },
+            { cat: "🎬 Movie", puzzle: "👦 ➕ 🏠 ➕ 😱", ans: "Home Alone", note: "Boy + House + Screaming Face" },
+            { cat: "🎬 Movie", puzzle: "🧞‍♂️ ➕ 🐒 ➕ 🐅", ans: "Aladdin", note: "Genie + Monkey + Tiger" },
+            { cat: "🎬 Movie", puzzle: "👻 ➕ 🚫 ➕ 🔫", ans: "Ghostbusters", note: "Ghost + No Symbol + Ray Gun" },
+            { cat: "🎬 Movie", puzzle: "🤖 ➕ 🕶️ ➕ 🏍️", ans: "The Terminator", note: "Robot + Sunglasses + Motorcycle" },
+            { cat: "🎬 Movie", puzzle: "🐒 ➕ 🌴 ➕ 👦", ans: "Tarzan", note: "Monkey + Palm Tree + Jungle Boy" },
+            { cat: "🎬 Movie", puzzle: "👸 ➕ 👠 ➕ 🎃", ans: "Cinderella", note: "Princess + Glass Slipper + Pumpkin" },
+            { cat: "🎬 Movie", puzzle: "🐈‍⬛ ➕ 🐾 ➕ 🦸‍♂️", ans: "Black Panther", note: "Black Cat + Paws + Superhero" },
+            { cat: "🎬 Movie", puzzle: "👨 ➕ ⚙️ ➕ 🔴", ans: "Iron Man", note: "Man + Metal Gears + Red Color" },
+            { cat: "🎬 Movie", puzzle: "⚡ ➕ 🔨 ➕ 👱‍♂️", ans: "Thor", note: "Lightning + Hammer + Blonde Man" },
+            { cat: "🎬 Movie", puzzle: "🟢 ➕ 😡 ➕ 💪", ans: "The Hulk", note: "Green Color + Angry Face + Muscle" },
+            { cat: "🎬 Movie", puzzle: "🛡️ ➕ 🇺🇸 ➕ 👨", ans: "Captain America", note: "Shield + USA Flag + Man" },
+            { cat: "🎬 Movie", puzzle: "🦸‍♀️ ➕ 🛡️ ➕ ⚔️", ans: "Wonder Woman", note: "Superhero Woman + Shield + Swords" },
+            { cat: "🎬 Movie", puzzle: "🦸‍♂️ ➕ 🔴 ➕ 🔵", ans: "Superman", note: "Superhero Man + Red + Blue" },
+            { cat: "🎬 Movie", puzzle: "⚡ ➕ 🏃‍♂️ ➕ 🔴", ans: "The Flash", note: "Lightning + Running Man + Red Color" },
 
             // Countries (20)
-            { cat: "🏳️ Country", puzzle: "🦅 ➕ 🗽", ans: "USA" },
-            { cat: "🏳️ Country", puzzle: "🦘 ➕ 🌏", ans: "Australia" },
-            { cat: "🏳️ Country", puzzle: "☕ ➕ 👑", ans: "UK" },
-            { cat: "🏳️ Country", puzzle: "🍁 ➕ 🏒", ans: "Canada" },
-            { cat: "🏳️ Country", puzzle: "⚽ ➕ 💃", ans: "Brazil" },
-            { cat: "🏳️ Country", puzzle: "🍕 ➕ 🍝", ans: "Italy" },
-            { cat: "🏳️ Country", puzzle: "🌮 ➕ 🌵", ans: "Mexico" },
-            { cat: "🏳️ Country", puzzle: "🏜️ ➕ 🐪", ans: "Egypt" },
-            { cat: "🏳️ Country", puzzle: "🗼 ➕ 🥐", ans: "France" },
-            { cat: "🏳️ Country", puzzle: "🥻 ➕ 🐅", ans: "India" },
-            { cat: "🏳️ Country", puzzle: "🍺 ➕ 🥨", ans: "Germany" },
-            { cat: "🏳️ Country", puzzle: "🦁 ➕ 🇿🇦", ans: "South Africa" },
-            { cat: "🏳️ Country", puzzle: "🥩 ➕ 🇦🇷 ➕ ⚽", ans: "Argentina" },
-            { cat: "🏳️ Country", puzzle: "🐂 ➕ 💃 ➕ 🇪🇸", ans: "Spain" },
-            { cat: "🏳️ Country", puzzle: "🏛️ ➕ 🏺 ➕ 🇬🇷", ans: "Greece" },
-            { cat: "🏳️ Country", puzzle: "🎵 ➕ 🇰🇷 ➕ 🍜", ans: "South Korea" },
-            { cat: "🏳️ Country", puzzle: "🐻 ➕ 🇷🇺 ➕ 🥶", ans: "Russia" },
-            { cat: "🏳️ Country", puzzle: "🛋️ ➕ 🇸🇪 ➕ 🧆", ans: "Sweden" },
-            { cat: "🏳️ Country", puzzle: "🏔️ ➕ 🇳🇴 ➕ ⛴️", ans: "Norway" },
-            { cat: "🏳️ Country", puzzle: "🦙 ➕ ⛰️ ➕ 🇵🇪", ans: "Peru" },
+            { cat: "🏳️ Country", puzzle: "🦅 ➕ 🗽", ans: "USA", note: "Bald Eagle + Statue of Liberty" },
+            { cat: "🏳️ Country", puzzle: "🦘 ➕ 🌏", ans: "Australia", note: "Kangaroo + Oceania Globe" },
+            { cat: "🏳️ Country", puzzle: "☕ ➕ 👑", ans: "UK", note: "Tea + Crown" },
+            { cat: "🏳️ Country", puzzle: "🍁 ➕ 🏒", ans: "Canada", note: "Maple Leaf + Ice Hockey" },
+            { cat: "🏳️ Country", puzzle: "⚽ ➕ 💃", ans: "Brazil", note: "Football + Samba Dancer" },
+            { cat: "🏳️ Country", puzzle: "🍕 ➕ 🍝", ans: "Italy", note: "Pizza + Spaghetti" },
+            { cat: "🏳️ Country", puzzle: "🌮 ➕ 🌵", ans: "Mexico", note: "Taco + Cactus" },
+            { cat: "🏳️ Country", puzzle: "🏜️ ➕ 🐪", ans: "Egypt", note: "Desert + Camel" },
+            { cat: "🏳️ Country", puzzle: "🗼 ➕ 🥐", ans: "France", note: "Eiffel Tower + Croissant" },
+            { cat: "🏳️ Country", puzzle: "🥻 ➕ 🐅", ans: "India", note: "Sari + Bengal Tiger" },
+            { cat: "🏳️ Country", puzzle: "🍺 ➕ 🥨", ans: "Germany", note: "Beer + Pretzel" },
+            { cat: "🏳️ Country", puzzle: "🦁 ➕ 🇿🇦", ans: "South Africa", note: "Lion + South Africa Flag" },
+            { cat: "🏳️ Country", puzzle: "🥩 ➕ 🇦🇷 ➕ ⚽", ans: "Argentina", note: "Steak + Argentina Flag + Soccer" },
+            { cat: "🏳️ Country", puzzle: "🐂 ➕ 💃 ➕ 🇪🇸", ans: "Spain", note: "Bull + Flamenco Dancer + Spain Flag" },
+            { cat: "🏳️ Country", puzzle: "🏛️ ➕ 🏺 ➕ 🇬🇷", ans: "Greece", note: "Ancient Temple + Vase + Greece Flag" },
+            { cat: "🏳️ Country", puzzle: "🎵 ➕ 🇰🇷 ➕ 🍜", ans: "South Korea", note: "K-Pop Music + South Korea Flag + Ramen" },
+            { cat: "🏳️ Country", puzzle: "🐻 ➕ 🇷🇺 ➕ 🥶", ans: "Russia", note: "Bear + Russia Flag + Cold Face" },
+            { cat: "🏳️ Country", puzzle: "🛋️ ➕ 🇸🇪 ➕ 🧆", ans: "Sweden", note: "Flatpack Furniture + Sweden Flag + Meatballs" },
+            { cat: "🏳️ Country", puzzle: "🏔️ ➕ 🇳🇴 ➕ ⛴️", ans: "Norway", note: "Mountains + Norway Flag + Ferry" },
+            { cat: "🏳️ Country", puzzle: "🦙 ➕ ⛰️ ➕ 🇵🇪", ans: "Peru", note: "Llama + Andes Mountains + Peru Flag" },
 
             // Brands (20)
-            { cat: "🏢 Brand", puzzle: "🍎 ➕ 📱", ans: "Apple" },
-            { cat: "🏢 Brand", puzzle: "🔍 ➕ 🌐", ans: "Google" },
-            { cat: "🏢 Brand", puzzle: "✔️ ➕ 👟", ans: "Nike" },
-            { cat: "🏢 Brand", puzzle: "🍔 ➕ 🍟", ans: "McDonald's" },
-            { cat: "🏢 Brand", puzzle: "☕ ➕ 🧜‍♀️", ans: "Starbucks" },
-            { cat: "🏢 Brand", puzzle: "🥤 ➕ 🔴", ans: "Coca-Cola" },
-            { cat: "🏢 Brand", puzzle: "📦 ➕ 😃", ans: "Amazon" },
-            { cat: "🏢 Brand", puzzle: "🚗 ➕ ⚡", ans: "Tesla" },
-            { cat: "🏢 Brand", puzzle: "▶️ ➕ 📺", ans: "YouTube" },
-            { cat: "🏢 Brand", puzzle: "🎮 ➕ ❌ ➕ 🟢", ans: "Xbox" },
-            { cat: "🏢 Brand", puzzle: "🎵 ➕ 🟢", ans: "Spotify" },
-            { cat: "🏢 Brand", puzzle: "🏰 ➕ 🐭", ans: "Disney" },
-            { cat: "🏢 Brand", puzzle: "🥤 ➕ 🔵 ➕ 🔴", ans: "Pepsi" },
-            { cat: "🏢 Brand", puzzle: "👟 ➕ ⛰️ ➕ ⛰️", ans: "Adidas" },
-            { cat: "🏢 Brand", puzzle: "👑 ➕ 🍔", ans: "Burger King" },
-            { cat: "🏢 Brand", puzzle: "🚗 ➕ 🔵 ➕ ⚪", ans: "BMW" },
-            { cat: "🏢 Brand", puzzle: "📱 ➕ 🇰🇷 ➕ 🔵", ans: "Samsung" },
-            { cat: "🏢 Brand", puzzle: "💳 ➕ 🔵 ➕ 🟡", ans: "Visa" },
-            { cat: "🏢 Brand", puzzle: "📸 ➕ 👻 ➕ 🟡", ans: "Snapchat" },
-            { cat: "🏢 Brand", puzzle: "🐦 ➕ 💬 ➕ 🔵", ans: "Twitter / X" },
+            { cat: "🏢 Brand", puzzle: "🍎 ➕ 📱", ans: "Apple", note: "Apple + Smartphone" },
+            { cat: "🏢 Brand", puzzle: "🔍 ➕ 🌐", ans: "Google", note: "Search Glass + Globe" },
+            { cat: "🏢 Brand", puzzle: "✔️ ➕ 👟", ans: "Nike", note: "Checkmark (Swoosh) + Sneaker" },
+            { cat: "🏢 Brand", puzzle: "🍔 ➕ 🍟", ans: "McDonald's", note: "Burger + Fries" },
+            { cat: "🏢 Brand", puzzle: "☕ ➕ 🧜‍♀️", ans: "Starbucks", note: "Coffee + Mermaid" },
+            { cat: "🏢 Brand", puzzle: "🥤 ➕ 🔴", ans: "Coca-Cola", note: "Soda Cup + Red Circle" },
+            { cat: "🏢 Brand", puzzle: "📦 ➕ 😃", ans: "Amazon", note: "Cardboard Box + Smile" },
+            { cat: "🏢 Brand", puzzle: "🚗 ➕ ⚡", ans: "Tesla", note: "Car + Electric Power" },
+            { cat: "🏢 Brand", puzzle: "▶️ ➕ 📺", ans: "YouTube", note: "Play Button + Screen" },
+            { cat: "🏢 Brand", puzzle: "🎮 ➕ ❌ ➕ 🟢", ans: "Xbox", note: "Controller + X + Green Color" },
+            { cat: "🏢 Brand", puzzle: "🎵 ➕ 🟢", ans: "Spotify", note: "Music Note + Green Circle" },
+            { cat: "🏢 Brand", puzzle: "🏰 ➕ 🐭", ans: "Disney", note: "Castle + Mouse" },
+            { cat: "🏢 Brand", puzzle: "🥤 ➕ 🔵 ➕ 🔴", ans: "Pepsi", note: "Soda + Blue Color + Red Color" },
+            { cat: "🏢 Brand", puzzle: "👟 ➕ ⛰️ ➕ ⛰️", ans: "Adidas", note: "Sneaker + Mountains (Three Stripes)" },
+            { cat: "🏢 Brand", puzzle: "👑 ➕ 🍔", ans: "Burger King", note: "Crown + Burger" },
+            { cat: "🏢 Brand", puzzle: "🚗 ➕ 🔵 ➕ ⚪", ans: "BMW", note: "Car + Blue Color + White Color" },
+            { cat: "🏢 Brand", puzzle: "📱 ➕ 🇰🇷 ➕ 🔵", ans: "Samsung", note: "Smartphone + South Korea + Blue Color" },
+            { cat: "🏢 Brand", puzzle: "💳 ➕ 🔵 ➕ 🟡", ans: "Visa", note: "Credit Card + Blue Color + Yellow Color" },
+            { cat: "🏢 Brand", puzzle: "📸 ➕ 👻 ➕ 🟡", ans: "Snapchat", note: "Camera + Ghost + Yellow Color" },
+            { cat: "🏢 Brand", puzzle: "🐦 ➕ 💬 ➕ 🔵", ans: "Twitter / X", note: "Bird + Chat + Blue Color" },
 
             // Foods (20)
-            { cat: "🍔 Food", puzzle: "🔥 ➕ 🌭", ans: "Hot Dog" },
-            { cat: "🍔 Food", puzzle: "🍞 ➕ 🥩 ➕ 🧀", ans: "Cheeseburger" },
-            { cat: "🍔 Food", puzzle: "🥔 ➕ 🍟", ans: "French Fries" },
-            { cat: "🍔 Food", puzzle: "🥚 ➕ 🥓", ans: "Bacon & Eggs" },
-            { cat: "🍔 Food", puzzle: "🧊 ➕ 🍦", ans: "Ice Cream" },
-            { cat: "🍔 Food", puzzle: "🌽 ➕ 💥", ans: "Popcorn" },
-            { cat: "🍔 Food", puzzle: "🥞 ➕ 🍁", ans: "Pancakes" },
-            { cat: "🍔 Food", puzzle: "🍣 ➕ 🍚", ans: "Sushi" },
-            { cat: "🍔 Food", puzzle: "🍅 ➕ 🧀 ➕ 🍞", ans: "Pizza" },
-            { cat: "🍔 Food", puzzle: "🍎 ➕ 🥧", ans: "Apple Pie" },
-            { cat: "🍔 Food", puzzle: "🌮 ➕ 🧀 ➕ 🥩", ans: "Taco" },
-            { cat: "🍔 Food", puzzle: "🌯 ➕ 🫘 ➕ 🍚", ans: "Burrito" },
-            { cat: "🍔 Food", puzzle: "🍩 ➕ ☕", ans: "Donut" },
-            { cat: "🍔 Food", puzzle: "🍪 ➕ 🥛", ans: "Cookie" },
-            { cat: "🍔 Food", puzzle: "🥐 ➕ 🧈", ans: "Croissant" },
-            { cat: "🍔 Food", puzzle: "🍝 ➕ 🍅 ➕ 🌿", ans: "Spaghetti" },
-            { cat: "🍔 Food", puzzle: "🥗 ➕ 🍅 ➕ 🥒", ans: "Salad" },
-            { cat: "🍔 Food", puzzle: "🥣 ➕ 🥄", ans: "Soup" },
-            { cat: "🍔 Food", puzzle: "🥩 ➕ 🍴 ➕ 🍷", ans: "Steak" },
-            { cat: "🍔 Food", puzzle: "🥪 ➕ 🥓 ➕ 🥬", ans: "Sandwich" },
+            { cat: "🍔 Food", puzzle: "🔥 ➕ 🌭", ans: "Hot Dog", note: "Fire (Hot) + Dog (Sausage)" },
+            { cat: "🍔 Food", puzzle: "🍞 ➕ 🥩 ➕ 🧀", ans: "Cheeseburger", note: "Buns + Meat Patty + Cheese" },
+            { cat: "🍔 Food", puzzle: "🥔 ➕ 🍟", ans: "French Fries", note: "Potato + Fries" },
+            { cat: "🍔 Food", puzzle: "🥚 ➕ 🥓", ans: "Bacon & Eggs", note: "Egg + Bacon Strip" },
+            { cat: "🍔 Food", puzzle: "🧊 ➕ 🍦", ans: "Ice Cream", note: "Ice Cube + Cream Cone" },
+            { cat: "🍔 Food", puzzle: "🌽 ➕ 💥", ans: "Popcorn", note: "Corn + Explosion (Pop)" },
+            { cat: "🍔 Food", puzzle: "🥞 ➕ 🍁", ans: "Pancakes", note: "Pancakes + Maple Syrup" },
+            { cat: "🍔 Food", puzzle: "🍣 ➕ 🍚", ans: "Sushi", note: "Raw Fish + Rice" },
+            { cat: "🍔 Food", puzzle: "🍅 ➕ 🧀 ➕ 🍞", ans: "Pizza", note: "Tomato Sauce + Cheese + Dough" },
+            { cat: "🍔 Food", puzzle: "🍎 ➕ 🥧", ans: "Apple Pie", note: "Apple + Pie" },
+            { cat: "🍔 Food", puzzle: "🌮 ➕ 🧀 ➕ 🥩", ans: "Taco", note: "Taco Shell + Cheese + Meat" },
+            { cat: "🍔 Food", puzzle: "🌯 ➕ 🫘 ➕ 🍚", ans: "Burrito", note: "Wrap + Beans + Rice" },
+            { cat: "🍔 Food", puzzle: "🍩 ➕ ☕", ans: "Donut", note: "Donut + Coffee" },
+            { cat: "🍔 Food", puzzle: "🍪 ➕ 🥛", ans: "Cookie", note: "Chocolate Chip Cookie + Glass of Milk" },
+            { cat: "🍔 Food", puzzle: "🥐 ➕ 🧈", ans: "Croissant", note: "Croissant + Butter" },
+            { cat: "🍔 Food", puzzle: "🍝 ➕ 🍅 ➕ 🌿", ans: "Spaghetti", note: "Pasta + Tomato + Herb" },
+            { cat: "🍔 Food", puzzle: "🥗 ➕ 🍅 ➕ 🥒", ans: "Salad", note: "Leafy Greens + Tomato + Cucumber" },
+            { cat: "🍔 Food", puzzle: "🥣 ➕ 🥄", ans: "Soup", note: "Bowl + Spoon" },
+            { cat: "🍔 Food", puzzle: "🥩 ➕ 🍴 ➕ 🍷", ans: "Steak", note: "Meat + Fork & Knife + Red Wine" },
+            { cat: "🍔 Food", puzzle: "🥪 ➕ 🥓 ➕ 🥬", ans: "Sandwich", note: "Bread + Bacon + Lettuce" },
 
-            // Animals & Nature (20)
-          // Animals & Nature - Tricky Edition (20)
-            { cat: "🐾 Animal", puzzle: "🌊 ➕ 🐎", ans: "Seahorse" },
-            { cat: "🐾 Animal", puzzle: "👨‍🦲 ➕ 🦅", ans: "Bald Eagle" },
-            { cat: "🐾 Animal", puzzle: "🫛 ➕ 🐓", ans: "Peacock" }, // Pea + Cock
-            { cat: "🐾 Animal", puzzle: "🍮 ➕ 🐟", ans: "Jellyfish" }, // Jelly + Fish
-            { cat: "🐾 Animal", puzzle: "🐱 ➕ 🐟", ans: "Catfish" },
-            { cat: "🐾 Animal", puzzle: "🐂 ➕ 🐸", ans: "Bullfrog" },
-            { cat: "🐾 Animal", puzzle: "🔥 ➕ 🪰", ans: "Firefly" },
-            { cat: "🐾 Animal", puzzle: "⭐ ➕ 🐟", ans: "Starfish" },
-            { cat: "🐾 Animal", puzzle: "🔪 ➕ 🐳", ans: "Killer Whale" },
-            { cat: "🐾 Animal", puzzle: "🦆 ➕ 🦫 ➕ 🥚", ans: "Platypus" }, // Duck + Beaver + Lays Eggs
-            { cat: "🐾 Animal", puzzle: "🛡️ ➕ 🐀 ➕ 🏜️", ans: "Armadillo" }, // Shield + Rat + Desert
-            { cat: "🐾 Animal", puzzle: "🪵 ➕ 🐦 ➕ 🔨", ans: "Woodpecker" }, // Wood + Bird + Hammer
-            { cat: "🐾 Animal", puzzle: "🦎 ➕ 🎨 ➕ 🌳", ans: "Chameleon" }, // Lizard + Colors + Tree
-            { cat: "🐾 Animal", puzzle: "⏳ ➕ 💤 ➕ 🦥", ans: "Sloth" }, // Time + Sleep + Sloth
-            { cat: "🐾 Animal", puzzle: "🦇 ➕ 🧛‍♂️ ➕ 🩸", ans: "Vampire Bat" },
-            { cat: "🐾 Animal", puzzle: "🇬🇳 ➕ 🐷", ans: "Guinea Pig" }, // Flag of Guinea + Pig
-            { cat: "🐾 Animal", puzzle: "🐉 ➕ 🪰", ans: "Dragonfly" },
-            { cat: "🐾 Animal", puzzle: "🧊 ➕ 🐻 ➕ ❄️", ans: "Polar Bear" },
-            { cat: "🐾 Animal", puzzle: "🌿 ➕ 🐖", ans: "Hedgehog" }, // Hedge (Leaves) + Hog (Pig)
-            { cat: "🐾 Animal", puzzle: "🙏 ➕ 🐛", ans: "Praying Mantis" } // Praying + Bug
+            // Animals & Nature - Tricky Edition (20)
+            { cat: "🐾 Animal", puzzle: "🌊 ➕ 🐎", ans: "Seahorse", note: "Sea Wave + Horse" },
+            { cat: "🐾 Animal", puzzle: "👨‍🦲 ➕ 🦅", ans: "Bald Eagle", note: "Bald Man + Eagle" },
+            { cat: "🐾 Animal", puzzle: "🫛 ➕ 🐓", ans: "Peacock", note: "Pea + Rooster (Cock)" },
+            { cat: "🐾 Animal", puzzle: "🍮 ➕ 🐟", ans: "Jellyfish", note: "Jelly Dessert + Fish" },
+            { cat: "🐾 Animal", puzzle: "🐱 ➕ 🐟", ans: "Catfish", note: "Cat + Fish" },
+            { cat: "🐾 Animal", puzzle: "🐂 ➕ 🐸", ans: "Bullfrog", note: "Bull + Frog" },
+            { cat: "🐾 Animal", puzzle: "🔥 ➕ 🪰", ans: "Firefly", note: "Fire + Fly (Bug)" },
+            { cat: "🐾 Animal", puzzle: "⭐ ➕ 🐟", ans: "Starfish", note: "Star + Fish" },
+            { cat: "🐾 Animal", puzzle: "🔪 ➕ 🐳", ans: "Killer Whale", note: "Knife (Killer) + Whale" },
+            { cat: "🐾 Animal", puzzle: "🦆 ➕ 🦫 ➕ 🥚", ans: "Platypus", note: "Duck Bill + Beaver Tail + Lays Eggs" },
+            { cat: "🐾 Animal", puzzle: "🛡️ ➕ 🐀 ➕ 🏜️", ans: "Armadillo", note: "Armor (Shield) + Rat + Desert" },
+            { cat: "🐾 Animal", puzzle: "🪵 ➕ 🐦 ➕ 🔨", ans: "Woodpecker", note: "Wood Log + Bird + Hammer (Peck)" },
+            { cat: "🐾 Animal", puzzle: "🦎 ➕ 🎨 ➕ 🌳", ans: "Chameleon", note: "Lizard + Color Palette + Tree" },
+            { cat: "🐾 Animal", puzzle: "⏳ ➕ 💤 ➕ 🦥", ans: "Sloth", note: "Takes Time + Sleeping + Sloth" },
+            { cat: "🐾 Animal", puzzle: "🦇 ➕ 🧛‍♂️ ➕ 🩸", ans: "Vampire Bat", note: "Bat + Vampire + Blood" },
+            { cat: "🐾 Animal", puzzle: "🇬🇳 ➕ 🐷", ans: "Guinea Pig", note: "Flag of Guinea + Pig" },
+            { cat: "🐾 Animal", puzzle: "🐉 ➕ 🪰", ans: "Dragonfly", note: "Dragon + Fly (Bug)" },
+            { cat: "🐾 Animal", puzzle: "🧊 ➕ 🐻 ➕ ❄️", ans: "Polar Bear", note: "Ice + Bear + Snow" },
+            { cat: "🐾 Animal", puzzle: "🌿 ➕ 🐖", ans: "Hedgehog", note: "Hedge (Leaves) + Hog (Pig)" },
+            { cat: "🐾 Animal", puzzle: "🙏 ➕ 🐛", ans: "Praying Mantis", note: "Praying Hands + Bug" }
         ];
 
         // --- GAME SETTINGS ---
@@ -329,7 +349,9 @@
         const progressEl = document.getElementById('progress');
         const catEl = document.getElementById('category');
         const puzEl = document.getElementById('puzzle');
+        const ansContainer = document.getElementById('answer-container');
         const ansEl = document.getElementById('answer');
+        const expEl = document.getElementById('explanation');
         const hintEl = document.querySelector('.hint');
         const playAgainBtn = document.getElementById('play-again');
 
@@ -360,7 +382,8 @@
                 catEl.style.color = "#a8ff78";
                 puzEl.innerText = "🏆🎉";
                 ansEl.innerText = "You crushed it!";
-                ansEl.style.opacity = 1;
+                expEl.innerText = "";
+                ansContainer.style.opacity = 1;
                 hintEl.style.display = "none";
                 playAgainBtn.style.display = "inline-block";
                 
@@ -378,11 +401,13 @@
             puzEl.innerText = q.puzzle;
             
             if (state === 0) {
-                ansEl.style.opacity = 0; 
+                ansContainer.style.opacity = 0; 
                 ansEl.innerText = ""; 
+                expEl.innerText = "";
             } else {
                 ansEl.innerText = q.ans;
-                ansEl.style.opacity = 1; 
+                expEl.innerText = "(" + q.note + ")";
+                ansContainer.style.opacity = 1; 
                 playPopSound(); 
             }
         }
