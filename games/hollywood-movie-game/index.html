@@ -211,6 +211,7 @@
     </div>
     
     <button id="play-again">Play Again 🔄</button>
+    <a href="/games/hollywood-endless-mode/" id="play-endless" style="display: none; margin-top: 15px; padding: 15px 40px; font-size: 1.5rem; background: linear-gradient(135deg, #d4af37, #f1c40f); border: none; border-radius: 40px; color: #111; font-weight: 900; text-decoration: none; box-shadow: 0 8px 15px rgba(0,0,0,0.2); transition: transform 0.2s; z-index: 10;">🔥 Play Endless Mode!</a>
     <div class="hint">(Tap anywhere to Reveal / Next)</div>
 
     <script>
@@ -283,6 +284,7 @@
         const expEl = document.getElementById('explanation');
         const hintEl = document.querySelector('.hint');
         const playAgainBtn = document.getElementById('play-again');
+        const playEndlessBtn = document.getElementById('play-endless');
 
         function updateScreen() {
             if (currentIndex >= questions.length) {
@@ -296,6 +298,7 @@
                 ansContainer.style.opacity = 1;
                 hintEl.style.display = "none";
                 playAgainBtn.style.display = "inline-block";
+                playEndlessBtn.style.display = "inline-block";
                 
                 playWinSound(); 
                 confetti({ particleCount: 250, spread: 120, origin: { y: 0.6 }, colors: ['#d4af37', '#ffdf73', '#ffffff'] }); 
@@ -346,6 +349,7 @@
             progressEl.style.display = "block";
             hintEl.style.display = "block";
             playAgainBtn.style.display = "none";
+            playEndlessBtn.style.display = "none";
             updateScreen();
         });
 
