@@ -181,6 +181,7 @@
     <div id="answer"></div> 
     
     <button id="play-again">Play Again 🔄</button>
+    <a href="/games/endless-emoji-challenge/" id="play-endless" style="display: none; margin-top: 15px; padding: 15px 40px; font-size: 1.5rem; background: #a8ff78; border: none; border-radius: 40px; color: #333; font-weight: 900; text-decoration: none; box-shadow: 0 8px 15px rgba(0,0,0,0.2); transition: transform 0.2s; z-index: 10;">🔥 Play Endless Mode!</a>
     <div class="hint">(Tap anywhere to Reveal / Next)</div>
 
     <script>
@@ -246,7 +247,7 @@
         const ansEl = document.getElementById('answer');
         const hintEl = document.querySelector('.hint');
         const playAgainBtn = document.getElementById('play-again');
-
+const playEndlessBtn = document.getElementById('play-endless');
         function updateScreen() {
             // Check if game is over
             if (currentIndex >= questions.length) {
@@ -257,7 +258,7 @@
                 ansEl.style.opacity = 1;
                 hintEl.style.display = "none";
                 playAgainBtn.style.display = "inline-block";
-                
+                playEndlessBtn.style.display = "inline-block";
                 playWinSound(); // Trigger happy sound
                 confetti({ particleCount: 200, spread: 100, origin: { y: 0.6 } }); // Trigger confetti
                 return;
@@ -305,6 +306,7 @@
             progressEl.style.display = "block";
             hintEl.style.display = "block";
             playAgainBtn.style.display = "none";
+            playEndlessBtn.style.display = "none";
             updateScreen();
         });
 
