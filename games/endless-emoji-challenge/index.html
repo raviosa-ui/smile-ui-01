@@ -4,9 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Endless Emoji Challenge ♾️ | SmileyMeaning</title>
+    <title>Endless Emoji Challenge ♾️ | 100+ Random Puzzles | SmileyMeaning</title>
 
-      <meta name="description" content="Play the Ultimate Endless Emoji Challenge! Test your brain with 100+ random emoji puzzles covering global movies, countries, brands, and chocolates. Play free now!">
+    <meta name="description" content="Play the Ultimate Endless Emoji Challenge! Test your brain with 100+ random emoji puzzles covering global movies, countries, brands, and foods. Play free now!">
     <meta name="keywords" content="endless emoji game, random emoji challenge, infinite emoji puzzle, guess the emoji endless, global emoji quiz, emoji trivia, play emoji game online">
     <meta name="author" content="SmileyMeaning">
     <meta name="robots" content="index, follow">
@@ -15,7 +15,7 @@
 
     <meta property="og:type" content="website">
     <meta property="og:title" content="Endless Emoji Challenge ♾️ | 100+ Puzzles">
-    <meta property="og:description" content="How many emoji puzzles can you solve in a row? Guess movies, brands, countries, and more in this infinite random emoji game!">
+    <meta property="og:description" content="How many emoji puzzles can you solve? Guess movies, brands, countries, and more in this infinite random emoji game!">
     <meta property="og:url" content="https://smileymeaning.com/games/endless-emoji-challenge/">
     <meta property="og:image" content="https://smileymeaning.com/assets/endless-emoji-cover.png">
     <meta property="og:site_name" content="SmileyMeaning">
@@ -24,10 +24,12 @@
     <meta name="twitter:title" content="Endless Emoji Challenge ♾️">
     <meta name="twitter:description" content="Can you beat the endless mode? Guess the movies, countries, and brands from just emojis! Play for free.">
     <meta name="twitter:image" content="https://smileymeaning.com/assets/endless-emoji-cover.png">
+
+    <script defer src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
     <style>
         body {
             margin: 0;
-            /* A slightly darker, more "infinite" background for endless mode */
             background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
             color: white;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -60,18 +62,16 @@
         }
         .back-link:hover { background: rgba(0,0,0,0.6); }
 
-        /* Updated Tracker for Endless Mode */
-        #score-tracker {
+        #progress {
             position: absolute;
             top: 20px;
             right: 20px;
-            background: linear-gradient(45deg, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
-            color: #333;
+            background: rgba(255, 255, 255, 0.2);
             padding: 8px 20px;
             border-radius: 20px;
             font-size: 1.2rem;
-            font-weight: 900;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
             z-index: 100;
         }
 
@@ -81,17 +81,9 @@
             text-transform: uppercase;
             letter-spacing: 2px;
             margin-top: 60px;
-            margin-bottom: 5px;
+            margin-bottom: 10px;
             font-weight: 900;
             text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
-        }
-
-        #difficulty {
-            font-size: 1rem;
-            color: #a8ff78;
-            margin-bottom: 10px;
-            font-weight: bold;
-            letter-spacing: 1px;
         }
 
         #puzzle {
@@ -102,7 +94,7 @@
             background: rgba(0,0,0,0.3);
             padding: 20px 30px;
             border-radius: 30px;
-            border: 3px solid rgba(255,255,255,0.2);
+            border: 3px dashed rgba(255,255,255,0.4);
             max-width: 95vw; 
             display: inline-block;
             word-wrap: break-word; 
@@ -131,6 +123,23 @@
             width: 100%;
         }
 
+        #play-again {
+            display: none;
+            margin-top: 20px;
+            padding: 15px 40px;
+            font-size: 2rem;
+            background-color: #ff4757;
+            border: none;
+            border-radius: 40px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+            transition: transform 0.2s;
+            z-index: 10;
+        }
+        #play-again:hover { transform: scale(1.1); }
+
         @keyframes pulse {
             0% { opacity: 0.4; }
             50% { opacity: 1; }
@@ -138,7 +147,7 @@
         }
 
         @media (max-width: 768px) {
-            #score-tracker {
+            #progress {
                 top: 70px;
                 right: auto;
                 left: 50%;
@@ -155,12 +164,12 @@
 
     <a href="/games/" class="back-link">⬅️ Back to Games</a>
 
-    <div id="score-tracker">🔥 Solved: 0</div>
+    <div id="progress">Puzzle 1 of 20</div>
     <div id="category">TOPIC</div>
-    <div id="difficulty">Difficulty</div>
     <div id="puzzle">❓</div>
     <div id="answer"></div> 
     
+    <button id="play-again">Roll New Game 🎲</button>
     <div class="hint">(Tap anywhere to Reveal / Next)</div>
 
     <script>
@@ -181,183 +190,225 @@
             osc.stop(audioCtx.currentTime + 0.1);
         }
 
-        // --- 100 ENDLESS QUESTIONS ---
-        const questions = [
-            // Chocolates & Candies (15)
-            { cat: "🍫 Chocolate", puzzle: "🪁 ➕ 🐈", ans: "KitKat", diff: "🟢 Easy" },
-            { cat: "🍫 Chocolate", puzzle: "5️⃣ ➕ ⭐️", ans: "5 Star", diff: "🟢 Easy" },
-            { cat: "🍫 Chocolate", puzzle: "📔 ➕ 🥛", ans: "Dairy Milk", diff: "🟢 Easy" },
-            { cat: "🍫 Chocolate", puzzle: "🥛 ➕ 🔑 ➕ 🛣️", ans: "Milky Way", diff: "🟡 Medium" },
-            { cat: "🍫 Chocolate", puzzle: "🐍 ➕ 🚗", ans: "Snickers", diff: "🟡 Medium" },
-            { cat: "🍫 Chocolate", puzzle: "🎀 ➕ 🇳 ➕ ☕", ans: "Bounty", diff: "🔴 Tough" },
-            { cat: "🍫 Chocolate", puzzle: "Ⓜ️ ➕ Ⓜ️", ans: "M&M's", diff: "🟢 Easy" },
-            { cat: "🍫 Chocolate", puzzle: "⛰️ ➕ 🍫", ans: "Toblerone", diff: "🟡 Medium" },
-            { cat: "🍫 Chocolate", puzzle: "🪐 ➕ 🍫", ans: "Mars", diff: "🟢 Easy" },
-            { cat: "🍫 Chocolate", puzzle: "👶 ➕ 😂", ans: "Kinder Joy", diff: "🟡 Medium" },
-            { cat: "🍬 Candy", puzzle: "🌈 ➕ 🍬", ans: "Skittles", diff: "🟢 Easy" },
-            { cat: "🍫 Chocolate", puzzle: "2️⃣ ➕ ✖️", ans: "Twix", diff: "🔴 Tough" },
-            { cat: "🍬 Candy", puzzle: "🐻 ➕ 🍬", ans: "Gummy Bears", diff: "🟢 Easy" },
-            { cat: "🍫 Chocolate", puzzle: "🕊️ ➕ 🍫", ans: "Dove", diff: "🟡 Medium" },
-            { cat: "🍬 Candy", puzzle: "🍭 ➕ 👨", ans: "Lollipop", diff: "🟢 Easy" },
+        function playWinSound() {
+            if(audioCtx.state === 'suspended') audioCtx.resume();
+            [440, 554, 659, 880].forEach((freq, i) => {
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.frequency.value = freq;
+                osc.type = 'triangle';
+                gain.gain.setValueAtTime(0.2, audioCtx.currentTime + (i*0.1));
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 1.2);
+                osc.start(audioCtx.currentTime + (i*0.1));
+                osc.stop(audioCtx.currentTime + 1.2);
+            });
+        }
 
-            // Countries (25)
-            { cat: "🏳️ Country", puzzle: "🇯 ➕ 🍳", ans: "Japan", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "⛓️ ➕ 🅰️", ans: "China", diff: "🔴 Tough" },
-            { cat: "🏳️ Country", puzzle: "2️⃣ ➕ 🇷 ➕ 🔑", ans: "Turkey", diff: "🔴 Tough" },
-            { cat: "🏳️ Country", puzzle: "🦅 ➕ 🗽", ans: "USA", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "🦘 ➕ 🌏", ans: "Australia", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "☕ ➕ 👑", ans: "UK", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🍁 ➕ 🏒", ans: "Canada", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "⚽ ➕ 💃", ans: "Brazil", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🍕 ➕ 🍝", ans: "Italy", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "🌮 ➕ 🌵", ans: "Mexico", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "🏜️ ➕ 🐪", ans: "Egypt", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "🗼 ➕ 🥐", ans: "France", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "🥻 ➕ 🐅", ans: "India", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "🐘 ➕ 🛺", ans: "Thailand", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🍺 ➕ 🥨", ans: "Germany", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🦁 ➕ 🇿🇦", ans: "South Africa", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🥝 ➕ ⛰️", ans: "New Zealand", diff: "🔴 Tough" },
-            { cat: "🏳️ Country", puzzle: "🐂 ➕ 🇪🇸", ans: "Spain", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🏔️ ➕ 🍫", ans: "Switzerland", diff: "🔴 Tough" },
-            { cat: "🏳️ Country", puzzle: "🐉 ➕ 🏝️", ans: "Indonesia", diff: "🔴 Tough" },
-            { cat: "🏳️ Country", puzzle: "☕ ➕ 🇨🇴", ans: "Colombia", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🍣 ➕ 🌸", ans: "Japan", diff: "🟢 Easy" },
-            { cat: "🏳️ Country", puzzle: "🧛‍♂️ ➕ 🇷🇴", ans: "Romania", diff: "🔴 Tough" },
-            { cat: "🏳️ Country", puzzle: "🧊 ➕ 🌋", ans: "Iceland", diff: "🟡 Medium" },
-            { cat: "🏳️ Country", puzzle: "🍀 ➕ 🍻", ans: "Ireland", diff: "🟢 Easy" },
+        // --- MASTER POOL (100 Unique Questions) ---
+        const masterPool = [
+            // Movies (20)
+            { cat: "🎬 Movie", puzzle: "🎈 ➕ 🏠 ➕ 👴", ans: "Up" },
+            { cat: "🎬 Movie", puzzle: "🤠 ➕ 🚀 ➕ 🧸", ans: "Toy Story" },
+            { cat: "🎬 Movie", puzzle: "🐼 ➕ 🥋", ans: "Kung Fu Panda" },
+            { cat: "🎬 Movie", puzzle: "🔍 ➕ 🐠", ans: "Finding Nemo" },
+            { cat: "🎬 Movie", puzzle: "🔵 ➕ 👽 ➕ 🌲", ans: "Avatar" },
+            { cat: "🎬 Movie", puzzle: "🦈 ➕ 🏊‍♀️ ➕ 🩸", ans: "Jaws" },
+            { cat: "🎬 Movie", puzzle: "👦 ➕ 🏠 ➕ 😱", ans: "Home Alone" },
+            { cat: "🎬 Movie", puzzle: "🧞‍♂️ ➕ 🐒 ➕ 🐅", ans: "Aladdin" },
+            { cat: "🎬 Movie", puzzle: "👻 ➕ 🚫 ➕ 🔫", ans: "Ghostbusters" },
+            { cat: "🎬 Movie", puzzle: "🤖 ➕ 🕶️ ➕ 🏍️", ans: "The Terminator" },
+            { cat: "🎬 Movie", puzzle: "🐒 ➕ 🌴 ➕ 👦", ans: "Tarzan" },
+            { cat: "🎬 Movie", puzzle: "👸 ➕ 👠 ➕ 🎃", ans: "Cinderella" },
+            { cat: "🎬 Movie", puzzle: "🐈‍⬛ ➕ 🐾 ➕ 🦸‍♂️", ans: "Black Panther" },
+            { cat: "🎬 Movie", puzzle: "👨 ➕ ⚙️ ➕ 🔴", ans: "Iron Man" },
+            { cat: "🎬 Movie", puzzle: "⚡ ➕ 🔨 ➕ 👱‍♂️", ans: "Thor" },
+            { cat: "🎬 Movie", puzzle: "🟢 ➕ 😡 ➕ 💪", ans: "The Hulk" },
+            { cat: "🎬 Movie", puzzle: "🛡️ ➕ 🇺🇸 ➕ 👨", ans: "Captain America" },
+            { cat: "🎬 Movie", puzzle: "🦸‍♀️ ➕ 🛡️ ➕ ⚔️", ans: "Wonder Woman" },
+            { cat: "🎬 Movie", puzzle: "🦸‍♂️ ➕ 🔴 ➕ 🔵", ans: "Superman" },
+            { cat: "🎬 Movie", puzzle: "⚡ ➕ 🏃‍♂️ ➕ 🔴", ans: "The Flash" },
 
-            // Global Movies (25)
-            { cat: "🎬 Movie", puzzle: "❄️ ➕ 👸🏼", ans: "Frozen", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🦁 ➕ 👑", ans: "The Lion King", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🚢 ➕ 🧊 ➕ 💔", ans: "Titanic", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "⚡ ➕ 🧙‍♂️ ➕ 🦉", ans: "Harry Potter", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🦖 ➕ 🏞️", ans: "Jurassic Park", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "⭐ ➕ ⚔️ ➕ 🌌", ans: "Star Wars", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🔍 ➕ 🐠", ans: "Finding Nemo", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🔵 ➕ 👽", ans: "Avatar", diff: "🟡 Medium" },
-            { cat: "🎬 Movie", puzzle: "💊 ➕ 🕶️", ans: "The Matrix", diff: "🟡 Medium" },
-            { cat: "🎬 Movie", puzzle: "🎈 ➕ 🏠 ➕ 👴", ans: "Up", diff: "🟡 Medium" },
-            { cat: "🎬 Movie", puzzle: "🤠 ➕ 🚀 ➕ 🧸", ans: "Toy Story", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🐼 ➕ 🥋", ans: "Kung Fu Panda", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🦇 ➕ 👨 ➕ 🃏", ans: "Batman", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🕷️ ➕ 👨 ➕ 🕸️", ans: "Spider-Man", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "🐀 ➕ 👨‍🍳 ➕ 🍲", ans: "Ratatouille", diff: "🟡 Medium" },
-            { cat: "🎬 Movie", puzzle: "🚗 ➕ ⚡ ➕ 🕰️", ans: "Back to the Future", diff: "🔴 Tough" },
-            { cat: "🎬 Movie", puzzle: "👽 ➕ 🚲 ➕ 🌕", ans: "E.T.", diff: "🔴 Tough" },
-            { cat: "🎬 Movie", puzzle: "🏴‍☠️ ➕ 🚢 ➕ ⚔️", ans: "Pirates of the Caribbean", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "👨‍🚀 ➕ 🌌 ➕ ⏳", ans: "Interstellar", diff: "🔴 Tough" },
-            { cat: "🎬 Movie", puzzle: "🛏️ ➕ 🌀 ➕ 🏙️", ans: "Inception", diff: "🔴 Tough" },
-            { cat: "🎬 Movie", puzzle: "👴 ➕ 💍 ➕ 🌋", ans: "Lord of the Rings", diff: "🟡 Medium" },
-            { cat: "🎬 Movie", puzzle: "🥊 ➕ 🏃‍♂️ ➕ 🥩", ans: "Rocky", diff: "🔴 Tough" },
-            { cat: "🎬 Movie", puzzle: "🐒 ➕ 🌴 ➕ 👦", ans: "Tarzan", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "👸 ➕ 👠 ➕ 🎃", ans: "Cinderella", diff: "🟢 Easy" },
-            { cat: "🎬 Movie", puzzle: "👹 ➕ 🧅 ➕ 🐴", ans: "Shrek", diff: "🟡 Medium" },
+            // Countries (20)
+            { cat: "🏳️ Country", puzzle: "🦅 ➕ 🗽", ans: "USA" },
+            { cat: "🏳️ Country", puzzle: "🦘 ➕ 🌏", ans: "Australia" },
+            { cat: "🏳️ Country", puzzle: "☕ ➕ 👑", ans: "UK" },
+            { cat: "🏳️ Country", puzzle: "🍁 ➕ 🏒", ans: "Canada" },
+            { cat: "🏳️ Country", puzzle: "⚽ ➕ 💃", ans: "Brazil" },
+            { cat: "🏳️ Country", puzzle: "🍕 ➕ 🍝", ans: "Italy" },
+            { cat: "🏳️ Country", puzzle: "🌮 ➕ 🌵", ans: "Mexico" },
+            { cat: "🏳️ Country", puzzle: "🏜️ ➕ 🐪", ans: "Egypt" },
+            { cat: "🏳️ Country", puzzle: "🗼 ➕ 🥐", ans: "France" },
+            { cat: "🏳️ Country", puzzle: "🥻 ➕ 🐅", ans: "India" },
+            { cat: "🏳️ Country", puzzle: "🍺 ➕ 🥨", ans: "Germany" },
+            { cat: "🏳️ Country", puzzle: "🦁 ➕ 🇿🇦", ans: "South Africa" },
+            { cat: "🏳️ Country", puzzle: "🥩 ➕ 🇦🇷 ➕ ⚽", ans: "Argentina" },
+            { cat: "🏳️ Country", puzzle: "🐂 ➕ 💃 ➕ 🇪🇸", ans: "Spain" },
+            { cat: "🏳️ Country", puzzle: "🏛️ ➕ 🏺 ➕ 🇬🇷", ans: "Greece" },
+            { cat: "🏳️ Country", puzzle: "🎵 ➕ 🇰🇷 ➕ 🍜", ans: "South Korea" },
+            { cat: "🏳️ Country", puzzle: "🐻 ➕ 🇷🇺 ➕ 🥶", ans: "Russia" },
+            { cat: "🏳️ Country", puzzle: "🛋️ ➕ 🇸🇪 ➕ 🧆", ans: "Sweden" },
+            { cat: "🏳️ Country", puzzle: "🏔️ ➕ 🇳🇴 ➕ ⛴️", ans: "Norway" },
+            { cat: "🏳️ Country", puzzle: "🦙 ➕ ⛰️ ➕ 🇵🇪", ans: "Peru" },
 
-            // Global Brands (20)
-            { cat: "🏢 Brand", puzzle: "🍎 ➕ 📱", ans: "Apple", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "🔍 ➕ 🌐", ans: "Google", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "✔️ ➕ 👟", ans: "Nike", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "🍔 ➕ 🍟", ans: "McDonald's", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "☕ ➕ 🧜‍♀️", ans: "Starbucks", diff: "🟡 Medium" },
-            { cat: "🏢 Brand", puzzle: "🥤 ➕ 🔴", ans: "Coca-Cola", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "📦 ➕ 😃", ans: "Amazon", diff: "🟡 Medium" },
-            { cat: "🏢 Brand", puzzle: "🚗 ➕ ⚡", ans: "Tesla", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "🐦 ➕ 💬", ans: "Twitter / X", diff: "🟡 Medium" },
-            { cat: "🏢 Brand", puzzle: "📷 ➕ 👻", ans: "Snapchat", diff: "🟡 Medium" },
-            { cat: "🏢 Brand", puzzle: "▶️ ➕ 📺", ans: "YouTube", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "🎮 ➕ ❌ ➕ 🟢", ans: "Xbox", diff: "🟡 Medium" },
-            { cat: "🏢 Brand", puzzle: "🦁 ➕ 🎬", ans: "MGM Studios", diff: "🔴 Tough" },
-            { cat: "🏢 Brand", puzzle: "🏎️ ➕ 🐎", ans: "Ferrari", diff: "🟡 Medium" },
-            { cat: "🏢 Brand", puzzle: "💻 ➕ 🪟", ans: "Microsoft", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "🎵 ➕ 🟢", ans: "Spotify", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "✈️ ➕ 🌐", ans: "Boeing", diff: "🔴 Tough" },
-            { cat: "🏢 Brand", puzzle: "👑 ➕ 🍔", ans: "Burger King", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "🏰 ➕ 🐭", ans: "Disney", diff: "🟢 Easy" },
-            { cat: "🏢 Brand", puzzle: "🛋️ ➕ 🇸🇪", ans: "IKEA", diff: "🔴 Tough" },
+            // Brands (20)
+            { cat: "🏢 Brand", puzzle: "🍎 ➕ 📱", ans: "Apple" },
+            { cat: "🏢 Brand", puzzle: "🔍 ➕ 🌐", ans: "Google" },
+            { cat: "🏢 Brand", puzzle: "✔️ ➕ 👟", ans: "Nike" },
+            { cat: "🏢 Brand", puzzle: "🍔 ➕ 🍟", ans: "McDonald's" },
+            { cat: "🏢 Brand", puzzle: "☕ ➕ 🧜‍♀️", ans: "Starbucks" },
+            { cat: "🏢 Brand", puzzle: "🥤 ➕ 🔴", ans: "Coca-Cola" },
+            { cat: "🏢 Brand", puzzle: "📦 ➕ 😃", ans: "Amazon" },
+            { cat: "🏢 Brand", puzzle: "🚗 ➕ ⚡", ans: "Tesla" },
+            { cat: "🏢 Brand", puzzle: "▶️ ➕ 📺", ans: "YouTube" },
+            { cat: "🏢 Brand", puzzle: "🎮 ➕ ❌ ➕ 🟢", ans: "Xbox" },
+            { cat: "🏢 Brand", puzzle: "🎵 ➕ 🟢", ans: "Spotify" },
+            { cat: "🏢 Brand", puzzle: "🏰 ➕ 🐭", ans: "Disney" },
+            { cat: "🏢 Brand", puzzle: "🥤 ➕ 🔵 ➕ 🔴", ans: "Pepsi" },
+            { cat: "🏢 Brand", puzzle: "👟 ➕ ⛰️ ➕ ⛰️", ans: "Adidas" },
+            { cat: "🏢 Brand", puzzle: "👑 ➕ 🍔", ans: "Burger King" },
+            { cat: "🏢 Brand", puzzle: "🚗 ➕ 🔵 ➕ ⚪", ans: "BMW" },
+            { cat: "🏢 Brand", puzzle: "📱 ➕ 🇰🇷 ➕ 🔵", ans: "Samsung" },
+            { cat: "🏢 Brand", puzzle: "💳 ➕ 🔵 ➕ 🟡", ans: "Visa" },
+            { cat: "🏢 Brand", puzzle: "📸 ➕ 👻 ➕ 🟡", ans: "Snapchat" },
+            { cat: "🏢 Brand", puzzle: "🐦 ➕ 💬 ➕ 🔵", ans: "Twitter / X" },
 
-            // Food & Drink (15)
-            { cat: "🍔 Food", puzzle: "🔥 ➕ 🌭", ans: "Hot Dog", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🍞 ➕ 🥩 ➕ 🧀", ans: "Cheeseburger", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🥔 ➕ 🍟", ans: "French Fries", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🥚 ➕ 🥓", ans: "Bacon & Eggs", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🧊 ➕ 🍦", ans: "Ice Cream", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🌽 ➕ 💥", ans: "Popcorn", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🥞 ➕ 🍁", ans: "Pancakes & Syrup", diff: "🟡 Medium" },
-            { cat: "🍔 Food", puzzle: "🍣 ➕ 🍚", ans: "Sushi", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🍅 ➕ 🧀 ➕ 🍞", ans: "Pizza", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🥑 ➕ 🍞", ans: "Avocado Toast", diff: "🟡 Medium" },
-            { cat: "🍔 Food", puzzle: "🍎 ➕ 🥧", ans: "Apple Pie", diff: "🟡 Medium" },
-            { cat: "🍔 Food", puzzle: "🐔 ➕ 🍗", ans: "Fried Chicken", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🍋 ➕ 💧", ans: "Lemonade", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🍇 ➕ 🍷", ans: "Wine", diff: "🟢 Easy" },
-            { cat: "🍔 Food", puzzle: "🧅 ➕ 💍", ans: "Onion Rings", diff: "🟡 Medium" }
+            // Foods (20)
+            { cat: "🍔 Food", puzzle: "🔥 ➕ 🌭", ans: "Hot Dog" },
+            { cat: "🍔 Food", puzzle: "🍞 ➕ 🥩 ➕ 🧀", ans: "Cheeseburger" },
+            { cat: "🍔 Food", puzzle: "🥔 ➕ 🍟", ans: "French Fries" },
+            { cat: "🍔 Food", puzzle: "🥚 ➕ 🥓", ans: "Bacon & Eggs" },
+            { cat: "🍔 Food", puzzle: "🧊 ➕ 🍦", ans: "Ice Cream" },
+            { cat: "🍔 Food", puzzle: "🌽 ➕ 💥", ans: "Popcorn" },
+            { cat: "🍔 Food", puzzle: "🥞 ➕ 🍁", ans: "Pancakes" },
+            { cat: "🍔 Food", puzzle: "🍣 ➕ 🍚", ans: "Sushi" },
+            { cat: "🍔 Food", puzzle: "🍅 ➕ 🧀 ➕ 🍞", ans: "Pizza" },
+            { cat: "🍔 Food", puzzle: "🍎 ➕ 🥧", ans: "Apple Pie" },
+            { cat: "🍔 Food", puzzle: "🌮 ➕ 🧀 ➕ 🥩", ans: "Taco" },
+            { cat: "🍔 Food", puzzle: "🌯 ➕ 🫘 ➕ 🍚", ans: "Burrito" },
+            { cat: "🍔 Food", puzzle: "🍩 ➕ ☕", ans: "Donut" },
+            { cat: "🍔 Food", puzzle: "🍪 ➕ 🥛", ans: "Cookie" },
+            { cat: "🍔 Food", puzzle: "🥐 ➕ 🧈", ans: "Croissant" },
+            { cat: "🍔 Food", puzzle: "🍝 ➕ 🍅 ➕ 🌿", ans: "Spaghetti" },
+            { cat: "🍔 Food", puzzle: "🥗 ➕ 🍅 ➕ 🥒", ans: "Salad" },
+            { cat: "🍔 Food", puzzle: "🥣 ➕ 🥄", ans: "Soup" },
+            { cat: "🍔 Food", puzzle: "🥩 ➕ 🍴 ➕ 🍷", ans: "Steak" },
+            { cat: "🍔 Food", puzzle: "🥪 ➕ 🥓 ➕ 🥬", ans: "Sandwich" },
+
+            // Animals & Nature (20)
+            { cat: "🐾 Animal", puzzle: "🐶 ➕ 🦴", ans: "Dog" },
+            { cat: "🐾 Animal", puzzle: "🐱 ➕ 🧶", ans: "Cat" },
+            { cat: "🐾 Animal", puzzle: "🐭 ➕ 🧀", ans: "Mouse" },
+            { cat: "🐾 Animal", puzzle: "🐰 ➕ 🥕", ans: "Rabbit" },
+            { cat: "🐾 Animal", puzzle: "🦊 ➕ 🌲", ans: "Fox" },
+            { cat: "🐾 Animal", puzzle: "🐻 ➕ 🍯", ans: "Bear" },
+            { cat: "🐾 Animal", puzzle: "🐼 ➕ 🎋", ans: "Panda" },
+            { cat: "🐾 Animal", puzzle: "🐨 ➕ 🌿", ans: "Koala" },
+            { cat: "🐾 Animal", puzzle: "🐅 ➕ 🥩", ans: "Tiger" },
+            { cat: "🐾 Animal", puzzle: "🦁 ➕ 🦓", ans: "Lion" },
+            { cat: "🐾 Animal", puzzle: "🐘 ➕ 🥜", ans: "Elephant" },
+            { cat: "🐾 Animal", puzzle: "🦒 ➕ 🌳", ans: "Giraffe" },
+            { cat: "🐾 Animal", puzzle: "🦓 ➕ 🐎 ➕ ⬛", ans: "Zebra" },
+            { cat: "🐾 Animal", puzzle: "🐒 ➕ 🍌", ans: "Monkey" },
+            { cat: "🐾 Animal", puzzle: "🦍 ➕ 🌴", ans: "Gorilla" },
+            { cat: "🐾 Animal", puzzle: "🐍 ➕ 🐀", ans: "Snake" },
+            { cat: "🐾 Animal", puzzle: "🐢 ➕ 🥬", ans: "Turtle" },
+            { cat: "🐾 Animal", puzzle: "🐸 ➕ 🪰", ans: "Frog" },
+            { cat: "🐾 Animal", puzzle: "🐬 ➕ 🌊", ans: "Dolphin" },
+            { cat: "🐾 Animal", puzzle: "🐳 ➕ 🌊 ➕ 🦐", ans: "Whale" }
         ];
 
-        let currentIndex = -1;
-        let score = 0;
-        let state = 0; // 0 = Show Puzzle, 1 = Show Answer
+        // --- GAME SETTINGS ---
+        const QUESTIONS_PER_ROUND = 20; 
+        let currentSession = [];
+        let currentIndex = 0;
+        let state = 0; 
 
-        const trackerEl = document.getElementById('score-tracker');
+        const progressEl = document.getElementById('progress');
         const catEl = document.getElementById('category');
-        const diffEl = document.getElementById('difficulty');
         const puzEl = document.getElementById('puzzle');
         const ansEl = document.getElementById('answer');
+        const hintEl = document.querySelector('.hint');
+        const playAgainBtn = document.getElementById('play-again');
 
-        function pickRandomQuestion() {
-            let newIndex;
-            // Ensure we don't get the exact same question twice in a row
-            do {
-                newIndex = Math.floor(Math.random() * questions.length);
-            } while (newIndex === currentIndex && questions.length > 1);
+        // Shuffles the master array and picks the first 20
+        function generateNewRound() {
+            let shuffled = [...masterPool];
+            for (let i = shuffled.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+            }
+            currentSession = shuffled.slice(0, QUESTIONS_PER_ROUND);
+            currentIndex = 0;
+            state = 0;
             
-            currentIndex = newIndex;
-            return questions[currentIndex];
+            // Reset UI
+            progressEl.style.display = "block";
+            hintEl.style.display = "block";
+            playAgainBtn.style.display = "none";
+            catEl.style.color = "#ffd700";
+            
+            updateScreen();
         }
 
         function updateScreen() {
-            if (state === 0) {
-                // Pick new question and hide answer
-                const q = pickRandomQuestion();
-                catEl.innerText = q.cat;
-                diffEl.innerText = q.diff;
+            if (currentIndex >= currentSession.length) {
+                progressEl.style.display = "none";
+                catEl.innerText = "ROUND COMPLETE!";
+                catEl.style.color = "#a8ff78";
+                puzEl.innerText = "🏆🎉";
+                ansEl.innerText = "You crushed it!";
+                ansEl.style.opacity = 1;
+                hintEl.style.display = "none";
+                playAgainBtn.style.display = "inline-block";
                 
-                // Color code the difficulty text
-                if (q.diff.includes("Easy")) diffEl.style.color = "#a8ff78";
-                if (q.diff.includes("Medium")) diffEl.style.color = "#ffd700";
-                if (q.diff.includes("Tough")) diffEl.style.color = "#ff4757";
+                // Only trigger confetti if the script loaded successfully
+                if (typeof confetti === 'function') {
+                    confetti({ particleCount: 200, spread: 100, origin: { y: 0.6 } }); 
+                }
+                playWinSound(); 
+                return;
+            }
 
-                puzEl.innerText = q.puzzle;
+            const q = currentSession[currentIndex];
+            progressEl.innerText = `Puzzle ${currentIndex + 1} of ${QUESTIONS_PER_ROUND}`;
+            catEl.innerText = q.cat;
+            puzEl.innerText = q.puzzle;
+            
+            if (state === 0) {
                 ansEl.style.opacity = 0; 
                 ansEl.innerText = ""; 
             } else {
-                // Reveal Answer and increment score
-                ansEl.innerText = questions[currentIndex].ans;
+                ansEl.innerText = q.ans;
                 ansEl.style.opacity = 1; 
                 playPopSound(); 
-                
-                score++;
-                trackerEl.innerText = `🔥 Solved: ${score}`;
             }
         }
 
         // Handle Screen Taps
         document.body.addEventListener('click', (e) => {
-            if(e.target.className === 'back-link') return;
-            
+            if(e.target.id === 'play-again' || e.target.className === 'back-link') return;
             if(audioCtx.state === 'suspended') audioCtx.resume();
+            if (currentIndex >= currentSession.length) return;
 
             if (state === 0) {
                 state = 1; 
                 updateScreen();
             } else {
                 state = 0; 
+                currentIndex++;
                 updateScreen();
             }
         });
 
+        // Handle Roll New Game Button
+        playAgainBtn.addEventListener('click', () => {
+            generateNewRound();
+        });
+
         // Initialize first game
-        updateScreen();
+        generateNewRound();
     </script>
 </body>
 </html>
