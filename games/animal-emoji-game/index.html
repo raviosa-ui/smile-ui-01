@@ -18,7 +18,7 @@
         }
         .game-active { cursor: none; }
 
-        /* 1. Floating Emoji Background */
+        /* Floating Emoji Background */
         #background-container {
             position: absolute; top: 0; left: 0; width: 100%; height: 100%;
             z-index: 0; pointer-events: none; overflow: hidden;
@@ -30,18 +30,20 @@
             100% { transform: translate(100vw, -100px) rotate(360deg) scale(0.8); }
         }
 
-        /* 2. REAL Animated GIF Animals (Walking across screen) */
+        /* REAL Animated GIF Animals (Walking across screen) */
         #gif-container {
             position: absolute; top: 0; left: 0; width: 100%; height: 100%;
             z-index: 5; pointer-events: none; overflow: hidden;
         }
         .walking-gif {
             position: absolute;
-            height: 100px; /* Adjust size of your GIFs */
+            height: 120px; /* Size of the walking animals */
             animation: walkAcross linear forwards;
+            /* Optional: Add drop shadow to GIFs to make them pop */
+            filter: drop-shadow(0px 10px 10px rgba(0,0,0,0.5));
         }
         @keyframes walkAcross {
-            0% { transform: translateX(-150px); }
+            0% { transform: translateX(-200px); }
             100% { transform: translateX(110vw); }
         }
 
@@ -76,9 +78,9 @@
         }
 
         /* Puzzles and Answers */
-        #content-area { min-height: 150px; display: flex; align-items: center; justify-content: center; }
-        .puzzle-display { font-size: 6rem; display: flex; align-items: center; gap: 20px; animation: bounceWobble 2.5s infinite ease-in-out; }
-        .text-clue { font-family: 'Fredoka One', cursive; background: -webkit-linear-gradient(#ffdd00, #ff8800); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 4rem; filter: drop-shadow(4px 4px 0px #333); }
+        #content-area { min-height: 150px; display: flex; align-items: center; justify-content: center; width: 100%; }
+        .puzzle-display { font-size: 6rem; display: flex; align-items: center; justify-content: center; gap: 20px; animation: bounceWobble 2.5s infinite ease-in-out; }
+        .text-clue { font-family: 'Fredoka One', cursive; background: -webkit-linear-gradient(#ffdd00, #ff8800); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 4.5rem; filter: drop-shadow(4px 4px 0px #333); }
         .plus { font-size: 3rem; color: #ff0055; font-weight: bold; animation: pulse 1s infinite alternate; }
         .answer-display { font-family: 'Fredoka One', cursive; font-size: 4.5rem; color: #fff; text-shadow: 5px 5px 0px #0055ff, 10px 10px 0px #ff0055; animation: zoomOut 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; }
         
@@ -86,46 +88,43 @@
         @keyframes pulse { 0% { transform: scale(0.9); } 100% { transform: scale(1.1); } }
         @keyframes zoomOut { 0% { transform: scale(2.5) rotate(10deg); opacity: 0; } 100% { transform: scale(1) rotate(0deg); opacity: 1; } }
 
-        /* --- DYNAMIC TIMERS --- */
+        /* --- FIXED DYNAMIC TIMERS USING CSS VARIABLES --- */
         #timer-container {
             position: absolute;
             background-color: rgba(0, 0, 0, 0.6);
             border-radius: 20px;
             box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
             border: 2px solid #555;
-            transition: all 0.5s ease;
+            /* We update this single variable in JavaScript to move the bar AND the fox! */
+            --progress: 0%; 
         }
-        #progress-bar {
-            background: linear-gradient(90deg, #ff0055, #ffdd00, #00ffaa);
-            border-radius: 20px;
-            transition: none; /* JS handles smoothness */
-        }
+        #progress-bar { border-radius: 20px; }
         #timer-animal {
             position: absolute;
-            font-size: 3rem;
+            font-size: 3.5rem;
             filter: drop-shadow(0 5px 5px rgba(0,0,0,0.8));
-            transition: none;
             z-index: 15;
         }
 
-        /* Horizontal Timers (Top & Bottom) */
+        /* Bottom Timer */
         .timer-bottom { bottom: -40px; left: 5%; width: 90%; height: 25px; }
-        .timer-bottom #progress-bar { width: 0%; height: 100%; background: linear-gradient(90deg, #ff0055, #ffdd00); }
-        .timer-bottom #timer-animal { top: -45px; left: 0%; transform: translateX(-50%); }
+        .timer-bottom #progress-bar { width: var(--progress); height: 100%; background: linear-gradient(90deg, #ff0055, #ffdd00); }
+        .timer-bottom #timer-animal { left: var(--progress); top: -50px; transform: translateX(-50%); }
 
+        /* Top Timer */
         .timer-top { top: -40px; left: 5%; width: 90%; height: 25px; }
-        .timer-top #progress-bar { width: 0%; height: 100%; background: linear-gradient(90deg, #00ffaa, #0055ff); }
-        .timer-top #timer-animal { top: 10px; left: 0%; transform: translateX(-50%); }
+        .timer-top #progress-bar { width: var(--progress); height: 100%; background: linear-gradient(90deg, #00ffaa, #0055ff); }
+        .timer-top #timer-animal { left: var(--progress); top: 5px; transform: translateX(-50%); }
 
-        /* Vertical Timers (Left & Right) */
+        /* Left Timer (Vertical) */
         .timer-left { top: 5%; left: -40px; width: 25px; height: 90%; }
-        .timer-left #progress-bar { width: 100%; height: 0%; background: linear-gradient(180deg, #ff0055, #ffdd00); }
-        .timer-left #timer-animal { left: 30px; top: 0%; transform: translateY(-50%); }
+        .timer-left #progress-bar { width: 100%; height: var(--progress); background: linear-gradient(180deg, #ffdd00, #00ffaa); }
+        .timer-left #timer-animal { top: var(--progress); left: 30px; transform: translateY(-50%); }
 
+        /* Right Timer (Vertical) */
         .timer-right { top: 5%; right: -40px; width: 25px; height: 90%; }
-        .timer-right #progress-bar { width: 100%; height: 0%; background: linear-gradient(180deg, #9900ff, #ff0055); }
-        .timer-right #timer-animal { left: -50px; top: 0%; transform: translateY(-50%); }
-
+        .timer-right #progress-bar { width: 100%; height: var(--progress); background: linear-gradient(180deg, #0055ff, #ff0055); }
+        .timer-right #timer-animal { top: var(--progress); left: -65px; transform: translateY(-50%); }
 
         /* Start Screen */
         #start-screen {
@@ -217,11 +216,12 @@
             bgContainer.appendChild(animal);
         }
 
-        // --- REAL ANIMATED GIFS INJECTION ---
-        // Replace these URLs with any transparent animal GIFs you find online!
+        // --- FIXED REAL ANIMATED GIFS INJECTION ---
+        // Using reliable transparent GIF links from Tenor that allow hotlinking
         const animalGifs = [
-            "https://media.giphy.com/media/l41lOjeQ0AOrJt0C4/giphy.gif", // Example Pixel Cat
-            "https://media.giphy.com/media/3o7aD2d7hy9ktXNDP2/giphy.gif" // Example Dog
+            "https://media.tenor.com/On7kvXhzcg4AAAAi/dog-walking.gif", // Pixel Dog
+            "https://media.tenor.com/cO-B04Gz6m8AAAAi/pixel-cat.gif", // Pixel Cat
+            "https://media.tenor.com/t3x3aM4AwtIAAAAi/cat-walk.gif" // Animated walking cat
         ];
         
         function spawnWalkingGif() {
@@ -229,17 +229,20 @@
             const img = document.createElement('img');
             img.src = animalGifs[Math.floor(Math.random() * animalGifs.length)];
             img.className = 'walking-gif';
+            
+            // Hide image if the link fails to load for any reason
+            img.onerror = function() { this.style.display = 'none'; };
+
             img.style.top = (Math.random() * 80 + 10) + 'vh'; // Random height
             img.style.animationDuration = (Math.random() * 5 + 10) + 's'; // Walks across in 10-15s
             
             gifContainer.appendChild(img);
 
-            // Remove it after it walks off screen
+            // Remove it after it walks off screen to keep the page running smooth
             setTimeout(() => { img.remove(); }, 16000); 
         }
         // Spawn a new animal every 8 seconds
         setInterval(spawnWalkingGif, 8000);
-
 
         // --- AUDIO ---
         function playConfettiSound() {
@@ -282,36 +285,28 @@
             const newPos = positions[currentQuestionIndex % 4]; 
             timerContainer.classList.add(newPos);
 
-            // Reset Timer styles before starting
-            document.getElementById('progress-bar').style.width = '0%';
-            document.getElementById('progress-bar').style.height = '0%';
+            // Reset Timer Variable to 0 before starting
+            timerContainer.style.setProperty('--progress', '0%');
             
-            startTimer(newPos);
+            startTimer();
         }
 
-        function startTimer(position) {
-            const progressBar = document.getElementById('progress-bar');
-            const timerAnimal = document.getElementById('timer-animal');
+        function startTimer() {
+            const timerContainer = document.getElementById('timer-container');
             
+            // Clear any old timer just to be safe
+            if(gameTimerReq) cancelAnimationFrame(gameTimerReq);
+
             let startTime = null;
             const duration = 10000; 
-            const isVertical = position === 'timer-left' || position === 'timer-right';
 
             function updateTimer(timestamp) {
                 if (!startTime) startTime = timestamp;
                 let progress = timestamp - startTime;
                 let percentage = Math.min((progress / duration) * 100, 100);
                 
-                // Animate differently based on where the timer is!
-                if (isVertical) {
-                    progressBar.style.height = percentage + '%';
-                    timerAnimal.style.top = percentage + '%';
-                    timerAnimal.style.left = ''; // Clear horizontal
-                } else {
-                    progressBar.style.width = percentage + '%';
-                    timerAnimal.style.left = percentage + '%';
-                    timerAnimal.style.top = ''; // Clear vertical depending on CSS setup
-                }
+                // Update the single CSS variable which moves both the bar and the Fox!
+                timerContainer.style.setProperty('--progress', percentage + '%');
 
                 if (progress < duration) {
                     gameTimerReq = requestAnimationFrame(updateTimer);
