@@ -333,9 +333,10 @@
     });
   }
 
-  // 3. COPY & POP EFFECT
+  
+ // 3. COPY & POP EFFECT
   function copyEmoji(e, emoji) {
-    e.preventDefault();
+    // e.preventDefault(); REMOVED so the <a> tag works!
     navigator.clipboard.writeText(emoji).then(() => {
       const toast = document.getElementById('toast');
       toast.innerText = `Copied ${emoji}!`;
