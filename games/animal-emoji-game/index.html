@@ -3,8 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Identify the Animal Emoji Game</title>
+    <title>Identify the Animal Emoji Puzzle Game</title>
     <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700&display=swap" rel="stylesheet">
+    
     <style>
         /* Global Styles & Hiding Cursor during gameplay */
         body, html {
@@ -12,9 +14,9 @@
             padding: 0;
             width: 100vw;
             height: 100vh;
-            background-color: #1a1a2e;
+            background: radial-gradient(circle, #2b0055 0%, #0a0a1a 100%);
             color: white;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: 'Nunito', sans-serif;
             overflow: hidden;
             display: flex;
             justify-content: center;
@@ -35,96 +37,180 @@
             z-index: 0;
             pointer-events: none;
             overflow: hidden;
-            opacity: 0.15;
-            font-size: 3rem;
+            opacity: 0.2;
+            font-size: 3.5rem;
+            filter: drop-shadow(0 0 10px rgba(255,255,255,0.3));
         }
         .bg-animal {
             position: absolute;
             animation: floatBackground linear infinite;
         }
         @keyframes floatBackground {
-            0% { transform: translate(-100px, 110vh) rotate(0deg); }
-            100% { transform: translate(100vw, -100px) rotate(360deg); }
+            0% { transform: translate(-100px, 110vh) rotate(0deg) scale(0.8); }
+            50% { transform: translate(50vw, 50vh) rotate(180deg) scale(1.2); }
+            100% { transform: translate(100vw, -100px) rotate(360deg) scale(0.8); }
         }
 
-        /* Main Game Area */
-        #game-container {
+        /* Main Game Area with Colorful Glowing Border */
+        #game-wrapper {
             position: relative;
             z-index: 10;
-            text-align: center;
-            width: 80%;
-            max-width: 800px;
+            width: 85%;
+            max-width: 900px;
             display: none;
+            border-radius: 30px;
+            /* Animated Gradient Border Magic */
+            background: linear-gradient(45deg, #ff0055, #ffdd00, #00ffaa, #0055ff, #9900ff, #ff0055);
+            background-size: 400%;
+            animation: gradientBorder 8s ease infinite;
+            padding: 8px; /* Thickness of the border */
+            box-shadow: 0 0 30px rgba(0, 255, 255, 0.4), 0 0 60px rgba(255, 0, 255, 0.4);
+        }
+        @keyframes gradientBorder {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
         }
 
-        /* Animations for Question Emojis */
-        .emoji-display {
-            font-size: 8rem;
-            margin-bottom: 20px;
-            display: inline-block;
-            animation: bounceWobble 2s infinite ease-in-out;
+        #game-container {
+            background: rgba(15, 15, 35, 0.85);
+            backdrop-filter: blur(15px);
+            border-radius: 24px;
+            padding: 40px 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
+
+        /* Top Header Info */
+        #question-number {
+            color: #00ffaa;
+            font-size: 1.8rem;
+            margin: 0;
+            font-family: 'Fredoka One', cursive;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(0, 255, 170, 0.5);
+        }
+        .prompt-text {
+            font-size: 2.2rem;
+            color: #fff;
+            margin-top: 10px;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-shadow: 2px 2px 0px #ff0055;
+        }
+
+        /* Animations for Question Puzzles */
+        #content-area {
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+        .puzzle-display {
+            font-size: 7rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            animation: bounceWobble 2.5s infinite ease-in-out;
+        }
+        .text-clue {
+            font-family: 'Fredoka One', cursive;
+            background: -webkit-linear-gradient(#ffdd00, #ff8800);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 5rem;
+            text-transform: uppercase;
+            filter: drop-shadow(4px 4px 0px #333);
+        }
+        .plus {
+            font-size: 4rem;
+            color: #ff0055;
+            font-weight: bold;
+            text-shadow: 0 0 15px #ff0055;
+            animation: pulse 1s infinite alternate;
+        }
+        
         @keyframes bounceWobble {
-            0%, 100% { transform: translateY(0) rotate(-5deg); }
-            50% { transform: translateY(-20px) rotate(5deg); }
+            0%, 100% { transform: translateY(0) scale(1); }
+            50% { transform: translateY(-15px) scale(1.05); }
+        }
+        @keyframes pulse {
+            0% { transform: scale(0.9); opacity: 0.8; }
+            100% { transform: scale(1.1); opacity: 1; }
         }
 
         /* Animations for Answer Reveal (Zoom Out) */
         .answer-display {
-            font-size: 5rem;
-            font-weight: bold;
-            color: #ffd700;
+            font-family: 'Fredoka One', cursive;
+            font-size: 5.5rem;
+            color: #fff;
             text-transform: uppercase;
             letter-spacing: 5px;
-            text-shadow: 4px 4px 0px #ff0055, 8px 8px 0px #4a00e0;
+            text-shadow: 5px 5px 0px #0055ff, 10px 10px 0px #ff0055;
             animation: zoomOut 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
         }
         @keyframes zoomOut {
-            0% { transform: scale(3); opacity: 0; }
-            100% { transform: scale(1); opacity: 1; }
+            0% { transform: scale(2.5) rotate(10deg); opacity: 0; }
+            100% { transform: scale(1) rotate(0deg); opacity: 1; }
         }
 
         /* Progress Bar and Timer */
         #timer-container {
-            width: 100%;
-            height: 20px;
-            background-color: #333;
-            border-radius: 10px;
+            width: 90%;
+            height: 25px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
             margin-top: 50px;
             position: relative;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.5);
+            border: 2px solid #333;
         }
         #progress-bar {
             height: 100%;
             width: 0%;
-            background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
-            border-radius: 10px;
+            background: linear-gradient(90deg, #ff0055, #ffdd00, #00ffaa);
+            border-radius: 20px;
+            transition: width 0.1s linear;
         }
         #timer-animal {
             position: absolute;
-            top: -35px;
+            top: -40px;
             left: 0%;
-            font-size: 2.5rem;
+            font-size: 3rem;
             transform: translateX(-50%);
+            filter: drop-shadow(0 5px 5px rgba(0,0,0,0.5));
         }
 
         /* UI Screens */
         #start-screen {
             z-index: 20;
             text-align: center;
+            background: rgba(0,0,0,0.7);
+            padding: 50px;
+            border-radius: 20px;
+            border: 2px solid #ffdd00;
         }
+        h1 { font-family: 'Fredoka One', cursive; font-size: 4rem; margin: 0 0 20px 0; color: #ffdd00; }
+        p { font-size: 1.5rem; margin-bottom: 30px; }
         button {
-            padding: 20px 40px;
-            font-size: 2rem;
-            background: #ff0055;
+            padding: 20px 50px;
+            font-size: 2.5rem;
+            font-family: 'Fredoka One', cursive;
+            background: linear-gradient(45deg, #ff0055, #ff8800);
             color: white;
             border: none;
             border-radius: 50px;
             cursor: pointer;
-            box-shadow: 0 10px 20px rgba(255, 0, 85, 0.4);
-            transition: transform 0.2s;
+            box-shadow: 0 10px 30px rgba(255, 0, 85, 0.6);
+            transition: transform 0.2s, box-shadow 0.2s;
         }
         button:hover {
-            transform: scale(1.1);
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 15px 40px rgba(255, 0, 85, 0.8);
         }
     </style>
 </head>
@@ -133,56 +219,60 @@
     <div id="background-container"></div>
 
     <div id="start-screen">
-        <h1>Identify the Animal Emoji Game!</h1>
-        <p>Click start, move your mouse off-screen, and start recording!</p>
-        <button onclick="startGame()">Start Game</button>
+        <h1>Emoji Animal Puzzles!</h1>
+        <p>Ready your screen recorder. The game auto-plays!</p>
+        <button onclick="startGame()">START GAME</button>
     </div>
 
-    <div id="game-container">
-        <h2 id="question-number" style="color: #4facfe; font-size: 2rem;">Question 1 / 30</h2>
-        
-        <div id="content-area" style="min-height: 250px; display: flex; align-items: center; justify-content: center;">
-            <div id="emoji-text" class="emoji-display"></div>
-        </div>
+    <div id="game-wrapper">
+        <div id="game-container">
+            <h2 id="question-number">Question 1 / 30</h2>
+            <div class="prompt-text">Can you identify this animal?</div>
+            
+            <div id="content-area">
+                <div id="emoji-text" class="puzzle-display"></div>
+            </div>
 
-        <div id="timer-container">
-            <div id="progress-bar"></div>
-            <div id="timer-animal">🐢</div> </div>
+            <div id="timer-container">
+                <div id="progress-bar"></div>
+                <div id="timer-animal">🚀</div> </div>
+        </div>
     </div>
 
     <script>
-        // --- 1. FULL 30 QUESTION GAME DATA ---
+        // --- 1. FULL 30 PUZZLE DATA (Mixed Text & Emojis) ---
+        // Format: Clue 1 + Clue 2
         const questions = [
-            { emojis: "🐼", answer: "Panda" },
-            { emojis: "🌊🐎", answer: "Seahorse" },
-            { emojis: "⭐🐟", answer: "Starfish" },
-            { emojis: "❄️🐻", answer: "Polar Bear" },
-            { emojis: "🔥🪰", answer: "Firefly" },
-            { emojis: "🐱🐟", answer: "Catfish" },
-            { emojis: "🕷️🐒", answer: "Spider Monkey" },
-            { emojis: "🦲🦅", answer: "Bald Eagle" },
-            { emojis: "🐂🐸", answer: "Bullfrog" },
-            { emojis: "👩🐞", answer: "Ladybug" },
-            { emojis: "🍯🐝", answer: "Honeybee" },
-            { emojis: "🔵🐋", answer: "Blue Whale" },
-            { emojis: "⬛🐻", answer: "Black Bear" },
-            { emojis: "🐅🦈", answer: "Tiger Shark" },
-            { emojis: "👑🐍", answer: "King Cobra" },
-            { emojis: "🗡️🐟", answer: "Swordfish" },
-            { emojis: "🦘", answer: "Kangaroo" },
-            { emojis: "🦒", answer: "Giraffe" },
-            { emojis: "🐘", answer: "Elephant" },
-            { emojis: "🦉", answer: "Owl" },
-            { emojis: "🐧", answer: "Penguin" },
-            { emojis: "🐪", answer: "Camel" },
-            { emojis: "🐬", answer: "Dolphin" },
-            { emojis: "🦩", answer: "Flamingo" },
-            { emojis: "🦥", answer: "Sloth" },
-            { emojis: "🦨", answer: "Skunk" },
-            { emojis: "🦝", answer: "Raccoon" },
-            { emojis: "🦦", answer: "Otter" },
-            { emojis: "🦫", answer: "Beaver" },
-            { emojis: "🦚", answer: "Peacock" }
+            { puzzle: "🌊 <span class='plus'>+</span> 🐎", answer: "Seahorse" },
+            { puzzle: "<span class='text-clue'>SNOW</span> <span class='plus'>+</span> 🐆", answer: "Snow Leopard" },
+            { puzzle: "🐈 <span class='plus'>+</span> <span class='text-clue'>FISH</span>", answer: "Catfish" },
+            { puzzle: "<span class='text-clue'>KING</span> <span class='plus'>+</span> 🐍", answer: "King Cobra" },
+            { puzzle: "🕷️ <span class='plus'>+</span> 🐒", answer: "Spider Monkey" },
+            { puzzle: "🍯 <span class='plus'>+</span> 🐝", answer: "Honeybee" },
+            { puzzle: "<span class='text-clue'>LADY</span> <span class='plus'>+</span> 🐞", answer: "Ladybug" },
+            { puzzle: "🐂 <span class='plus'>+</span> <span class='text-clue'>FROG</span>", answer: "Bullfrog" },
+            { puzzle: "⭐ <span class='plus'>+</span> 🐟", answer: "Starfish" },
+            { puzzle: "<span class='text-clue'>RED</span> <span class='plus'>+</span> 🐼", answer: "Red Panda" },
+            { puzzle: "🔨 <span class='plus'>+</span> 🦈", answer: "Hammerhead" },
+            { puzzle: "🐯 <span class='plus'>+</span> <span class='text-clue'>SHARK</span>", answer: "Tiger Shark" },
+            { puzzle: "🦲 <span class='plus'>+</span> 🦅", answer: "Bald Eagle" },
+            { puzzle: "<span class='text-clue'>BEARD</span> <span class='plus'>+</span> 🐉", answer: "Bearded Dragon" },
+            { puzzle: "🦁 <span class='plus'>+</span> 🐟", answer: "Lionfish" },
+            { puzzle: "🤡 <span class='plus'>+</span> <span class='text-clue'>FISH</span>", answer: "Clownfish" },
+            { puzzle: "🌞 <span class='plus'>+</span> 🐻", answer: "Sun Bear" },
+            { puzzle: "<span class='text-clue'>ZEBRA</span> <span class='plus'>+</span> 🦈", answer: "Zebra Shark" },
+            { puzzle: "🐆 <span class='plus'>+</span> <span class='text-clue'>FROG</span>", answer: "Leopard Frog" },
+            { puzzle: "🏔️ <span class='plus'>+</span> 🐐", answer: "Mountain Goat" },
+            { puzzle: "💧 <span class='plus'>+</span> 🐉", answer: "Water Dragon" },
+            { puzzle: "<span class='text-clue'>WOOD</span> <span class='plus'>+</span> 🦆", answer: "Wood Duck" },
+            { puzzle: "🛡️ <span class='plus'>+</span> 🐭", answer: "Armadillo" },
+            { puzzle: "<span class='text-clue'>POLAR</span> <span class='plus'>+</span> 🐻", answer: "Polar Bear" },
+            { puzzle: "🗡️ <span class='plus'>+</span> 🐟", answer: "Swordfish" },
+            { puzzle: "🔵 <span class='plus'>+</span> <span class='text-clue'>WHALE</span>", answer: "Blue Whale" },
+            { puzzle: "<span class='text-clue'>GUINEA</span> <span class='plus'>+</span> 🐷", answer: "Guinea Pig" },
+            { puzzle: "🏜️ <span class='plus'>+</span> 🦊", answer: "Desert Fox" },
+            { puzzle: "🦇 <span class='plus'>+</span> <span class='text-clue'>FISH</span>", answer: "Batfish" },
+            { puzzle: "<span class='text-clue'>GHOST</span> <span class='plus'>+</span> 🦇", answer: "Ghost Bat" }
         ];
 
         let currentQuestionIndex = 0;
@@ -190,23 +280,22 @@
 
         // --- 2. DYNAMIC BACKGROUND LOGIC ---
         const bgContainer = document.getElementById('background-container');
-        const bgAnimals = ['🐘', '🦒', '🐅', '🐒', '🦓', '🦘', '🦩', '🦚', '🐢', '🦋'];
+        const bgAnimals = ['🦁', '🐯', '🐼', '🐨', '🐸', '🐙', '🐬', '🦋', '🦖', '🦄'];
         
         function createBackgroundAnimals() {
-            for (let i = 0; i < 20; i++) {
+            for (let i = 0; i < 25; i++) {
                 let animal = document.createElement('div');
                 animal.className = 'bg-animal';
                 animal.innerText = bgAnimals[Math.floor(Math.random() * bgAnimals.length)];
                 animal.style.left = Math.random() * 100 + 'vw';
-                animal.style.animationDuration = (Math.random() * 15 + 10) + 's'; // 10s to 25s
+                animal.style.animationDuration = (Math.random() * 12 + 8) + 's'; 
                 animal.style.animationDelay = (Math.random() * 10) + 's';
                 bgContainer.appendChild(animal);
             }
         }
         createBackgroundAnimals();
 
-        // --- 3. AUDIO GENERATOR (Web Audio API) ---
-        // Generates a digital "Ta-Da!" pop sound directly from code
+        // --- 3. AUDIO GENERATOR ---
         function playConfettiSound() {
             if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
             if (audioCtx.state === 'suspended') audioCtx.resume();
@@ -217,29 +306,25 @@
             osc.connect(gain);
             gain.connect(audioCtx.destination);
             
-            // Pop sound effect
-            osc.type = 'sine';
-            osc.frequency.setValueAtTime(600, audioCtx.currentTime);
-            osc.frequency.exponentialRampToValueAtTime(1200, audioCtx.currentTime + 0.1);
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(400, audioCtx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(1500, audioCtx.currentTime + 0.1);
             
             gain.gain.setValueAtTime(0, audioCtx.currentTime);
-            gain.gain.linearRampToValueAtTime(0.5, audioCtx.currentTime + 0.05);
-            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.4);
+            gain.gain.linearRampToValueAtTime(0.4, audioCtx.currentTime + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.5);
             
             osc.start(audioCtx.currentTime);
-            osc.stop(audioCtx.currentTime + 0.5);
+            osc.stop(audioCtx.currentTime + 0.6);
         }
 
-        // --- 4. GAME CONTROLLER LOGIC ---
+        // --- 4. GAME CONTROLLER ---
         function startGame() {
-            // Hide start screen, show game, hide cursor
             document.getElementById('start-screen').style.display = 'none';
-            document.getElementById('game-container').style.display = 'block';
+            document.getElementById('game-wrapper').style.display = 'block';
             document.body.classList.add('game-active');
             
-            // Initialize Audio Context on user interaction
             audioCtx = new (window.AudioContext || window.webkitAudioContext)();
-
             showQuestion();
         }
 
@@ -251,9 +336,10 @@
 
             const qData = questions[currentQuestionIndex];
             document.getElementById('question-number').innerText = `Question ${currentQuestionIndex + 1} / ${questions.length}`;
+            document.querySelector('.prompt-text').style.display = 'block';
             
             const contentArea = document.getElementById('content-area');
-            contentArea.innerHTML = `<div class="emoji-display">${qData.emojis}</div>`;
+            contentArea.innerHTML = `<div class="puzzle-display">${qData.puzzle}</div>`;
             
             startTimer();
         }
@@ -263,7 +349,7 @@
             const timerAnimal = document.getElementById('timer-animal');
             
             let startTime = null;
-            const duration = 10000; // 10 seconds
+            const duration = 10000; // 10 seconds per puzzle
 
             function updateTimer(timestamp) {
                 if (!startTime) startTime = timestamp;
@@ -286,18 +372,17 @@
             const qData = questions[currentQuestionIndex];
             const contentArea = document.getElementById('content-area');
             
-            // Show Answer with Zoom Out Effect
+            document.querySelector('.prompt-text').style.display = 'none'; // Hide prompt during answer
             contentArea.innerHTML = `<div class="answer-display">${qData.answer}</div>`;
             
-            // Trigger Confetti and generated audio
             confetti({
-                particleCount: 150,
-                spread: 70,
-                origin: { y: 0.6 }
+                particleCount: 200,
+                spread: 100,
+                origin: { y: 0.6 },
+                colors: ['#ff0055', '#ffdd00', '#00ffaa', '#0055ff']
             });
             playConfettiSound();
 
-            // Wait 4 seconds on the answer screen, then go to next question
             setTimeout(() => {
                 currentQuestionIndex++;
                 showQuestion();
@@ -306,10 +391,12 @@
 
         function endGame() {
             const contentArea = document.getElementById('content-area');
-            contentArea.innerHTML = `<div class="answer-display">THANKS FOR PLAYING!</div>`;
+            document.querySelector('.prompt-text').style.display = 'none';
+            contentArea.innerHTML = `<div class="answer-display">YOU DID IT!</div>`;
             document.getElementById('timer-container').style.display = 'none';
             document.getElementById('question-number').style.display = 'none';
             document.body.classList.remove('game-active');
+            confetti({ particleCount: 500, spread: 160, origin: { y: 0.4 }});
         }
     </script>
 </body>
