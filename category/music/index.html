@@ -488,13 +488,16 @@
   }
 
   // 3. COPY & NEON CONFETTI LOGIC
+ // 3. COPY & NAVIGATE LOGIC
   function copyEmoji(e, emoji) {
-    e.preventDefault(); // Prevent navigating for the demo
+    // We removed e.preventDefault() so the <a> link works normally!
+    
+    // This instantly copies the emoji to the clipboard right before the new page loads
     navigator.clipboard.writeText(emoji).then(() => {
       const toast = document.getElementById('toast');
-      toast.classList.add('show');
-      setTimeout(() => toast.classList.remove('show'), 2000);
-      
+      if (toast) {
+        toast.classList.add('show');
+      }
       createConfetti(e.clientX, e.clientY);
     });
   }
