@@ -448,9 +448,9 @@
     });
   }
 
-  // 3. COPY & NATURE CONFETTI LOGIC
+   // 3. COPY & NATURE CONFETTI LOGIC
   function copyEmoji(e, emoji) {
-    e.preventDefault(); // Prevent navigating to the link immediately for the demo
+    // e.preventDefault(); REMOVED so the links work!
     navigator.clipboard.writeText(emoji).then(() => {
       const toast = document.getElementById('toast');
       toast.classList.add('show');
