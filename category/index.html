@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>All Emoji Categories 📚 – Meanings & Usage | SmileyMeaning</title>
+  <meta name="description" content="Browse our complete directory of emoji categories. From Joy and Love to Slang and Hand Gestures, find the exact emoji meaning you are looking for.">
+  <link rel="canonical" href="https://smileymeaning.com/category/" />
+
+  <meta property="og:title" content="All Emoji Categories 📚 – SmileyMeaning" />
+  <meta property="og:description" content="Explore our massive library of emoji meanings organized by category, emotion, and aesthetic." />
+  <meta property="og:url" content="https://smileymeaning.com/category/" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="/static/style.css" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <style>
+    /* ===== MASTER CATEGORY DIRECTORY STYLES ===== */
+
+    /* 1. Subtle Animated Gradient Background */
+    body {
+      background: linear-gradient(-45deg, #f8f9fa, #eef2f3, #fdfbfb, #f3f4f6);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* 2. Hero Section */
+    .directory-hero {
+      padding: 80px 20px 50px;
+      text-align: center;
+      position: relative;
+    }
+
+    .directory-hero .main-icon {
+      font-size: 70px;
+      display: inline-block;
+      margin-bottom: 10px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0px); }
+    }
+
+    .directory-hero h1 {
+      font-size: 2.8rem;
+      color: #2d3436;
+      margin-bottom: 15px;
+      letter-spacing: -0.5px;
+    }
+
+    .directory-hero p {
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 1.15rem;
+      color: #636e72;
+      line-height: 1.6;
+    }
+
+    /* 3. The Grid (Bento Box Style) */
+    .master-grid-container {
+      max-width: 1200px;
+      margin: 0 auto 100px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    /* 4. Individual Category Cards */
+    .cat-card {
+      background: rgba(255, 255, 255, 0.85);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      border-radius: 24px;
+      padding: 30px 25px;
+      text-decoration: none;
+      color: #2d3436;
+      display: flex;
+      flex-direction: column;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Hover Effects */
+    .cat-card:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+      background: #ffffff;
+      z-index: 10;
+    }
+
+    /* Top Accent Line */
+    .cat-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 5px;
+      background: linear-gradient(90deg, #a18cd1 0%, #fbc2eb 100%);
+      opacity: 0.5;
+      transition: opacity 0.3s;
+    }
+    .cat-card:hover::before { opacity: 1; }
+
+    /* Card Typography & Layout */
+    .cat-card .cat-header {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .cat-card .cat-icon {
+      font-size: 36px;
+      background: #f8f9fa;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 16px;
+      box-shadow: inset 0 2px 5px rgba(0,0,0,0.02);
+      transition: transform 0.3s;
+    }
+
+    .cat-card:hover .cat-icon {
+      transform: scale(1.1) rotate(5deg);
+    }
+
+    .cat-card h2 {
+      font-size: 1.3rem;
+      margin: 0;
+      font-weight: 700;
+    }
+
+    .cat-card p {
+      font-size: 0.95rem;
+      color: #636e72;
+      line-height: 1.5;
+      margin: 0 0 20px 0;
+      flex-grow: 1;
+    }
+
+    /* Sample Emojis Pill */
+    .sample-emojis {
+      background: #f1f2f6;
+      padding: 10px 15px;
+      border-radius: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 1.2rem;
+      border: 1px solid #dfe4ea;
+      transition: background 0.3s;
+    }
+
+    .cat-card:hover .sample-emojis {
+      background: #fff;
+      border-color: #dcdde1;
+    }
+
+    .sample-text {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #a4b0be;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+      .directory-hero h1 { font-size: 2.2rem; }
+      .master-grid-container { gap: 15px; }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <a href="/">😊 SmileyMeaning</a>
+      </div>
+      <nav class="top-nav">
+        <a href="/all-emojis/">📋 All Emojis</a>
+        <a href="/quiz/">🧩 Quiz</a>
+        <a href="/emoji-mixer/">🎛️ Emoji Mixer</a>
+        <a href="/emoji-combo/">➕ Emoji Combo</a>
+        <a href="/emoji-history/">📖 History</a>
+        <a href="/trending-emojis/">🔥 Trending Emojis</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="directory-hero">
+    <span class="main-icon">📚</span>
+    <h1>Emoji Categories Directory</h1>
+    <p>
+      Looking for the perfect reaction? Browse our massive library organized by emotion, aesthetic, and internet slang to find exactly what you need.
+    </p>
+  </section>
+
+  <section class="master-grid-container">
+
+    <a href="/category/joy/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">😂</div>
+        <h2>Joy & Happiness</h2>
+      </div>
+      <p>From polite smiles to dying of laughter. Express pure positivity and internet humor.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🤣 😊 ✨ 💀</span>
+      </div>
+    </a>
+
+    <a href="/category/love/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">😍</div>
+        <h2>Love & Romance</h2>
+      </div>
+      <p>The language of digital affection. Perfect for flirting, dates, and showing appreciation.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>😘 💌 💑 🥰</span>
+      </div>
+    </a>
+
+    <a href="/category/hearts/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">❤️</div>
+        <h2>Hearts</h2>
+      </div>
+      <p>Every color, shape, and style of heart emoji decoded for its true hidden meaning.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>💖 💔 🖤 💚</span>
+      </div>
+    </a>
+
+    <a href="/category/hand-gestures/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">✌️</div>
+        <h2>Hand Gestures</h2>
+      </div>
+      <p>Point, wave, or high-five. The ultimate collection of physical expressions.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🫶 🙏 👏 🫵</span>
+      </div>
+    </a>
+
+    <a href="/category/food-and-drink/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🍕</div>
+        <h2>Food & Drink</h2>
+      </div>
+      <p>Delicious treats, aesthetic brunches, and the emojis used for spilling the 'tea.'</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>☕ 🍻 🍿 🥑</span>
+      </div>
+    </a>
+
+    <a href="/category/nature-and-animals/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🌿</div>
+        <h2>Nature & Animals</h2>
+      </div>
+      <p>Wildlife, weather, and slang. Discover who the real G.O.A.T. and Snakes are.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🐐 🦋 🌊 🐍</span>
+      </div>
+    </a>
+
+    <a href="/category/attitude/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">💅</div>
+        <h2>Attitude & Sass</h2>
+      </div>
+      <p>For when you are feeling unbothered, sarcastic, or ready to shut down a bad take.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🙄 🤡 🗿 🤠</span>
+      </div>
+    </a>
+
+    <a href="/category/sadness/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">😭</div>
+        <h2>Sadness & Grief</h2>
+      </div>
+      <p>Expressing heartbreak, exhaustion, and the famous 'puppy dog' pleading eyes.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>😢 🥺 😩 😔</span>
+      </div>
+    </a>
+
+    <a href="/category/anger/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">😡</div>
+        <h2>Anger & Frustration</h2>
+      </div>
+      <p>Let out some steam! For the moments when you are completely fed up.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🤬 😤 😾 😖</span>
+      </div>
+    </a>
+
+    <a href="/category/fear/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">😱</div>
+        <h2>Fear & Spooky</h2>
+      </div>
+      <p>Horror movies, Halloween aesthetics, and the ultimate emojis for 'cringing.'</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🫣 👻 😨 😰</span>
+      </div>
+    </a>
+
+    <a href="/category/sick/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🤒</div>
+        <h2>Sick & Health</h2>
+      </div>
+      <p>Feeling under the weather, healthcare symbols, and surviving allergies.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🤢 😷 🤧 🏥</span>
+      </div>
+    </a>
+
+    <a href="/category/celebration/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🎉</div>
+        <h2>Celebration</h2>
+      </div>
+      <p>Birthdays, graduations, and popping the champagne for major milestones.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🎂 🎓 🏆 🚀</span>
+      </div>
+    </a>
+
+    <a href="/category/thinking/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🤔</div>
+        <h2>Thinking & Secrets</h2>
+      </div>
+      <p>Deep thoughts, keeping quiet, and keeping your eyes peeled for internet drama.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>👀 🤫 🕵️ 🤐</span>
+      </div>
+    </a>
+
+    <a href="/category/surprise/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🤯</div>
+        <h2>Surprise & Shock</h2>
+      </div>
+      <p>Mind-blowing realizations, dropping jaws, and unexpected plot twists.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>😲 😳 🫢 🙀</span>
+      </div>
+    </a>
+
+    <a href="/category/activities-and-hobbies/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🎮</div>
+        <h2>Activities & Hobbies</h2>
+      </div>
+      <p>Video games, outdoor survival, sports, and everything you do for fun.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🏕️ 🏊 🎨 🎯</span>
+      </div>
+    </a>
+
+    <a href="/category/music/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🎵</div>
+        <h2>Music & Audio</h2>
+      </div>
+      <p>Instruments, loud speakers, and nostalgic retro media formats.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🎸 🎧 📻 🔊</span>
+      </div>
+    </a>
+
+    <a href="/category/clothing-and-accessories/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🧢</div>
+        <h2>Clothing & Accessories</h2>
+      </div>
+      <p>Fashion, style, and slang terms like calling out someone's 'Cap.'</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>👑 💅 👗 🕶️</span>
+      </div>
+    </a>
+
+    <a href="/category/flags/" class="cat-card">
+      <div class="cat-header">
+        <div class="cat-icon">🚩</div>
+        <h2>Flags & Symbols</h2>
+      </div>
+      <p>Warning signs, pride representations, and global markers.</p>
+      <div class="sample-emojis">
+        <span class="sample-text">Includes</span>
+        <span>🏳️‍🌈 🏁 🎌 🏴</span>
+      </div>
+    </a>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 SmileyMeaning.com</p>
+    <nav class="footer-links">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/terms/">Terms</a>
+      <a href="/cookie-policy/">Cookie Policy</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
