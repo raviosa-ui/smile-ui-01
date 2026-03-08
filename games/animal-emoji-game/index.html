@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identify the Animal Emoji Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <style>
+        /* Global Styles & Hiding Cursor during gameplay */
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: #1a1a2e;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        .game-active {
+            cursor: none; /* Hides cursor while recording */
+        }
+
+        /* Dynamic Background */
+        #background-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 0;
+            pointer-events: none;
+            overflow: hidden;
+            opacity: 0.15;
+            font-size: 3rem;
+        }
+        .bg-animal {
+            position: absolute;
+            animation: floatBackground linear infinite;
+        }
+        @keyframes floatBackground {
+            0% { transform: translate(-100px, 110vh) rotate(0deg); }
+            100% { transform: translate(100vw, -100px) rotate(360deg); }
+        }
+
+        /* Main Game Area */
+        #game-container {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            width: 80%;
+            max-width: 800px;
+            display: none;
+        }
+
+        /* Animations for Question Emojis */
+        .emoji-display {
+            font-size: 8rem;
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: bounceWobble 2s infinite ease-in-out;
+        }
+        @keyframes bounceWobble {
+            0%, 100% { transform: translateY(0) rotate(-5deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        /* Animations for Answer Reveal (Zoom Out) */
+        .answer-display {
+            font-size: 5rem;
+            font-weight: bold;
+            color: #ffd700;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            text-shadow: 4px 4px 0px #ff0055, 8px 8px 0px #4a00e0;
+            animation: zoomOut 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+        @keyframes zoomOut {
+            0% { transform: scale(3); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Progress Bar and Timer */
+        #timer-container {
+            width: 100%;
+            height: 20px;
+            background-color: #333;
+            border-radius: 10px;
+            margin-top: 50px;
+            position: relative;
+        }
+        #progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #00f2fe 0%, #4facfe 100%);
+            border-radius: 10px;
+        }
+        #timer-animal {
+            position: absolute;
+            top: -35px;
+            left: 0%;
+            font-size: 2.5rem;
+            transform: translateX(-50%);
+        }
+
+        /* UI Screens */
+        #start-screen {
+            z-index: 20;
+            text-align: center;
+        }
+        button {
+            padding: 20px 40px;
+            font-size: 2rem;
+            background: #ff0055;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 10px 20px rgba(255, 0, 85, 0.4);
+            transition: transform 0.2s;
+        }
+        button:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div id="background-container"></div>
+
+    <div id="start-screen">
+        <h1>Identify the Animal Emoji Game!</h1>
+        <p>Click start, move your mouse off-screen, and start recording!</p>
+        <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div id="game-container">
+        <h2 id="question-number" style="color: #4facfe; font-size: 2rem;">Question 1 / 30</h2>
+        
+        <div id="content-area" style="min-height: 250px; display: flex; align-items: center; justify-content: center;">
+            <div id="emoji-text" class="emoji-display"></div>
+        </div>
+
+        <div id="timer-container">
+            <div id="progress-bar"></div>
+            <div id="timer-animal">🐢</div> </div>
+    </div>
+
+    <script>
+        // --- 1. FULL 30 QUESTION GAME DATA ---
+        const questions = [
+            { emojis: "🐼", answer: "Panda" },
+            { emojis: "🌊🐎", answer: "Seahorse" },
+            { emojis: "⭐🐟", answer: "Starfish" },
+            { emojis: "❄️🐻", answer: "Polar Bear" },
+            { emojis: "🔥🪰", answer: "Firefly" },
+            { emojis: "🐱🐟", answer: "Catfish" },
+            { emojis: "🕷️🐒", answer: "Spider Monkey" },
+            { emojis: "🦲🦅", answer: "Bald Eagle" },
+            { emojis: "🐂🐸", answer: "Bullfrog" },
+            { emojis: "👩🐞", answer: "Ladybug" },
+            { emojis: "🍯🐝", answer: "Honeybee" },
+            { emojis: "🔵🐋", answer: "Blue Whale" },
+            { emojis: "⬛🐻", answer: "Black Bear" },
+            { emojis: "🐅🦈", answer: "Tiger Shark" },
+            { emojis: "👑🐍", answer: "King Cobra" },
+            { emojis: "🗡️🐟", answer: "Swordfish" },
+            { emojis: "🦘", answer: "Kangaroo" },
+            { emojis: "🦒", answer: "Giraffe" },
+            { emojis: "🐘", answer: "Elephant" },
+            { emojis: "🦉", answer: "Owl" },
+            { emojis: "🐧", answer: "Penguin" },
+            { emojis: "🐪", answer: "Camel" },
+            { emojis: "🐬", answer: "Dolphin" },
+            { emojis: "🦩", answer: "Flamingo" },
+            { emojis: "🦥", answer: "Sloth" },
+            { emojis: "🦨", answer: "Skunk" },
+            { emojis: "🦝", answer: "Raccoon" },
+            { emojis: "🦦", answer: "Otter" },
+            { emojis: "🦫", answer: "Beaver" },
+            { emojis: "🦚", answer: "Peacock" }
+        ];
+
+        let currentQuestionIndex = 0;
+        let audioCtx;
+
+        // --- 2. DYNAMIC BACKGROUND LOGIC ---
+        const bgContainer = document.getElementById('background-container');
+        const bgAnimals = ['🐘', '🦒', '🐅', '🐒', '🦓', '🦘', '🦩', '🦚', '🐢', '🦋'];
+        
+        function createBackgroundAnimals() {
+            for (let i = 0; i < 20; i++) {
+                let animal = document.createElement('div');
+                animal.className = 'bg-animal';
+                animal.innerText = bgAnimals[Math.floor(Math.random() * bgAnimals.length)];
+                animal.style.left = Math.random() * 100 + 'vw';
+                animal.style.animationDuration = (Math.random() * 15 + 10) + 's'; // 10s to 25s
+                animal.style.animationDelay = (Math.random() * 10) + 's';
+                bgContainer.appendChild(animal);
+            }
+        }
+        createBackgroundAnimals();
+
+        // --- 3. AUDIO GENERATOR (Web Audio API) ---
+        // Generates a digital "Ta-Da!" pop sound directly from code
+        function playConfettiSound() {
+            if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            if (audioCtx.state === 'suspended') audioCtx.resume();
+
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            
+            // Pop sound effect
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(600, audioCtx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(1200, audioCtx.currentTime + 0.1);
+            
+            gain.gain.setValueAtTime(0, audioCtx.currentTime);
+            gain.gain.linearRampToValueAtTime(0.5, audioCtx.currentTime + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.4);
+            
+            osc.start(audioCtx.currentTime);
+            osc.stop(audioCtx.currentTime + 0.5);
+        }
+
+        // --- 4. GAME CONTROLLER LOGIC ---
+        function startGame() {
+            // Hide start screen, show game, hide cursor
+            document.getElementById('start-screen').style.display = 'none';
+            document.getElementById('game-container').style.display = 'block';
+            document.body.classList.add('game-active');
+            
+            // Initialize Audio Context on user interaction
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+            showQuestion();
+        }
+
+        function showQuestion() {
+            if (currentQuestionIndex >= questions.length) {
+                endGame();
+                return;
+            }
+
+            const qData = questions[currentQuestionIndex];
+            document.getElementById('question-number').innerText = `Question ${currentQuestionIndex + 1} / ${questions.length}`;
+            
+            const contentArea = document.getElementById('content-area');
+            contentArea.innerHTML = `<div class="emoji-display">${qData.emojis}</div>`;
+            
+            startTimer();
+        }
+
+        function startTimer() {
+            const progressBar = document.getElementById('progress-bar');
+            const timerAnimal = document.getElementById('timer-animal');
+            
+            let startTime = null;
+            const duration = 10000; // 10 seconds
+
+            function updateTimer(timestamp) {
+                if (!startTime) startTime = timestamp;
+                let progress = timestamp - startTime;
+                let percentage = Math.min((progress / duration) * 100, 100);
+                
+                progressBar.style.width = percentage + '%';
+                timerAnimal.style.left = percentage + '%';
+
+                if (progress < duration) {
+                    requestAnimationFrame(updateTimer);
+                } else {
+                    showAnswer();
+                }
+            }
+            requestAnimationFrame(updateTimer);
+        }
+
+        function showAnswer() {
+            const qData = questions[currentQuestionIndex];
+            const contentArea = document.getElementById('content-area');
+            
+            // Show Answer with Zoom Out Effect
+            contentArea.innerHTML = `<div class="answer-display">${qData.answer}</div>`;
+            
+            // Trigger Confetti and generated audio
+            confetti({
+                particleCount: 150,
+                spread: 70,
+                origin: { y: 0.6 }
+            });
+            playConfettiSound();
+
+            // Wait 4 seconds on the answer screen, then go to next question
+            setTimeout(() => {
+                currentQuestionIndex++;
+                showQuestion();
+            }, 4000); 
+        }
+
+        function endGame() {
+            const contentArea = document.getElementById('content-area');
+            contentArea.innerHTML = `<div class="answer-display">THANKS FOR PLAYING!</div>`;
+            document.getElementById('timer-container').style.display = 'none';
+            document.getElementById('question-number').style.display = 'none';
+            document.body.classList.remove('game-active');
+        }
+    </script>
+</body>
+</html>
