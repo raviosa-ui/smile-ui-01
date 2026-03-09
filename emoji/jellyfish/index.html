@@ -226,12 +226,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 }
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@14.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@jdecked/twemoji@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
 
 <script>
-  // 1. Initialize Twemoji with Lazy Loading
+  // 1. Initialize Twemoji with Lazy Loading and Explicit Base URL
   document.addEventListener('DOMContentLoaded', function() {
     twemoji.parse(document.body, {
+      base: 'https://cdn.jsdelivr.net/npm/@jdecked/twemoji@15.1.0/assets/',
       folder: 'svg',
       ext: '.svg',
       attributes: function(icon, variant) {
@@ -244,11 +245,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function copyThisEmoji(emojiChar) {
     navigator.clipboard.writeText(emojiChar).then(() => {
       const toast = document.getElementById('copyToast');
-      // Set the dynamic text so they see exactly what was copied
       toast.innerText = `Copied ${emojiChar} to clipboard!`;
       toast.classList.add('show');
       
-      // Hide after 2 seconds
       setTimeout(() => {
         toast.classList.remove('show');
       }, 2000);
