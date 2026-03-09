@@ -226,13 +226,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 }
 </script>
 
-<script src="https://cdn.jsdelivr.net/npm/@jdecked/twemoji@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
 
 <script>
-  // 1. Initialize Twemoji with Lazy Loading and Explicit Base URL
+  // 1. Initialize Twemoji with Lazy Loading
   document.addEventListener('DOMContentLoaded', function() {
     twemoji.parse(document.body, {
-      base: 'https://cdn.jsdelivr.net/npm/@jdecked/twemoji@15.1.0/assets/',
+      base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
       folder: 'svg',
       ext: '.svg',
       attributes: function(icon, variant) {
@@ -256,6 +256,5 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     });
   }
 </script>
-
 </body>
 </html>
