@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junk Food Emoji Quiz - Shorts Generator</title>
+    <style>
+        /* 1. VISUAL STYLE & VERTICAL LAYOUT */
+        :root {
+            --progress: 100%;
+            --bg-color: #0f0c29;
+        }
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000; /* Pitch black for OBS capturing */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+            cursor: none; /* Hide mouse */
+        }
+
+        /* The 9:16 Canvas Frame */
+        #game-frame {
+            width: 400px;
+            height: 711px;
+            position: relative;
+            background: radial-gradient(circle at center, #302b63, #0f0c29);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0,0,0,0.8);
+            z-index: 1;
+        }
+
+        /* Glowing Animated Border */
+        #game-frame::before {
+            content: '';
+            position: absolute;
+            top: -5px; left: -5px; right: -5px; bottom: -5px;
+            background: conic-gradient(#ff00cc, #333399, #ff00cc);
+            z-index: -2;
+            animation: spin 4s linear infinite;
+        }
+        #game-frame::after {
+            content: '';
+            position: absolute;
+            top: 4px; left: 4px; right: 4px; bottom: 4px;
+            background: radial-gradient(circle at center, #24243e, #0f0c29);
+            border-radius: 16px;
+            z-index: -1;
+        }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        /* Glassmorphism Inner Container */
+        .glass-container {
+            position: absolute;
+            top: 5%; left: 5%; right: 5%; bottom: 5%;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 10;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* UI Screens */
+        .screen { display: none; width: 100%; height: 100%; flex-direction: column; justify-content: center; align-items: center; }
+        .screen.active { display: flex; }
+
+        h1 { font-size: 2rem; margin-bottom: 20px; text-shadow: 0 0 10px rgba(255,255,255,0.5); }
+        .puzzle-text { font-size: 3.5rem; letter-spacing: 5px; text-shadow: 0 0 20px rgba(255,255,255,0.8); }
+        .plus-sign { color: #ff00cc; text-shadow: 0 0 15px #ff00cc; }
+        
+        button {
+            padding: 15px 30px;
+            font-size: 1.5rem;
+            background: linear-gradient(45deg, #ff00cc, #333399);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        /* 3. THE FOX TIMER */
+        .timer-track {
+            position: absolute;
+            background: rgba(255,255,255,0.1);
+            border-radius: 10px;
+            z-index: 20;
+        }
+        .timer-fill {
+            position: absolute;
+            background: #ff00cc;
+            border-radius: 10px;
+            transition: all 0.1s linear;
+        }
+        .fox-icon {
+            position: absolute;
+            font-size: 1.8rem;
+            transition: all 0.1s linear;
+            transform: translate(-50%, -50%);
+        }
+
+        /* Dynamic Positions */
+        .pos-bottom { bottom: 10px; left: 10%; width: 80%; height: 10px; }
+        .pos-bottom .timer-fill { top: 0; left: 0; height: 100%; width: var(--progress); }
+        .pos-bottom .fox-icon { top: 50%; left: var(--progress); }
+
+        .pos-top { top: 10px; left: 10%; width: 80%; height: 10px; }
+        .pos-top .timer-fill { top: 0; right: 0; height: 100%; width: var(--progress); }
+        .pos-top .fox-icon { top: 50%; right: var(--progress); transform: translate(50%, -50%); }
+
+        .pos-left { left: 10px; top: 10%; height: 80%; width: 10px; }
+        .pos-left .timer-fill { bottom: 0; left: 0; width: 100%; height: var(--progress); }
+        .pos-left .fox-icon { left: 50%; bottom: var(--progress); transform: translate(-50%, 50%); }
+
+        .pos-right { right: 10px; top: 10%; height: 80%; width: 10px; }
+        .pos-right .timer-fill { top: 0; left: 0; width: 100%; height: var(--progress); }
+        .pos-right .fox-icon { left: 50%; top: var(--progress); }
+
+        /* 4. ANSWER REVEAL ANIMATIONS */
+        .answer-text {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #fff;
+            text-shadow: 0 0 15px #00ffcc;
+            animation: zoomOut 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+        @keyframes zoomOut {
+            0% { transform: scale(2); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        .answer-img {
+            max-width: 80%;
+            max-height: 200px;
+            border-radius: 15px;
+            margin-top: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            animation: popIn 0.6s ease-out forwards;
+            display: none; /* Hidden by default */
+        }
+        @keyframes popIn {
+            0% { transform: translateY(50px); opacity: 0; }
+            100% { transform: translateY(0); opacity: 1; }
+        }
+
+        /* Background Effects */
+        .bg-emoji { position: absolute; font-size: 2rem; opacity: 0.2; animation: floatUp linear infinite; z-index: 0; }
+        @keyframes floatUp { 0% { transform: translateY(750px) rotate(0deg); } 100% { transform: translateY(-100px) rotate(360deg); } }
+        
+        .walking-gif { position: absolute; bottom: 15%; width: 80px; z-index: 5; animation: walkAcross 5s linear forwards; }
+        @keyframes walkAcross { 0% { left: -100px; } 100% { left: 450px; } }
+
+        canvas#confetti { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 15; pointer-events: none; }
+    </style>
+</head>
+<body>
+
+<div id="game-frame">
+    <canvas id="confetti"></canvas>
+
+    <div id="timer-track" class="timer-track pos-bottom" style="display: none;">
+        <div class="timer-fill"></div>
+        <div class="fox-icon">🦊</div>
+    </div>
+
+    <div class="glass-container">
+        <div id="start-screen" class="screen active">
+            <h1>Junk Food Quiz</h1>
+            <button onclick="startGame()">START GAME</button>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <h2 style="color: #aaa; font-size: 1.2rem;">GUESS THE FOOD</h2>
+            <div id="puzzle-display" class="puzzle-text"></div>
+        </div>
+
+        <div id="answer-screen" class="screen">
+            <div id="answer-display" class="answer-text"></div>
+            <img id="answer-image" class="answer-img" src="" alt="Answer Image">
+        </div>
+
+        <div id="end-screen" class="screen">
+            <h1>THANKS FOR PLAYING!</h1>
+            <p style="color: #aaa;">Subscribe for more!</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    // 2. GAME DATA STRUCTURE
+    const questions = [
+        { puzzle: "🍎 <span class='plus-sign'>+</span> 🥧", answer: "Apple Pie", image: "" },
+        { puzzle: "🌭 <span class='plus-sign'>+</span> 🐶", answer: "Hot Dog", image: "https://images.unsplash.com/photo-1619740455993-9e612b1af08a?auto=format&fit=crop&w=300&q=80" },
+        { puzzle: "🧅 <span class='plus-sign'>+</span> 💍", answer: "Onion Rings", image: "" },
+        { puzzle: "🧀 <span class='plus-sign'>+</span> 🍔", answer: "Cheeseburger", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=300&q=80" },
+        { puzzle: "🧊 <span class='plus-sign'>+</span> 🍦", answer: "Ice Cream", image: "" }
+    ];
+
+    // Variables
+    let currentQ = 0;
+    let timerInterval;
+    let audioCtx;
+    const timePerQuestion = 5000; // 5 seconds for Shorts
+    const timeForAnswer = 3000;   // 3 seconds on answer screen
+
+    const screens = {
+        start: document.getElementById('start-screen'),
+        game: document.getElementById('game-screen'),
+        answer: document.getElementById('answer-screen'),
+        end: document.getElementById('end-screen')
+    };
+
+    const timerTrack = document.getElementById('timer-track');
+    const root = document.documentElement;
+    const positions = ['pos-bottom', 'pos-top', 'pos-left', 'pos-right'];
+
+    // Setup Background Elements
+    const bgEmojis = ['🍔', '🍕', '🍭', '🍿', '🍲'];
+    const frame = document.getElementById('game-frame');
+    
+    // Create floating emojis
+    for(let i=0; i<15; i++) {
+        let el = document.createElement('div');
+        el.className = 'bg-emoji';
+        el.innerText = bgEmojis[Math.floor(Math.random() * bgEmojis.length)];
+        el.style.left = Math.random() * 90 + '%';
+        el.style.animationDuration = (Math.random() * 5 + 5) + 's';
+        el.style.animationDelay = (Math.random() * 5) + 's';
+        frame.appendChild(el);
+    }
+
+    // Walking GIF Injector (Every 8 seconds)
+    setInterval(() => {
+        let gif = document.createElement('img');
+        gif.className = 'walking-gif';
+        // Using a safe, transparent hotlink GIF (Pusheen eating)
+        gif.src = 'https://media.tenor.com/images/42c385202613bcfebed9ba45e11c8dc6/tenor.gif'; 
+        frame.appendChild(gif);
+        setTimeout(() => gif.remove(), 5000); // Cleanup after animation
+    }, 8000);
+
+
+    function switchScreen(screenName) {
+        Object.values(screens).forEach(s => s.classList.remove('active'));
+        screens[screenName].classList.add('active');
+    }
+
+    // Web Audio API "Ta-Da"
+    function playSynth() {
+        if(!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        osc.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+        
+        osc.type = 'square';
+        osc.frequency.setValueAtTime(440, audioCtx.currentTime); // A4
+        osc.frequency.setValueAtTime(659.25, audioCtx.currentTime + 0.1); // E5
+
+        gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.5);
+
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.5);
+    }
+
+    // Simple Canvas Confetti
+    const canvas = document.getElementById('confetti');
+    const ctx = canvas.getContext('2d');
+    canvas.width = 400; canvas.height = 711;
+    let particles = [];
+
+    function triggerConfetti() {
+        particles = [];
+        for(let i=0; i<50; i++) {
+            particles.push({
+                x: 200, y: 350,
+                vx: (Math.random() - 0.5) * 10,
+                vy: (Math.random() - 0.5) * 10 - 5,
+                color: `hsl(${Math.random()*360}, 100%, 50%)`,
+                size: Math.random() * 5 + 2
+            });
+        }
+        requestAnimationFrame(drawConfetti);
+    }
+
+    function drawConfetti() {
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+        let active = false;
+        particles.forEach(p => {
+            p.x += p.vx; p.y += p.vy; p.vy += 0.2; // gravity
+            ctx.fillStyle = p.color;
+            ctx.fillRect(p.x, p.y, p.size, p.size);
+            if(p.y < canvas.height) active = true;
+        });
+        if(active) requestAnimationFrame(drawConfetti);
+        else ctx.clearRect(0, 0, canvas.width, canvas.height);
+    }
+
+
+    function startGame() {
+        // Init Audio
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        currentQ = 0;
+        timerTrack.style.display = 'block';
+        showQuestion();
+    }
+
+    function showQuestion() {
+        if (currentQ >= questions.length) {
+            timerTrack.style.display = 'none';
+            switchScreen('end');
+            return;
+        }
+
+        const q = questions[currentQ];
+        document.getElementById('puzzle-display').innerHTML = q.puzzle;
+        
+        // Timer cycle
+        timerTrack.className = 'timer-track ' + positions[currentQ % 4];
+        switchScreen('game');
+
+        let startTime = Date.now();
+        root.style.setProperty('--progress', '100%');
+
+        timerInterval = setInterval(() => {
+            let elapsed = Date.now() - startTime;
+            let percent = Math.max(0, 100 - (elapsed / timePerQuestion) * 100);
+            root.style.setProperty('--progress', percent + '%');
+
+            if (percent === 0) {
+                clearInterval(timerInterval);
+                showAnswer();
+            }
+        }, 30);
+    }
+
+    function showAnswer() {
+        const q = questions[currentQ];
+        document.getElementById('answer-display').innerText = q.answer;
+        
+        const imgEl = document.getElementById('answer-image');
+        if (q.image !== "") {
+            imgEl.src = q.image;
+            imgEl.style.display = 'block';
+            // Force reflow to restart animation
+            imgEl.style.animation = 'none';
+            imgEl.offsetHeight; 
+            imgEl.style.animation = 'popIn 0.6s ease-out forwards';
+        } else {
+            imgEl.style.display = 'none';
+        }
+
+        switchScreen('answer');
+        triggerConfetti();
+        playSynth();
+
+        setTimeout(() => {
+            currentQ++;
+            showQuestion();
+        }, timeForAnswer);
+    }
+</script>
+</body>
+</html>
