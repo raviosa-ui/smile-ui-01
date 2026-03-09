@@ -1182,3 +1182,68 @@ input[type=range]::-webkit-slider-thumb {
   font-size: 15.8px;
   line-height: 1.85;
 }
+/* =========================================
+   TWEMOJI STYLING
+   ========================================= */
+img.emoji {
+   height: 1.2em;
+   width: 1.2em;
+   margin: 0 .05em 0 .1em;
+   vertical-align: -0.1em;
+}
+
+/* Properly scale the hero emoji dynamically */
+.emoji-big img.emoji {
+   height: 1em;
+   width: 1em;
+   margin: 0;
+   vertical-align: baseline;
+}
+
+/* =========================================
+   COPY BUTTON & TOAST STYLING
+   ========================================= */
+.copy-emoji-btn {
+  background: #333; 
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.copy-emoji-btn:hover {
+  background: #555;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.copy-toast {
+  position: fixed;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 50px;
+  font-weight: 600;
+  opacity: 0;
+  transition: 0.3s;
+  pointer-events: none;
+  z-index: 1000;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.copy-toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(-10px);
+}
