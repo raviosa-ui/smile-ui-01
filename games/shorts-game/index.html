@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>12-Second Animated Fox Short</title>
+    <title>12-Second Animated Fox Short (Final)</title>
     <style>
         body {
             margin: 0;
@@ -32,6 +32,27 @@
             box-shadow: 0 0 30px rgba(0,0,0,0.8);
         }
 
+        /* NEW: Top Corner 12-Second Timer */
+        #top-timer {
+            position: absolute;
+            top: 20px;
+            left: 20px; /* Placed top-left to balance the bottom-right Fox */
+            width: 65px;
+            height: 65px;
+            background: rgba(0, 0, 0, 0.7);
+            border: 3px solid #00ffcc;
+            border-radius: 50%;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 50;
+            box-shadow: 0 0 15px rgba(0, 255, 204, 0.6);
+        }
+
+        #timer-text { font-size: 1.6rem; font-weight: bold; line-height: 1; }
+        .fox-icon { font-size: 1.2rem; margin-top: -2px; }
+
         /* Layer 2: The Mascot (Bottom Right) */
         #mascot {
             position: absolute;
@@ -39,7 +60,6 @@
             right: -15px;
             width: 260px;
             height: 280px;
-            /* Starts with fox1 (looking straight) */
             background-image: url('https://smileymeaning.com/assets/fox1.png');
             background-size: contain;
             background-repeat: no-repeat;
@@ -54,13 +74,13 @@
             50% { transform: translateY(-5px); }
         }
 
-        /* Layer 3: Center Stage */
+        /* Layer 3: Center Stage (Moved UP to prevent overlap with Fox) */
         #center-stage {
             position: absolute;
-            top: 15%;
+            top: 12%; 
             left: 5%;
             right: 5%;
-            height: 50%;
+            height: 45%; /* Restricts height so it stays above the Fox */
             display: flex;
             flex-direction: column;
             justify-content: center;
@@ -77,7 +97,7 @@
             justify-content: center; 
             align-items: center; 
             z-index: 100;
-            background: rgba(0,0,0,0.7);
+            background: rgba(0,0,0,0.8);
         }
 
         #start-btn {
@@ -96,18 +116,18 @@
         .hidden { display: none !important; }
 
         #riddle-text {
-            font-size: 2.2rem;
+            font-size: 2rem;
             font-weight: bold;
             text-shadow: 0 5px 15px rgba(0,0,0,0.9);
             margin-bottom: 20px;
             line-height: 1.3;
-            background: rgba(0,0,0,0.4);
+            background: rgba(0,0,0,0.5);
             padding: 15px;
             border-radius: 15px;
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(255,255,255,0.2);
+            animation: popIn 0.3s ease-out forwards;
         }
 
-        /* CSS/Emoji Clue styling instead of an image */
         #clue-container {
             font-size: 7rem;
             line-height: 1;
@@ -123,7 +143,7 @@
         }
 
         #giant-question {
-            font-size: 8rem;
+            font-size: 7rem;
             color: #ff00cc;
             text-shadow: 0 0 30px #ff00cc;
             margin: 0;
@@ -132,7 +152,7 @@
         }
 
         #cta-text {
-            font-size: 1.8rem;
+            font-size: 1.6rem;
             background: #fff;
             color: #000;
             padding: 10px 20px;
@@ -143,7 +163,6 @@
             box-shadow: 0 5px 15px rgba(0,0,0,0.5);
         }
 
-        /* Animations */
         @keyframes popIn {
             0% { transform: scale(0.5); opacity: 0; }
             100% { transform: scale(1); opacity: 1; }
@@ -158,6 +177,11 @@
 <body>
 
 <div id="game-frame">
+    <div id="top-timer">
+        <div id="timer-text">12</div>
+        <div class="fox-icon">🦊</div>
+    </div>
+
     <div id="mascot"></div>
 
     <div id="start-screen">
@@ -179,8 +203,34 @@
 </div>
 
 <script>
+    let audioCtx;
+    let isTock = false; // Used to alternate the sound slightly
+
+    // Web Audio API "Tick-Tock" Generator
+    function playTick() {
+        if(!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        
+        osc.connect(gainNode);
+        gainNode.connect(audioCtx.destination);
+        
+        // Alternate frequency to make it sound like tick-tock
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(isTock ? 800 : 1000, audioCtx.currentTime); 
+        isTock = !isTock;
+
+        // Sharp, short envelope for a clicking sound
+        gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
+
+        osc.start();
+        osc.stop(audioCtx.currentTime + 0.05);
+    }
+
     function runTimeline() {
-        // Hide start screen
+        // Init Audio & Hide Start Screen
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         document.getElementById('start-screen').style.display = 'none';
 
         // Elements
@@ -188,32 +238,52 @@
         const riddleText = document.getElementById('riddle-text');
         const clueContainer = document.getElementById('clue-container');
         const trapContainer = document.getElementById('engagement-trap');
+        const topTimer = document.getElementById('top-timer');
+        const timerText = document.getElementById('timer-text');
 
-        // URL Variables for your poses
+        // Poses
         const foxLookingStraight = "url('https://smileymeaning.com/assets/fox1.png')";
         const foxLookingLeft = "url('https://smileymeaning.com/assets/fox.png')";
 
+        // Setup Timer
+        let timeLeft = 12;
+        topTimer.style.display = 'flex';
+        playTick(); // Initial tick at 12
+
+        const countdown = setInterval(() => {
+            timeLeft--;
+            if(timeLeft >= 0) {
+                timerText.innerText = timeLeft;
+                playTick();
+            }
+            if(timeLeft <= 0) {
+                clearInterval(countdown);
+            }
+        }, 1000);
+
         // --- THE TIMELINE ---
 
-        // 0s: THE HOOK
+        // 0s: THE HOOK (Show Text ONLY)
         riddleText.classList.remove('hidden');
-        mascot.style.backgroundImage = foxLookingStraight; // Looking at viewer
+        mascot.style.backgroundImage = foxLookingStraight;
 
-        // 3s: THE CLUE
+        // 3s: THE CLUE (Hide Text, Show Clue ONLY)
         setTimeout(() => {
+            riddleText.classList.add('hidden'); // Removes the question!
             clueContainer.classList.remove('hidden');
-            mascot.style.backgroundImage = foxLookingLeft; // Turns to look at the clue!
+            mascot.style.backgroundImage = foxLookingLeft; // Looks at clue
         }, 3000);
 
-        // 7s: THE TRAP
+        // 7s: THE TRAP (Hide Clue, Show Trap ONLY)
         setTimeout(() => {
             clueContainer.classList.add('hidden');
             trapContainer.classList.remove('hidden');
-            mascot.style.backgroundImage = foxLookingStraight; // Turns back to viewer to ask!
+            mascot.style.backgroundImage = foxLookingStraight; // Looks back to ask
         }, 7000);
 
         // 12s: END OF VIDEO
         setTimeout(() => {
+            topTimer.style.display = 'none'; // Optional: clear timer visually when done
             console.log("12 seconds complete. Stop OBS recording.");
         }, 12000);
     }
