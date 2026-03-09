@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Junk Food Emoji Puzzle Game</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Global Styles & Hiding Cursor */
+        body, html {
+            margin: 0; padding: 0; width: 100vw; height: 100vh;
+            background: radial-gradient(circle, #3a0022 0%, #0a0510 100%);
+            color: white; font-family: 'Nunito', sans-serif;
+            overflow: hidden; display: flex; justify-content: center;
+            align-items: center; flex-direction: column;
+        }
+        .game-active { cursor: none; }
+
+        /* Floating Background Emojis */
+        #background-container {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 0; pointer-events: none; overflow: hidden;
+            opacity: 0.15; font-size: 3.5rem;
+        }
+        .bg-emoji { position: absolute; animation: floatBackground linear infinite; }
+        @keyframes floatBackground {
+            0% { transform: translate(-100px, 110vh) rotate(0deg) scale(0.8); }
+            100% { transform: translate(100vw, -100px) rotate(360deg) scale(0.8); }
+        }
+
+        /* REAL Animated GIF Elements */
+        #gif-container {
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 5; pointer-events: none; overflow: hidden;
+        }
+        .walking-gif {
+            position: absolute; height: 120px;
+            animation: walkAcross linear forwards;
+            filter: drop-shadow(0px 10px 10px rgba(0,0,0,0.5));
+        }
+        @keyframes walkAcross {
+            0% { transform: translateX(-200px); }
+            100% { transform: translateX(110vw); }
+        }
+
+        /* Main Game Area with Glowing Border */
+        #game-wrapper {
+            position: relative; z-index: 10; width: 75%; max-width: 850px;
+            display: none; border-radius: 30px;
+            background: linear-gradient(45deg, #ff0055, #ffaa00, #00ffaa, #00aaff, #aa00ff, #ff0055);
+            background-size: 400%; animation: gradientBorder 8s ease infinite;
+            padding: 8px; box-shadow: 0 0 40px rgba(255, 0, 85, 0.4), 0 0 80px rgba(255, 170, 0, 0.3);
+        }
+        @keyframes gradientBorder {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Glassmorphism Inner Container */
+        #game-container {
+            background: rgba(15, 10, 20, 0.85); backdrop-filter: blur(15px);
+            border-radius: 24px; padding: 40px 20px; text-align: center;
+            display: flex; flex-direction: column; align-items: center;
+            min-height: 450px; justify-content: center; position: relative;
+        }
+
+        /* Headers and Text */
+        #question-number {
+            color: #ffaa00; font-size: 1.8rem; margin: 0;
+            font-family: 'Fredoka One', cursive; text-shadow: 0 0 10px rgba(255, 170, 0, 0.5);
+        }
+        .prompt-text {
+            font-size: 2.2rem; font-weight: bold; margin: 10px 0 20px 0; text-shadow: 2px 2px 0px #ff0055;
+        }
+
+        /* Puzzles and Answers */
+        #content-area { 
+            min-height: 250px; display: flex; flex-direction: column; 
+            align-items: center; justify-content: center; width: 100%; 
+        }
+        .puzzle-display { font-size: 6rem; display: flex; align-items: center; justify-content: center; gap: 20px; animation: bounceWobble 2.5s infinite ease-in-out; }
+        .text-clue { font-family: 'Fredoka One', cursive; background: -webkit-linear-gradient(#ffdd00, #ff8800); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-size: 4.5rem; filter: drop-shadow(4px 4px 0px #333); }
+        .plus { font-size: 3.5rem; color: #ff0055; font-weight: bold; animation: pulse 1s infinite alternate; text-shadow: 0 0 15px #ff0055;}
+        
+        .answer-display { 
+            font-family: 'Fredoka One', cursive; font-size: 4.5rem; color: #fff; 
+            text-shadow: 5px 5px 0px #0055ff, 10px 10px 0px #ff0055; 
+            animation: zoomOut 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards; 
+            margin-bottom: 15px;
+        }
+        
+        /* Optional Answer Image Styling */
+        .answer-image {
+            max-height: 220px; border-radius: 20px; 
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8), 0 0 20px rgba(255,255,255,0.2);
+            animation: popIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+            display: none; border: 4px solid rgba(255,255,255,0.1);
+        }
+
+        @keyframes bounceWobble { 0%, 100% { transform: translateY(0) scale(1); } 50% { transform: translateY(-15px) scale(1.05); } }
+        @keyframes pulse { 0% { transform: scale(0.9); } 100% { transform: scale(1.1); } }
+        @keyframes zoomOut { 0% { transform: scale(2.5) rotate(10deg); opacity: 0; } 100% { transform: scale(1) rotate(0deg); opacity: 1; } }
+        @keyframes popIn { 0% { transform: scale(0); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+
+        /* --- DYNAMIC TIMERS USING CSS VARIABLES --- */
+        #timer-container {
+            position: absolute; background-color: rgba(0, 0, 0, 0.6);
+            border-radius: 20px; box-shadow: inset 0 0 10px rgba(0,0,0,0.8);
+            border: 2px solid #555;
+            --progress: 0%; 
+        }
+        #progress-bar { border-radius: 20px; }
+        #timer-animal {
+            position: absolute; font-size: 3.5rem;
+            filter: drop-shadow(0 5px 5px rgba(0,0,0,0.8)); z-index: 15;
+        }
+
+        /* 4 Cycling Positions */
+        .timer-bottom { bottom: -40px; left: 5%; width: 90%; height: 25px; }
+        .timer-bottom #progress-bar { width: var(--progress); height: 100%; background: linear-gradient(90deg, #ff0055, #ffdd00); }
+        .timer-bottom #timer-animal { left: var(--progress); top: -50px; transform: translateX(-50%); }
+
+        .timer-top { top: -40px; left: 5%; width: 90%; height: 25px; }
+        .timer-top #progress-bar { width: var(--progress); height: 100%; background: linear-gradient(90deg, #00ffaa, #0055ff); }
+        .timer-top #timer-animal { left: var(--progress); top: 5px; transform: translateX(-50%); }
+
+        .timer-left { top: 5%; left: -40px; width: 25px; height: 90%; }
+        .timer-left #progress-bar { width: 100%; height: var(--progress); background: linear-gradient(180deg, #ffdd00, #00ffaa); }
+        .timer-left #timer-animal { top: var(--progress); left: 30px; transform: translateY(-50%); }
+
+        .timer-right { top: 5%; right: -40px; width: 25px; height: 90%; }
+        .timer-right #progress-bar { width: 100%; height: var(--progress); background: linear-gradient(180deg, #0055ff, #ff0055); }
+        .timer-right #timer-animal { top: var(--progress); left: -65px; transform: translateY(-50%); }
+
+        /* Start Screen */
+        #start-screen {
+            z-index: 20; text-align: center; background: rgba(0,0,0,0.8);
+            padding: 50px; border-radius: 20px; border: 2px solid #ffaa00;
+        }
+        button {
+            padding: 20px 50px; font-size: 2.5rem; font-family: 'Fredoka One', cursive;
+            background: linear-gradient(45deg, #ff0055, #ffaa00); color: white; border: none;
+            border-radius: 50px; cursor: pointer; box-shadow: 0 10px 30px rgba(255, 0, 85, 0.6);
+            transition: transform 0.2s;
+        }
+        button:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <div id="background-container"></div>
+    
+    <div id="gif-container"></div>
+
+    <div id="start-screen">
+        <h1 style="font-family:'Fredoka One'; font-size:4rem; color:#ffaa00; margin:0 0 20px 0;">Junk Food Puzzles!</h1>
+        <p style="font-size:1.5rem; margin-bottom:30px;">Hit Start and begin your screen recording!</p>
+        <button onclick="startGame()">START GAME</button>
+    </div>
+
+    <div id="game-wrapper">
+        <div id="game-container">
+            <div id="timer-container" class="timer-bottom">
+                <div id="progress-bar"></div>
+                <div id="timer-animal">🦊</div>
+            </div>
+
+            <h2 id="question-number">Question 1 / 30</h2>
+            <div class="prompt-text">Can you identify this food?</div>
+            
+            <div id="content-area">
+                <div id="emoji-text" class="puzzle-display"></div>
+                <img id="answer-image" class="answer-image" src="" alt="Answer Image">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // --- DATA STRUCTURE (Topic: Junk Food) ---
+        // Notice Q1 and Q2 have real images to test the logic!
+        const questions = [
+            { puzzle: "<span class='text-clue'>HOT</span> <span class='plus'>+</span> 🐕", answer: "Hot Dog", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Hot_dog_with_mustard.png/800px-Hot_dog_with_mustard.png" },
+            { puzzle: "🧀 <span class='plus'>+</span> 🍔", answer: "Cheeseburger", image: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Hamburger_%28black_bg%29.jpg/800px-Hamburger_%28black_bg%29.jpg" },
+            { puzzle: "🇫🇷 <span class='plus'>+</span> 🍟", answer: "French Fries", image: "" },
+            { puzzle: "🧅 <span class='plus'>+</span> 💍", answer: "Onion Rings", image: "" },
+            { puzzle: "🧊 <span class='plus'>+</span> 🍦", answer: "Ice Cream", image: "" },
+            { puzzle: "🍫 <span class='plus'>+</span> 🍰", answer: "Chocolate Cake", image: "" },
+            { puzzle: "🌽 <span class='plus'>+</span> 🐕", answer: "Corn Dog", image: "" },
+            { puzzle: "🍎 <span class='plus'>+</span> 🥧", answer: "Apple Pie", image: "" },
+            { puzzle: "🐔 <span class='plus'>+</span> <span class='text-clue'>NUGGET</span>", answer: "Chicken Nugget", image: "" },
+            { puzzle: "🥛 <span class='plus'>+</span> 🤝", answer: "Milkshake", image: "" },
+            { puzzle: "🌮 <span class='plus'>+</span> 🐚", answer: "Hard Taco", image: "" },
+            { puzzle: "🍩 <span class='plus'>+</span> 🕳️", answer: "Donut Hole", image: "" },
+            { puzzle: "🍕 <span class='plus'>+</span> 🔪", answer: "Pizza Slice", image: "" },
+            { puzzle: "🍿 <span class='plus'>+</span> 🎥", answer: "Movie Popcorn", image: "" },
+            { puzzle: "🍬 <span class='plus'>+</span> 🍎", answer: "Candy Apple", image: "" },
+            { puzzle: "🧀 <span class='plus'>+</span> 🍝", answer: "Mac & Cheese", image: "" },
+            { puzzle: "<span class='text-clue'>GARLIC</span> <span class='plus'>+</span> 🍞", answer: "Garlic Bread", image: "" },
+            { puzzle: "<span class='text-clue'>COTTON</span> <span class='plus'>+</span> 🍬", answer: "Cotton Candy", image: "" },
+            { puzzle: "🌶️ <span class='plus'>+</span> 🍟", answer: "Chili Fries", image: "" },
+            { puzzle: "<span class='text-clue'>FUNNEL</span> <span class='plus'>+</span> 🍰", answer: "Funnel Cake", image: "" },
+            { puzzle: "🥞 <span class='plus'>+</span> 🍁", answer: "Pancakes", image: "" },
+            { puzzle: "🧇 <span class='plus'>+</span> 🍓", answer: "Strawberry Waffle", image: "" },
+            { puzzle: "🐻 <span class='plus'>+</span> 🍬", answer: "Gummy Bear", image: "" },
+            { puzzle: "🥣 <span class='plus'>+</span> <span class='text-clue'>CEREAL</span>", answer: "Sugary Cereal", image: "" },
+            { puzzle: "<span class='text-clue'>ROOT</span> <span class='plus'>+</span> 🍺", answer: "Root Beer Float", image: "" },
+            { puzzle: "🐖 <span class='plus'>+</span> 🥓", answer: "Crispy Bacon", image: "" },
+            { puzzle: "<span class='text-clue'>SNOW</span> <span class='plus'>+</span> 🍧", answer: "Snow Cone", image: "" },
+            { puzzle: "🥨 <span class='plus'>+</span> 🧂", answer: "Salty Pretzel", image: "" },
+            { puzzle: "<span class='text-clue'>PORK</span> <span class='plus'>+</span> 🥟", answer: "Pork Dumpling", image: "" },
+            { puzzle: "🧊 <span class='plus'>+</span> 🥤", answer: "Slushie", image: "" }
+        ];
+
+        let currentQuestionIndex = 0;
+        let audioCtx;
+        let gameTimerReq;
+
+        // --- FLOATING BACKGROUND EMOJIS ---
+        const bgContainer = document.getElementById('background-container');
+        const bgEmojis = ['🍔', '🍕', '🍭', '🍿', '🍲'];
+        for (let i = 0; i < 25; i++) {
+            let el = document.createElement('div');
+            el.className = 'bg-emoji';
+            el.innerText = bgEmojis[Math.floor(Math.random() * bgEmojis.length)];
+            el.style.left = Math.random() * 100 + 'vw';
+            el.style.animationDuration = (Math.random() * 12 + 8) + 's'; 
+            el.style.animationDelay = (Math.random() * 10) + 's';
+            bgContainer.appendChild(el);
+        }
+
+        // --- WALKING GIFS ---
+        const animalGifs = [
+            "https://media.tenor.com/On7kvXhzcg4AAAAi/dog-walking.gif", 
+            "https://media.tenor.com/cO-B04Gz6m8AAAAi/pixel-cat.gif"
+        ];
+        
+        function spawnWalkingGif() {
+            const gifContainer = document.getElementById('gif-container');
+            const img = document.createElement('img');
+            img.src = animalGifs[Math.floor(Math.random() * animalGifs.length)];
+            img.className = 'walking-gif';
+            img.onerror = function() { this.style.display = 'none'; };
+            img.style.top = (Math.random() * 70 + 15) + 'vh'; 
+            img.style.animationDuration = (Math.random() * 5 + 10) + 's'; 
+            gifContainer.appendChild(img);
+            setTimeout(() => { img.remove(); }, 16000); 
+        }
+        setInterval(spawnWalkingGif, 9000); // Spawns every 9 seconds
+
+        // --- WEB AUDIO API (Ta-Da Sound) ---
+        function playConfettiSound() {
+            if (!audioCtx) return;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.connect(gain); gain.connect(audioCtx.destination);
+            osc.type = 'triangle';
+            osc.frequency.setValueAtTime(400, audioCtx.currentTime);
+            osc.frequency.exponentialRampToValueAtTime(1500, audioCtx.currentTime + 0.1);
+            gain.gain.setValueAtTime(0, audioCtx.currentTime);
+            gain.gain.linearRampToValueAtTime(0.4, audioCtx.currentTime + 0.05);
+            gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.5);
+            osc.start(audioCtx.currentTime); osc.stop(audioCtx.currentTime + 0.6);
+        }
+
+        // --- GAMEPLAY CONTROLLER ---
+        function startGame() {
+            document.getElementById('start-screen').style.display = 'none';
+            document.getElementById('game-wrapper').style.display = 'block';
+            document.body.classList.add('game-active');
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+            showQuestion();
+        }
+
+        function showQuestion() {
+            if (currentQuestionIndex >= questions.length) { endGame(); return; }
+
+            const qData = questions[currentQuestionIndex];
+            
+            // Setup Text & Hide previous Image
+            document.getElementById('question-number').innerText = `Question ${currentQuestionIndex + 1} / ${questions.length}`;
+            document.querySelector('.prompt-text').style.display = 'block';
+            
+            const emojiDisplay = document.getElementById('emoji-text');
+            emojiDisplay.className = "puzzle-display"; // Reset animation class
+            emojiDisplay.innerHTML = qData.puzzle;
+            
+            document.getElementById('answer-image').style.display = 'none'; // Ensure image is hidden during question phase
+            
+            // Cycle Timer Fox position
+            const timerContainer = document.getElementById('timer-container');
+            timerContainer.classList.remove('timer-bottom', 'timer-top', 'timer-left', 'timer-right');
+            const positions = ['timer-bottom', 'timer-top', 'timer-left', 'timer-right'];
+            timerContainer.classList.add(positions[currentQuestionIndex % 4]);
+            timerContainer.style.setProperty('--progress', '0%');
+            
+            startTimer();
+        }
+
+        function startTimer() {
+            const timerContainer = document.getElementById('timer-container');
+            if(gameTimerReq) cancelAnimationFrame(gameTimerReq);
+
+            let startTime = null;
+            const duration = 10000; 
+
+            function updateTimer(timestamp) {
+                if (!startTime) startTime = timestamp;
+                let progress = timestamp - startTime;
+                let percentage = Math.min((progress / duration) * 100, 100);
+                
+                timerContainer.style.setProperty('--progress', percentage + '%');
+
+                if (progress < duration) {
+                    gameTimerReq = requestAnimationFrame(updateTimer);
+                } else {
+                    showAnswer();
+                }
+            }
+            gameTimerReq = requestAnimationFrame(updateTimer);
+        }
+
+        function showAnswer() {
+            const qData = questions[currentQuestionIndex];
+            
+            // Swap to Answer Text
+            document.querySelector('.prompt-text').style.display = 'none'; 
+            const emojiDisplay = document.getElementById('emoji-text');
+            emojiDisplay.className = "answer-display"; 
+            emojiDisplay.innerHTML = qData.answer;
+            
+            // Optional Image Logic
+            const imgElement = document.getElementById('answer-image');
+            if(qData.image !== "") {
+                imgElement.src = qData.image;
+                imgElement.style.display = 'block'; // Triggers popIn CSS animation
+            }
+
+            // Effects
+            confetti({ particleCount: 200, spread: 100, origin: { y: 0.6 }, colors: ['#ffaa00', '#ff0055', '#ffffff'] });
+            playConfettiSound();
+
+            setTimeout(() => {
+                currentQuestionIndex++;
+                showQuestion();
+            }, 4000); 
+        }
+
+        function endGame() {
+            document.querySelector('.prompt-text').style.display = 'none';
+            document.getElementById('emoji-text').className = "answer-display";
+            document.getElementById('emoji-text').innerHTML = "THANKS FOR PLAYING!";
+            document.getElementById('answer-image').style.display = 'none';
+            document.getElementById('timer-container').style.display = 'none';
+            document.getElementById('question-number').style.display = 'none';
+            document.body.classList.remove('game-active');
+            
+            confetti({ particleCount: 500, spread: 160, origin: { y: 0.4 }});
+        }
+    </script>
+</body>
+</html>
