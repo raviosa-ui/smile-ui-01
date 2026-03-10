@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>12-Second Riddle Short (Embossed Text & 2 Foxes)</title>
+    <title>12-Second Riddle Short (Ultra-Crisp 3D Text & Fox1)</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -70,20 +70,32 @@
 
         .hidden { display: none !important; }
 
-        /* SHINY, EMBOSSED, BORDERED TEXT FOR THE QUESTION */
+        /* THE NEW "IMPRESSIVE" 3D NEON POP TEXT */
         #riddle-text {
             font-family: 'Nunito', sans-serif;
-            font-size: 2.6rem;
+            font-size: 2.8rem;
+            font-weight: 900;
             line-height: 1.2;
             margin-bottom: 20px;
-            /* Shiny Gold/Yellow Gradient */
-            background: linear-gradient(to bottom, #ffffff 0%, #f3e6a8 40%, #d8b74e 50%, #fceabb 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            /* White Stroke/Border */
-            -webkit-text-stroke: 1.5px #ffffff;
-            /* 3D Emboss Block Shadow + Dark Glow */
-            filter: drop-shadow(2px 5px 0px #8b6914) drop-shadow(0px 10px 15px rgba(0,0,0,0.9));
+            color: #ffffff;
+            
+            /* Razor sharp border instead of blurry drop-shadow */
+            -webkit-text-stroke: 2.5px #2a0845; /* Deep dark purple border */
+            
+            /* Stacked pure shadows for a flawless, non-blurry 3D effect */
+            text-shadow: 
+                0px 5px 0px #ff00cc,   /* 3D Magenta Layer */
+                0px 10px 0px #6441A5,  /* 3D Purple Bottom Layer */
+                0px 20px 25px rgba(0,0,0,0.9), /* Heavy dark drop shadow */
+                0px 0px 25px rgba(255, 0, 204, 0.8); /* Ambient glowing aura */
+                
+            /* Add a gentle floating animation to the text */
+            animation: textFloat 4s ease-in-out infinite;
+        }
+
+        @keyframes textFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(-1deg); }
         }
 
         #clue-label {
@@ -122,7 +134,7 @@
 
         #subscribe-screen { display: flex; flex-direction: column; align-items: center; }
         
-        /* RESTORED SMALLER BUTTON SIZE */
+        /* Subscribe button size kept to the perfect proportions */
         #sub-btn {
             font-family: 'Montserrat', sans-serif;
             background: linear-gradient(180deg, #ff0000 0%, #cc0000 100%);
@@ -233,11 +245,11 @@
         // 0s: Show Riddle Text, Mascot is standard fox.png
         riddleText.classList.remove('hidden');
 
-        // 4s: Hide Text, Show Clue, Swap Fox Image
+        // 4s: Hide Text, Show Clue, Swap Fox Image to fox1.png
         setTimeout(() => {
             riddleText.classList.add('hidden'); 
             
-            // SWAP FOX TO FRONT-FACING (We do NOT hide it anymore)
+            // SWAP FOX TO FRONT-FACING (fox1.png)
             mascot.style.backgroundImage = "url('https://smileymeaning.com/assets/fox1.png')";
             
             clueLabel.classList.remove('hidden'); 
