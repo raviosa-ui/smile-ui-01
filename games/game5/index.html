@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12-Second Riddle (Auto-Record Version)</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #111;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: white;
+        }
+
+        /* The scaling wrapper to fit large resolutions on normal screens */
+        #scale-wrapper {
+            transform-origin: center center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Layer 1: The Blurred Background */
+        #game-frame {
+            /* Default to HD Vertical 1080x1920 scaled down */
+            width: 540px; 
+            height: 960px;
+            position: relative;
+            background-image: url('https://smileymeaning.com/assets/blur.png');
+            background-size: cover;
+            background-position: center;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0,0,0,0.8);
+        }
+
+        /* Controls Panel (Hidden during recording) */
+        #controls {
+            position: absolute;
+            z-index: 100;
+            background: rgba(0,0,0,0.8);
+            padding: 20px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #ff00cc;
+        }
+
+        select {
+            padding: 10px;
+            font-size: 1.2rem;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            background: #222;
+            color: white;
+            border: 1px solid #ff00cc;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 1.5rem;
+            background: linear-gradient(45deg, #ff00cc, #333399);
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        /* UI Elements - Scaled up for higher res */
+        #corner-timer {
+            position: absolute; top: 30px; right: 30px; width: 100px; height: 100px;
+            background: rgba(0, 0, 0, 0.7); border: 4px solid #ff00cc; border-radius: 50%;
+            display: none; flex-direction: column; justify-content: center; align-items: center; z-index: 30;
+        }
+        #timer-text { font-size: 2.5rem; font-weight: bold; line-height: 1; }
+        .fox-icon { font-size: 1.8rem; margin-top: -2px; }
+
+        #mascot {
+            position: absolute; bottom: -30px; right: -30px; width: 350px; height: 350px;
+            background-image: url('https://smileymeaning.com/assets/fox.png');
+            background-size: contain; background-repeat: no-repeat; background-position: bottom right;
+            z-index: 20; animation: breathe 3s ease-in-out infinite;
+        }
+
+        @keyframes breathe { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+
+        #center-stage {
+            position: absolute; top: 15%; left: 5%; right: 5%; height: 50%;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; z-index: 10;
+        }
+
+        .hidden { display: none !important; }
+        
+        #riddle-text { font-size: 3.5rem; font-weight: bold; text-shadow: 0 5px 15px rgba(0,0,0,0.8); margin-bottom: 20px; }
+        #clue-label { font-size: 2.5rem; color: #ff00cc; letter-spacing: 5px; font-weight: bold; margin-bottom: 30px; }
+        #clue-emoji { font-size: 8rem; margin: 0; animation: popIn 0.4s forwards; }
+        #engagement-trap { display: flex; flex-direction: column; align-items: center; animation: popIn 0.4s forwards; }
+        #giant-question { font-size: 12rem; color: #00ffcc; margin: 0; line-height: 1; animation: pulse 1s infinite; }
+        #cta-text { font-size: 2.5rem; background: #fff; color: #000; padding: 15px 30px; border-radius: 15px; margin-top: 20px; font-weight: bold; transform: rotate(-3deg); }
+        #subscribe-screen { display: flex; flex-direction: column; align-items: center; }
+        #sub-btn { background-color: #ff0000; color: white; font-size: 4rem; font-weight: bold; padding: 20px 50px; border-radius: 50px; animation: redZoom 0.6s infinite alternate; margin-bottom: 20px; }
+        #sub-text { font-size: 2.5rem; font-weight: bold; }
+
+        @keyframes popIn { 0% { transform: scale(0.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        @keyframes redZoom { 0% { transform: scale(1); box-shadow: 0 0 20px #ff0000; } 100% { transform: scale(1.15); box-shadow: 0 0 40px #ff0000; } }
+    </style>
+</head>
+<body>
+
+<div id="controls">
+    <h2 style="margin-top:0;">Auto-Recorder</h2>
+    <select id="quality-select">
+        <option value="hd">HD (1080x1920)</option>
+        <option value="4k">4K (2160x3840)</option>
+    </select><br>
+    <button onclick="initRecording()">⏺ START RECORDING</button>
+    <p style="font-size:0.9rem; color:#aaa; max-width:250px; margin: 10px auto 0;">When prompted, click "Chrome Tab" and check "Share tab audio".</p>
+</div>
+
+<div id="scale-wrapper">
+    <div id="game-frame">
+        <div id="corner-timer"><div id="timer-text">10</div><div class="fox-icon">🦊</div></div>
+        <div id="mascot"></div>
+        
+        <div id="center-stage">
+            <div id="riddle-text" class="hidden">I can fly without wings,<br>and cry without eyes.<br>What am I?</div>
+            <div id="clue-label" class="hidden">CLUE 🔍</div>
+            <div id="clue-emoji" class="hidden">💧 <span style="font-size: 4rem; vertical-align: middle;">+</span> 🎈</div>
+            
+            <div id="engagement-trap" class="hidden">
+                <div id="giant-question">?</div>
+                <div id="cta-text">COMMENT NOW! 👇</div>
+            </div>
+
+            <div id="subscribe-screen" class="hidden">
+                <div id="sub-btn">SUBSCRIBE</div>
+                <div id="sub-text">FOR MORE RIDDLES!</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    let audioCtx;
+    let mediaRecorder;
+    let recordedChunks = [];
+    let captureStream;
+
+    // Adjust CSS scale based on selection
+    function applyQuality() {
+        const quality = document.getElementById('quality-select').value;
+        const frame = document.getElementById('game-frame');
+        
+        if (quality === '4k') {
+            frame.style.width = '1080px'; 
+            frame.style.height = '1920px';
+        } else {
+            frame.style.width = '540px'; 
+            frame.style.height = '960px';
+        }
+    }
+
+    document.getElementById('quality-select').addEventListener('change', applyQuality);
+
+    // Audio Functions
+    function playTick() {
+        if(!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        osc.connect(gainNode); gainNode.connect(audioCtx.destination);
+        osc.type = 'square'; osc.frequency.setValueAtTime(800, audioCtx.currentTime); 
+        gainNode.gain.setValueAtTime(0.02, audioCtx.currentTime); 
+        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
+        osc.start(); osc.stop(audioCtx.currentTime + 0.05);
+    }
+
+    function playChime() {
+        if(!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        osc.connect(gainNode); gainNode.connect(audioCtx.destination);
+        osc.type = 'triangle'; osc.frequency.setValueAtTime(440, audioCtx.currentTime);
+        gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1);
+        osc.start(); osc.stop(audioCtx.currentTime + 1);
+    }
+
+    async function initRecording() {
+        // 1. Hide Controls & Hide Cursor
+        document.getElementById('controls').style.display = 'none';
+        document.body.style.cursor = 'none';
+
+        // 2. Request Screen Share (Prompts user)
+        try {
+            captureStream = await navigator.mediaDevices.getDisplayMedia({
+                video: { preferCurrentTab: true },
+                audio: true 
+            });
+
+            // 3. Setup Recorder
+            mediaRecorder = new MediaRecorder(captureStream, { mimeType: 'video/webm' });
+            
+            mediaRecorder.ondataavailable = function(e) {
+                if (e.data.size > 0) recordedChunks.push(e.data);
+            };
+
+            mediaRecorder.onstop = function() {
+                const blob = new Blob(recordedChunks, { type: 'video/webm' });
+                const url = URL.createObjectURL(blob);
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = 'riddle_short.webm';
+                a.click();
+                window.URL.revokeObjectURL(url);
+                
+                // Show cursor again
+                document.body.style.cursor = 'default';
+                alert("Video Saved! Check your downloads folder.");
+            };
+
+            // 4. Start Recording and run the timeline
+            mediaRecorder.start();
+            runTimeline();
+
+        } catch (err) {
+            console.error("Error: ", err);
+            alert("You must allow tab sharing to record the video.");
+            document.getElementById('controls').style.display = 'block';
+            document.body.style.cursor = 'default';
+        }
+    }
+
+    function runTimeline() {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+        const mascot = document.getElementById('mascot');
+        const cornerTimer = document.getElementById('corner-timer');
+        const timerText = document.getElementById('timer-text');
+        const riddleText = document.getElementById('riddle-text');
+        const clueLabel = document.getElementById('clue-label');
+        const clueEmoji = document.getElementById('clue-emoji');
+        const trapContainer = document.getElementById('engagement-trap');
+        const subScreen = document.getElementById('subscribe-screen');
+
+        cornerTimer.style.display = 'flex';
+        riddleText.classList.remove('hidden');
+
+        let timeLeft = 10;
+        playTick(); 
+        
+        let timerInterval = setInterval(() => {
+            timeLeft--;
+            if (timeLeft > 0) {
+                timerText.innerText = timeLeft;
+                playTick();
+            } else if (timeLeft === 0) {
+                timerText.innerText = "0";
+                playChime(); 
+                clearInterval(timerInterval);
+            }
+        }, 1000);
+
+        // 4s: CLUE
+        setTimeout(() => {
+            riddleText.classList.add('hidden'); mascot.classList.add('hidden'); 
+            clueLabel.classList.remove('hidden'); clueEmoji.classList.remove('hidden');
+        }, 4000);
+
+        // 7s: TRAP
+        setTimeout(() => {
+            clueLabel.classList.add('hidden'); clueEmoji.classList.add('hidden');
+            mascot.classList.remove('hidden'); trapContainer.classList.remove('hidden');
+        }, 7000);
+
+        // 10s: SUBSCRIBE
+        setTimeout(() => {
+            trapContainer.classList.add('hidden'); cornerTimer.style.display = 'none'; 
+            mascot.classList.add('hidden'); subScreen.classList.remove('hidden');
+        }, 10000);
+
+        // 12s: STOP RECORDING AND DOWNLOAD
+        setTimeout(() => {
+            mediaRecorder.stop();
+            // Stop all tracks to turn off the "Sharing Screen" browser icon
+            captureStream.getTracks().forEach(track => track.stop());
+        }, 12000);
+    }
+</script>
+</body>
+</html>
