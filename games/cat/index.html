@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Cat Chart Generator</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        /* This CSS creates a frame that mimics a phone screen for YouTube Shorts */
+        body {
+            background-color: #121212; /* Dark background for the screen recording */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .shorts-frame {
+            width: 400px;
+            height: 711px; /* 9:16 aspect ratio */
+            background-color: #1e1e1e;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 20px;
+            box-sizing: border-box;
+            position: relative;
+        }
+        h1 {
+            color: #ff9800; /* Orange tabby color */
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+        p.subtitle {
+            color: #b3b3b3;
+            text-align: center;
+            font-size: 16px;
+            margin-top: 0;
+            margin-bottom: 40px;
+        }
+        .chart-container {
+            width: 100%;
+            height: 400px;
+            position: relative;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="shorts-frame">
+        <h1 id="videoTitle">What's Inside an Orange Cat's Brain?</h1>
+        <p class="subtitle">A highly scientific breakdown</p>
+        
+        <div class="chart-container">
+            <canvas id="myCatChart"></canvas>
+        </div>
+    </div>
+
+    <script>
+        // --- EDIT YOUR JOKES AND NUMBERS HERE ---
+        const chartLabels = [
+            "Waiting for the single brain cell", 
+            "Screaming at the hallway ghost", 
+            "Thinking about food", 
+            "Actual feline thoughts"
+        ];
+        
+        const chartDataPoints = [60, 25, 14, 1]; // Make sure these add up to 100 (optional, but looks best)
+        // ----------------------------------------
+
+        const ctx = document.getElementById('myCatChart').getContext('2d');
+        
+        // Configuration for the animated chart
+        new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+                labels: chartLabels,
+                datasets: [{
+                    data: chartDataPoints,
+                    backgroundColor: [
+                        '#ff9800', // Orange
+                        '#e91e63', // Pink
+                        '#03a9f4', // Light Blue
+                        '#4caf50'  // Green
+                    ],
+                    borderWidth: 0,
+                    hoverOffset: 10
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#ffffff', // White text for legend
+                            font: {
+                                size: 14,
+                                family: "'Segoe UI', sans-serif"
+                            },
+                            padding: 20
+                        }
+                    }
+                },
+                animation: {
+                    animateScale: true,
+                    animateRotate: true,
+                    duration: 2500, // Animation lasts 2.5 seconds (perfect for a Short)
+                    easing: 'easeOutQuart'
+                }
+            }
+        });
+    </script>
+</body>
+</html>
