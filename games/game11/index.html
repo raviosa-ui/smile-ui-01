@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>12-Second Riddle Short (Amber Theme + Twemoji)</title>
+    <title>12-Second Riddle Short (Amber Theme + Fixed Twemoji)</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@900&display=swap" rel="stylesheet">
     
-    <script src="https://cdn.jsdelivr.net/npm/@twemoji/api@latest/dist/twemoji.min.js" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/twemoji.min.js" crossorigin="anonymous"></script>
 
     <style>
         body {
@@ -47,15 +47,15 @@
             box-shadow: 0 0 30px rgba(0,0,0,0.8);
         }
 
-        /* THEMATIC FLOATING BACKGROUND (Not the answer) */
+        /* THEMATIC FLOATING BACKGROUND */
         #floating-bg {
             position: absolute;
             top: 50%;
             left: 50%;
-            font-size: 20rem; /* Massive size */
-            opacity: 0.15; /* Keeps it subtle */
-            z-index: 5; /* Stays behind the text */
-            filter: blur(4px); /* Adds depth of field */
+            font-size: 20rem; 
+            opacity: 0.15; 
+            z-index: 5; 
+            filter: blur(4px); 
             animation: floatObj 8s ease-in-out infinite;
         }
 
@@ -108,15 +108,13 @@
             color: #ffffff; 
             text-transform: uppercase;
             
-            /* Deep brown/amber border */
             -webkit-text-stroke: 2px #4a2500; 
             
-            /* Stacked Amber pure shadows */
             text-shadow: 
-                0px 6px 0px #ffb300,   /* 3D Bright Amber Layer */
-                0px 12px 0px #cc5500,  /* 3D Deep Orange Bottom Layer */
-                0px 22px 25px rgba(0,0,0,0.9), /* Heavy dark drop shadow */
-                0px 0px 35px rgba(255, 179, 0, 0.6); /* Ambient golden glowing aura */
+                0px 6px 0px #ffb300,   
+                0px 12px 0px #cc5500,  
+                0px 22px 25px rgba(0,0,0,0.9), 
+                0px 0px 35px rgba(255, 179, 0, 0.6); 
                 
             animation: textFloat 4s ease-in-out infinite;
         }
@@ -215,37 +213,57 @@
 </div>
 
 <script>
-    // PARSE TWEMOJI ON LOAD
+    // FIXED TWEMOJI PARSER WITH FAIL-SAFE
     window.onload = function() {
-        twemoji.parse(document.body);
+        try {
+            if (window.twemoji) {
+                twemoji.parse(document.body, {
+                    folder: 'svg',
+                    ext: '.svg',
+                    // Forces Twemoji to use the reliable Cloudflare server
+                    base: 'https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/' 
+                });
+            }
+        } catch (error) {
+            console.log("Twemoji failed, defaulting to system emojis.", error);
+        }
     };
 
     let audioCtx;
 
     function playTick() {
-        if(!audioCtx) return;
-        const osc = audioCtx.createOscillator();
-        const gainNode = audioCtx.createGain();
-        osc.connect(gainNode); gainNode.connect(audioCtx.destination);
-        osc.type = 'square'; osc.frequency.setValueAtTime(800, audioCtx.currentTime); 
-        gainNode.gain.setValueAtTime(0.02, audioCtx.currentTime); 
-        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
-        osc.start(); osc.stop(audioCtx.currentTime + 0.05);
+        try {
+            if(!audioCtx) return;
+            const osc = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            osc.connect(gainNode); gainNode.connect(audioCtx.destination);
+            osc.type = 'square'; osc.frequency.setValueAtTime(800, audioCtx.currentTime); 
+            gainNode.gain.setValueAtTime(0.02, audioCtx.currentTime); 
+            gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
+            osc.start(); osc.stop(audioCtx.currentTime + 0.05);
+        } catch(e) {}
     }
 
     function playChime() {
-        if(!audioCtx) return;
-        const osc = audioCtx.createOscillator();
-        const gainNode = audioCtx.createGain();
-        osc.connect(gainNode); gainNode.connect(audioCtx.destination);
-        osc.type = 'triangle'; osc.frequency.setValueAtTime(440, audioCtx.currentTime);
-        gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
-        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1);
-        osc.start(); osc.stop(audioCtx.currentTime + 1);
+        try {
+            if(!audioCtx) return;
+            const osc = audioCtx.createOscillator();
+            const gainNode = audioCtx.createGain();
+            osc.connect(gainNode); gainNode.connect(audioCtx.destination);
+            osc.type = 'triangle'; osc.frequency.setValueAtTime(440, audioCtx.currentTime);
+            gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1);
+            osc.start(); osc.stop(audioCtx.currentTime + 1);
+        } catch(e) {}
     }
 
     function runTimeline() {
-        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        // Initialize audio safely
+        try {
+            audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        } catch(e) {
+            console.log("Audio API not supported.");
+        }
 
         const startScreen = document.getElementById('start-screen');
         const mascot = document.getElementById('mascot');
@@ -254,4 +272,53 @@
         
         const riddleText = document.getElementById('riddle-text');
         const clueLabel = document.getElementById('clue-label');
-        const
+        const clueEmoji = document.getElementById('clue-emoji');
+        const trapContainer = document.getElementById('engagement-trap');
+        const subScreen = document.getElementById('subscribe-screen');
+
+        startScreen.style.display = 'none';
+        cornerTimer.style.display = 'flex';
+
+        let timeLeft = 10;
+        playTick(); 
+        
+        let timerInterval = setInterval(() => {
+            timeLeft--;
+            if (timeLeft > 0) {
+                timerText.innerText = timeLeft;
+                playTick();
+            } else if (timeLeft === 0) {
+                timerText.innerText = "0";
+                playChime(); 
+                clearInterval(timerInterval);
+            }
+        }, 1000);
+
+        riddleText.classList.remove('hidden');
+
+        setTimeout(() => {
+            riddleText.classList.add('hidden'); 
+            mascot.style.backgroundImage = "url('https://smileymeaning.com/assets/fox1.png')";
+            clueLabel.classList.remove('hidden'); 
+            clueEmoji.classList.remove('hidden');
+        }, 4000);
+
+        setTimeout(() => {
+            clueLabel.classList.add('hidden'); 
+            clueEmoji.classList.add('hidden');
+            mascot.style.backgroundImage = "url('https://smileymeaning.com/assets/fox.png')";
+            trapContainer.classList.remove('hidden');
+        }, 7000);
+
+        setTimeout(() => {
+            trapContainer.classList.add('hidden'); 
+            cornerTimer.style.display = 'none'; 
+            mascot.classList.add('hidden'); 
+            subScreen.classList.remove('hidden');
+        }, 10000);
+
+        setTimeout(() => { console.log("Stop recording."); }, 12000);
+    }
+</script>
+</body>
+</html>
