@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Story - Shorts Generator</title>
+    <style>
+        /* General Page Setup */
+        body {
+            background-color: #121212;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+        }
+
+        /* The YouTube Shorts Canvas */
+        .shorts-frame {
+            width: 400px;
+            height: 711px;
+            background-color: #2a2a2a; /* Dark room vibe */
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Text Display Area at the top */
+        #story-text {
+            padding: 40px 30px;
+            font-size: 24px;
+            text-align: center;
+            line-height: 1.4;
+            min-height: 150px;
+            font-weight: bold;
+            color: #f1f1f1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            z-index: 10;
+        }
+
+        /* The Cat Sprite Character */
+        #cat {
+            width: 150px;
+            height: 150px;
+            background-image: url('https://smileymeaning.com/assets/catsprite.png');
+            background-size: 500% 200%; /* 5 columns, 2 rows */
+            position: absolute;
+            bottom: 50px; /* Start near the bottom */
+            left: 20px;   /* Start on the left */
+            
+            /* Smooth movement across the screen */
+            transition: left 1.5s ease-in-out, bottom 0.5s ease-out; 
+            z-index: 5;
+        }
+
+        /* Sprite Frame Classes mapped to your image */
+        .frame-2 { background-position: 25% 0%; }   /* Walking 1 */
+        .frame-4 { background-position: 75% 0%; }   /* Swiping paw */
+        .frame-6 { background-position: 0% 100%; }  /* Sitting up attentive */
+        .frame-7 { background-position: 25% 100%; } /* Sleeping */
+        .frame-8 { background-position: 50% 100%; } /* Pouncing */
+        .frame-9 { background-position: 75% 100%; } /* Crouching low */
+        .frame-10{ background-position: 100% 100%;} /* On back, belly up */
+
+        /* Start Button Overlay */
+        #start-screen {
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background-color: rgba(0, 0, 0, 0.9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 20;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            background-color: #ff9800;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover { background-color: #e68a00; }
+    </style>
+</head>
+<body>
+
+    <div class="shorts-frame">
+        <div id="start-screen">
+            <button onclick="startStory()">Start Screen Recording</button>
+        </div>
+
+        <div id="story-text"></div>
+        
+        <div id="cat" class="frame-7"></div>
+    </div>
+
+    <script>
+        const textDisplay = document.getElementById('story-text');
+        const catSprite = document.getElementById('cat');
+        const startScreen = document.getElementById('start-screen');
+
+        // Optional: If you want to add sound effects later, you would define them here.
+        // Example: const meowSound = new Audio('meow.mp3');
+
+        // This function changes the text, the cat's pose, and moves the cat on the screen.
+        function updateScene(text, frameClass, moveLeft, moveBottom) {
+            textDisplay.innerText = text;
+            
+            // Remove all existing frame classes to reset the sprite
+            catSprite.className = ''; 
+            // Add the new frame class
+            catSprite.classList.add(frameClass);
+            
+            // Move the cat on the screen
+            catSprite.style.left = moveLeft + 'px';
+            catSprite.style.bottom = moveBottom + 'px';
+        }
+
+        function startStory() {
+            // Hide the start button
+            startScreen.style.display = 'none';
+
+            // SCENE 1 (0 seconds)
+            updateScene(
+                "6:00 AM. Finally sitting down for a quiet, hot cup of tea.", 
+                "frame-7", // Sleeping
+                20, 50     // Left 20px, Bottom 50px
+            );
+
+            // SCENE 2 (4 seconds later)
+            setTimeout(() => {
+                updateScene(
+                    "6:05 AM. I opened a plastic wrapper.", 
+                    "frame-6", // Attentive
+                    20, 50
+                );
+                // meowSound.play(); // (Uncomment if you add an audio file)
+            }, 4000);
+
+            // SCENE 3 (8 seconds later)
+            setTimeout(() => {
+                updateScene(
+                    "6:15 AM. Trying to sweep the living room floor.", 
+                    "frame-9", // Crouching
+                    120, 50    // Moves towards the center
+                );
+            }, 8000);
+
+            // SCENE 3.5 - The Pounce (10 seconds later)
+            setTimeout(() => {
+                updateScene(
+                    "6:16 AM. Dirt redistributed evenly across the rug.", 
+                    "frame-8", // Pouncing
+                    160, 100   // Jumps up and right
+                );
+            }, 10000);
+
+            // SCENE 4 (14 seconds later)
+            setTimeout(() => {
+                updateScene(
+                    "6:45 AM. Time to fold the fresh, warm laundry.", 
+                    "frame-2", // Walking
+                    220, 50    // Moves to the right side, back on the floor
+                );
+            }, 14000);
+
+            // SCENE 4.5 - The Swipe (16 seconds later)
+            setTimeout(() => {
+                updateScene(
+                    "Laundry status: Covered in orange hair and knocked off the bed.", 
+                    "frame-4", // Swiping paw
+                    220, 50
+                );
+            }, 16000);
+
+            // SCENE 5 (20 seconds later)
+            setTimeout(() => {
+                updateScene(
+                    "7:00 AM. The house is a mess. I should be mad... But look at that belly.", 
+                    "frame-10", // On back, cute pose
+                    125, 50     // Moves back to center
+                );
+            }, 20000);
+        }
+    </script>
+</body>
+</html>
