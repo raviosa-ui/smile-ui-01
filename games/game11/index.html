@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>12-Second Riddle Short (Amber Theme + Twemoji)</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@twemoji/api@latest/dist/twemoji.min.js" crossorigin="anonymous"></script>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            font-family: 'Montserrat', sans-serif; 
+            color: white;
+            cursor: none;
+        }
+
+        /* TWEMOJI CSS RESETS (Ensures they scale perfectly with font-size) */
+        img.emoji {
+            height: 1em;
+            width: 1em;
+            margin: 0 .05em 0 .1em;
+            vertical-align: -0.1em;
+            pointer-events: none;
+        }
+
+        #game-frame {
+            width: 400px;
+            height: 711px;
+            position: relative;
+            background-image: url('https://smileymeaning.com/assets/blur.png');
+            background-size: cover;
+            background-position: center;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 0 30px rgba(0,0,0,0.8);
+        }
+
+        /* THEMATIC FLOATING BACKGROUND (Not the answer) */
+        #floating-bg {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            font-size: 20rem; /* Massive size */
+            opacity: 0.15; /* Keeps it subtle */
+            z-index: 5; /* Stays behind the text */
+            filter: blur(4px); /* Adds depth of field */
+            animation: floatObj 8s ease-in-out infinite;
+        }
+
+        @keyframes floatObj {
+            0%, 100% { transform: translate(-50%, -50%) translateY(0) rotate(-5deg); }
+            50% { transform: translate(-50%, -50%) translateY(-40px) rotate(5deg); }
+        }
+
+        #mascot {
+            position: absolute; bottom: -20px; right: -20px; width: 250px; height: 250px;
+            background-image: url('https://smileymeaning.com/assets/fox.png');
+            background-size: contain; background-repeat: no-repeat; background-position: bottom right;
+            z-index: 20; animation: breathe 3s ease-in-out infinite;
+            transition: background-image 0.2s ease-in-out; 
+        }
+
+        @keyframes breathe { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+
+        /* Canyon Amber Timer */
+        #corner-timer {
+            position: absolute; top: 20px; right: 20px; width: 70px; height: 70px;
+            background: rgba(0, 0, 0, 0.7); border: 3px solid #ffb300; border-radius: 50%;
+            display: none; flex-direction: column; justify-content: center; align-items: center; z-index: 30;
+            box-shadow: 0 0 20px #ffb300;
+        }
+        #timer-text { font-family: 'Anton', sans-serif; font-size: 2rem; line-height: 1; letter-spacing: 1px; color: #ffb300;}
+        .fox-icon { font-size: 1.2rem; margin-top: -2px; }
+
+        #center-stage {
+            position: absolute; top: 12%; left: 5%; right: 5%; height: 55%;
+            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; z-index: 10;
+        }
+
+        #start-btn {
+            padding: 15px 30px; font-size: 1.5rem; font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(45deg, #ffb300, #cc5500); color: white;
+            border: none; border-radius: 30px; font-weight: 900; cursor: pointer; z-index: 50;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.8);
+        }
+
+        .hidden { display: none !important; }
+
+        /* MASSIVE CANYON AMBER 3D TEXT STYLE */
+        #riddle-text {
+            font-family: 'Anton', sans-serif; 
+            font-size: 3.4rem; 
+            line-height: 1.15;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            color: #ffffff; 
+            text-transform: uppercase;
+            
+            /* Deep brown/amber border */
+            -webkit-text-stroke: 2px #4a2500; 
+            
+            /* Stacked Amber pure shadows */
+            text-shadow: 
+                0px 6px 0px #ffb300,   /* 3D Bright Amber Layer */
+                0px 12px 0px #cc5500,  /* 3D Deep Orange Bottom Layer */
+                0px 22px 25px rgba(0,0,0,0.9), /* Heavy dark drop shadow */
+                0px 0px 35px rgba(255, 179, 0, 0.6); /* Ambient golden glowing aura */
+                
+            animation: textFloat 4s ease-in-out infinite;
+        }
+
+        @keyframes textFloat {
+            0%, 100% { transform: translateY(0) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(-1deg); }
+        }
+
+        #clue-label {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.6rem; color: #ffb300; text-transform: uppercase; letter-spacing: 4px;
+            font-weight: 900; filter: drop-shadow(0 0 10px rgba(255, 179, 0, 0.8)); margin-bottom: 20px;
+        }
+
+        #clue-emoji {
+            font-size: 5rem; line-height: 1.2; margin: 0;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.7));
+            animation: popIn 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+        }
+
+        #engagement-trap { display: flex; flex-direction: column; align-items: center; animation: popIn 0.4s forwards; }
+        
+        #giant-question {
+            font-family: 'Anton', sans-serif; font-size: 10rem; color: #ffb300;
+            filter: drop-shadow(0 0 20px rgba(255, 179, 0, 0.8)); margin: 0; line-height: 1;
+            animation: pulse 1s infinite;
+        }
+
+        #cta-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.6rem;
+            background: #ffde00; 
+            color: #000;
+            padding: 12px 25px;
+            border-radius: 12px;
+            margin-top: 10px;
+            font-weight: 900;
+            transform: rotate(-4deg);
+            box-shadow: 5px 10px 15px rgba(0,0,0,0.5);
+            border: 3px solid #fff;
+        }
+
+        #subscribe-screen { display: flex; flex-direction: column; align-items: center; }
+        
+        #sub-btn {
+            font-family: 'Anton', sans-serif;
+            background: linear-gradient(180deg, #ff0000 0%, #990000 100%);
+            color: white; font-size: 3rem; letter-spacing: 2px; padding: 15px 40px;
+            border-radius: 40px; text-transform: uppercase; border: 3px solid #fff;
+            box-shadow: 0 10px 30px rgba(255, 0, 0, 0.8);
+            animation: redZoom 0.6s ease-in-out infinite alternate; margin-bottom: 15px;
+        }
+
+        #sub-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem; color: #fff;
+            background: rgba(0,0,0,0.6); padding: 5px 20px; border-radius: 20px;
+            font-weight: 900; filter: drop-shadow(0 5px 5px rgba(0,0,0,0.8));
+        }
+
+        @keyframes popIn { 0% { transform: scale(0.5); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.1); } }
+        @keyframes redZoom { 0% { transform: scale(1); box-shadow: 0 10px 30px rgba(255,0,0,0.8); } 100% { transform: scale(1.15); box-shadow: 0 20px 50px rgba(255,0,0,1); } }
+    </style>
+</head>
+<body>
+
+<div id="game-frame">
+    <div id="floating-bg">⛰️</div>
+
+    <div id="corner-timer"><div id="timer-text">10</div><div class="fox-icon">🦊</div></div>
+    
+    <div id="mascot"></div>
+    
+    <div id="start-screen" style="position:absolute; width:100%; height:100%; display:flex; justify-content:center; align-items:center; z-index: 100;">
+        <button id="start-btn" onclick="runTimeline()">START RECORDING</button>
+    </div>
+
+    <div id="center-stage">
+        <div id="riddle-text" class="hidden">I SPEAK WITHOUT A MOUTH,<br>AND HEAR WITHOUT EARS.<br>WHAT AM I?</div>
+        
+        <div id="clue-label" class="hidden">CLUE 🔍</div>
+        <div id="clue-emoji" class="hidden">🗣️ <span style="font-size: 3rem; vertical-align: middle;">+</span> ⛰️</div>
+        
+        <div id="engagement-trap" class="hidden">
+            <div id="giant-question">?</div>
+            <div id="cta-text">COMMENT YOUR GUESS! 👇</div>
+        </div>
+
+        <div id="subscribe-screen" class="hidden">
+            <div id="sub-btn">SUBSCRIBE</div>
+            <div id="sub-text">FOR MORE RIDDLES!</div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // PARSE TWEMOJI ON LOAD
+    window.onload = function() {
+        twemoji.parse(document.body);
+    };
+
+    let audioCtx;
+
+    function playTick() {
+        if(!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        osc.connect(gainNode); gainNode.connect(audioCtx.destination);
+        osc.type = 'square'; osc.frequency.setValueAtTime(800, audioCtx.currentTime); 
+        gainNode.gain.setValueAtTime(0.02, audioCtx.currentTime); 
+        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
+        osc.start(); osc.stop(audioCtx.currentTime + 0.05);
+    }
+
+    function playChime() {
+        if(!audioCtx) return;
+        const osc = audioCtx.createOscillator();
+        const gainNode = audioCtx.createGain();
+        osc.connect(gainNode); gainNode.connect(audioCtx.destination);
+        osc.type = 'triangle'; osc.frequency.setValueAtTime(440, audioCtx.currentTime);
+        gainNode.gain.setValueAtTime(0.1, audioCtx.currentTime);
+        gainNode.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 1);
+        osc.start(); osc.stop(audioCtx.currentTime + 1);
+    }
+
+    function runTimeline() {
+        audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+
+        const startScreen = document.getElementById('start-screen');
+        const mascot = document.getElementById('mascot');
+        const cornerTimer = document.getElementById('corner-timer');
+        const timerText = document.getElementById('timer-text');
+        
+        const riddleText = document.getElementById('riddle-text');
+        const clueLabel = document.getElementById('clue-label');
+        const
