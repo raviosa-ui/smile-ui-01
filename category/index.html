@@ -53,6 +53,14 @@
       animation: float 3s ease-in-out infinite;
     }
 
+    /* Added missing Twemoji styling specifically for the main hero icon */
+    .directory-hero .main-icon img.emoji {
+      height: 1em;
+      width: 1em;
+      margin: 0;
+      vertical-align: baseline;
+    }
+
     @keyframes float {
       0% { transform: translateY(0px); }
       50% { transform: translateY(-10px); }
@@ -141,6 +149,14 @@
       transition: transform 0.3s;
     }
 
+    /* Custom scale for the Twemoji SVG inside the box */
+    .cat-card .cat-icon img.emoji {
+      height: 1em;
+      width: 1em;
+      margin: 0;
+      vertical-align: baseline;
+    }
+
     .cat-card:hover .cat-icon {
       transform: scale(1.1) rotate(5deg);
     }
@@ -200,7 +216,10 @@
   <div class="container">
     <div class="header-inner">
       <div class="logo">
-        <a href="/">😊 SmileyMeaning</a>
+        <a href="/">
+          <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f60a.svg" alt="😊" style="height: 28px; width: 28px; margin-right: 8px; vertical-align: -0.15em; pointer-events: none;"> 
+          SmileyMeaning
+        </a>
       </div>
       <nav class="top-nav">
         <a href="/all-emojis/">📋 All Emojis</a>
@@ -458,6 +477,20 @@
     </nav>
   </div>
 </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+      base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
+      folder: 'svg',
+      ext: '.svg',
+      attributes: function(icon, variant) {
+        return { loading: 'lazy' }; 
+      }
+    });
+  });
+</script>
 
 </body>
 </html>
