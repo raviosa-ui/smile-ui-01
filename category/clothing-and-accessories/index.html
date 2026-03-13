@@ -509,9 +509,24 @@
   </div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
+
 <script>
-  // 1. BACKGROUND FLOATING FASHION ELEMENTS
+  // Global Twemoji config 
+  const twemojiConfig = {
+    base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
+    folder: 'svg',
+    ext: '.svg',
+    attributes: function(icon, variant) {
+      return { loading: 'lazy' }; 
+    }
+  };
+
+  // 1. Initialize standard DOM Twemoji + Floating Fashion Elements
   document.addEventListener('DOMContentLoaded', () => {
+    // Parse the entire document on load
+    twemoji.parse(document.body, twemojiConfig);
+
     const bgContainer = document.getElementById('fashion-background');
     const fashionSymbols = ['✨', '💎', '👗', '🛍️', '👠', '🕶️'];
     
@@ -529,6 +544,9 @@
       el.style.animationDuration = (Math.random() * 8 + 10) + 's';
       
       bgContainer.appendChild(el);
+
+      // Force Twemoji to parse this new dynamic element immediately!
+      twemoji.parse(el, twemojiConfig);
       
       // Clean up DOM
       setTimeout(() => {
@@ -555,11 +573,9 @@
     });
   }
 
-  // 3. COPY & NAVIGATE LOGIC (Clickable Links - Bug Fixed!)
+  // 3. COPY & NAVIGATE LOGIC 
   function copyEmoji(e, emoji) {
-    // navigator.clipboard.writeText happens instantly.
     navigator.clipboard.writeText(emoji).then(() => {
-      // Show toast visually
       const toast = document.getElementById('toast');
       if (toast) {
         toast.innerText = `Copied ${emoji}!`;
@@ -569,7 +585,7 @@
     });
   }
 
-  // 4. CHIC CONFETTI LOGIC
+  // 4. CHIC CONFETTI LOGIC (Now with Twemoji parsing!)
   function createConfetti(x, y) {
     for (let i = 0; i < 12; i++) {
       const el = document.createElement('div');
@@ -585,6 +601,9 @@
       el.style.zIndex = '1000';
       
       document.body.appendChild(el);
+
+      // Force Twemoji to convert the newly spawned confetti
+      twemoji.parse(el, twemojiConfig);
 
       setTimeout(() => {
         el.style.opacity = '1'; 
