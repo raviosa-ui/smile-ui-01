@@ -310,10 +310,7 @@
   <div class="container">
     <div class="header-inner">
       <div class="logo">
-        <a href="/">
-          <img src="https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/svg/1f60a.svg" alt="😊" class="logo-emoji"> 
-          SmileyMeaning
-        </a>
+        <a href="/">😊 SmileyMeaning</a>
       </div>
       <nav class="top-nav">
         <a href="/all-emojis/">📋 All Emojis</a>
@@ -584,9 +581,9 @@
     });
   }
 
-  // 3. COPY & NAVIGATE LOGIC 
+  // 3. COPY & NAVIGATE LOGIC (Fixed: Links are now clickable!)
   function copyEmoji(e, emoji) {
-    e.preventDefault(); // Prevent instant nav for demo
+    // No preventDefault() here, so the link executes normally
     navigator.clipboard.writeText(emoji).then(() => {
       const toast = document.getElementById('toast');
       if (toast) {
@@ -594,11 +591,6 @@
         toast.classList.add('show');
       }
       createConfetti(e.clientX, e.clientY);
-      
-      // Optional: Actually follow the link after a short delay
-      setTimeout(() => {
-        window.location.href = e.currentTarget.href;
-      }, 400);
     });
   }
 
