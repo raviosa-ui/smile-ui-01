@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Food & Drink Emojis 🍔 – Meanings, Slang & Usage | SmileyMeaning</title>
+  <meta name="description" content="Decode the meanings behind the food and drink emojis. From the Peach to the clinking glasses, explore the internet's digital menu.">
+  <link rel="canonical" href="https://smileymeaning.com/category/food-and-drink/" />
+
+  <meta property="og:title" content="Food & Drink Emojis 🍔 – Meanings & Usage" />
+  <meta property="og:description" content="Explore the hidden internet slang and meanings behind the most popular food, drink, and meal emojis." />
+  <meta property="og:url" content="https://smileymeaning.com/category/food-and-drink/" />
+  <meta property="og:type" content="website" />
+
+  <link rel="stylesheet" href="/static/style.css" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <style>
+    /* ===== FOOD & DRINK PAGE EXCLUSIVE STYLES ===== */
+
+    /* 1. Animated Background Container (Warm/Cafe Vibe) */
+    #food-background {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: -1;
+      overflow: hidden;
+      background: linear-gradient(135deg, #fffaf0 0%, #ffe0b2 100%);
+    }
+
+    .floating-food-bg {
+      position: absolute;
+      bottom: -50px;
+      font-size: 24px;
+      opacity: 0;
+      animation: floatUpFood 14s linear forwards;
+    }
+
+    @keyframes floatUpFood {
+      0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+      10% { opacity: 0.3; }
+      80% { opacity: 0.3; }
+      100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+    }
+
+    /* 2. Hero Section */
+    .category-hero {
+      padding: 80px 0 20px;
+      text-align: center;
+      position: relative;
+    }
+
+    .category-hero .main-emoji {
+      font-size: 80px;
+      display: inline-block;
+      margin-bottom: 15px;
+      filter: drop-shadow(0 15px 25px rgba(230, 81, 0, 0.2));
+      animation: bounceEat 3s infinite ease-in-out;
+    }
+
+    @keyframes bounceEat {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-10px) scale(1.05); }
+    }
+
+    .category-hero h1 {
+      font-size: 2.8rem;
+      background: linear-gradient(45deg, #e65100, #ffb300);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 15px;
+    }
+
+    .category-hero p {
+      max-width: 680px;
+      margin: 0 auto 25px auto;
+      font-size: 1.2rem;
+      color: #5d4037;
+      line-height: 1.6;
+    }
+
+    /* Back to Master Directory Button */
+    .back-directory-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 24px;
+      background: #fff;
+      border: 1px solid rgba(230, 81, 0, 0.3);
+      border-radius: 50px;
+      color: #e65100;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    }
+    
+    .back-directory-btn:hover {
+      background: #fff3e0;
+      transform: translateX(-5px);
+      box-shadow: 0 5px 15px rgba(230, 81, 0, 0.15);
+    }
+
+    /* 3. Filter Bar */
+    .filter-bar {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      margin: 20px 0 30px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      padding: 10px 24px;
+      border: 1px solid rgba(230, 81, 0, 0.3);
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: 600;
+      color: #e65100;
+      backdrop-filter: blur(5px);
+      transition: 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .filter-btn:hover, .filter-btn.active {
+      background: linear-gradient(45deg, #e65100, #ffb300);
+      color: white;
+      border-color: transparent;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(230, 81, 0, 0.25);
+    }
+
+    /* 4. Emoji Grid */
+    .emoji-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+      position: relative;
+    }
+
+    .emoji-card {
+      background: rgba(255, 255, 255, 0.85);
+      border: 1px solid rgba(255, 255, 255, 1);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 25px 15px;
+      text-align: center;
+      transition: all 0.3s ease;
+      text-decoration: none;
+      color: #3e2723;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.03);
+    }
+
+    .emoji-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 4px;
+      background: linear-gradient(90deg, #e65100, #ffb300);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .emoji-card:hover {
+      transform: translateY(-8px);
+      background: #fff;
+      box-shadow: 0 15px 35px rgba(230, 81, 0, 0.15);
+    }
+
+    .emoji-card:hover::before { opacity: 1; }
+
+    .emoji-card .icon-wrapper {
+      display: inline-block;
+      height: 60px;
+      position: relative;
+    }
+
+    .emoji-card .icon {
+      font-size: 48px;
+      display: block;
+      margin-bottom: 10px;
+      transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), opacity 0.3s ease;
+      filter: drop-shadow(0 5px 10px rgba(0,0,0,0.08));
+    }
+
+    .emoji-card:hover .icon { transform: scale(1.15) rotate(5deg); }
+
+    .emoji-card h3 {
+      font-size: 1.05rem;
+      margin: 0 0 5px 0;
+      font-weight: 700;
+    }
+
+    .emoji-card .desc {
+      font-size: 0.85rem;
+      color: #795548;
+    }
+
+    /* 5. Hungry Monkey Animation Elements */
+    #hungry-monkey {
+      position: absolute;
+      top: 0; left: 0;
+      font-size: 55px;
+      transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+      z-index: 1000;
+      pointer-events: none;
+      opacity: 0;
+      filter: drop-shadow(0 10px 15px rgba(0,0,0,0.3));
+    }
+
+    /* 6. Rich Content Section */
+    .rich-content {
+      background: #fff;
+      border: 1px solid rgba(230, 81, 0, 0.1);
+      border-radius: 24px;
+      padding: 50px;
+      margin: 80px 0 50px 0;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.04);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .rich-content::after {
+      content: "🍽️";
+      position: absolute;
+      top: -10px;
+      right: -20px;
+      font-size: 200px;
+      opacity: 0.03;
+      transform: rotate(-15deg);
+    }
+
+    .rich-content h2 { margin-top: 0; color: #e65100; font-size: 1.8rem; }
+    .rich-content p { font-size: 1.05rem; line-height: 1.8; margin-bottom: 20px; color: #5d4037; }
+    
+    .food-tip {
+      background: #fff3e0;
+      border-left: 4px solid #e65100;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+    .food-tip strong { color: #e65100; }
+
+    /* Related Categories Section */
+    .related-categories {
+      text-align: center;
+      margin-bottom: 80px;
+    }
+    .related-categories h3 {
+      font-size: 1.6rem;
+      color: #3e2723;
+      margin-bottom: 20px;
+    }
+    .related-links-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .related-cat-btn {
+      padding: 12px 24px;
+      background: #fff;
+      border: 1px solid rgba(230, 81, 0, 0.2);
+      border-radius: 50px;
+      text-decoration: none;
+      color: #e65100;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+    }
+    .related-cat-btn:hover {
+      background: linear-gradient(45deg, #e65100, #ffb300);
+      color: #fff;
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(230, 81, 0, 0.25);
+    }
+
+    /* Toast */
+    .copy-toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #3e2723;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 50px;
+      font-weight: 700;
+      opacity: 0;
+      transition: 0.3s;
+      pointer-events: none;
+      z-index: 1000;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    }
+    .copy-toast.show { opacity: 1; transform: translateX(-50%) translateY(-10px); }
+
+  </style>
+</head>
+
+<body>
+
+<div id="hungry-monkey">🐒</div>
+<div id="food-background"></div>
+
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <a href="/">😊 SmileyMeaning</a>
+      </div>
+      <nav class="top-nav">
+        <a href="/all-emojis/">📋 All Emojis</a>
+        <a href="/quiz/">🧩 Quiz</a>
+        <a href="/emoji-mixer/">🎛️ Emoji Mixer</a>
+        <a href="/emoji-combo/">➕ Emoji Combo</a>
+        <a href="/emoji-history/">📖 History</a>
+        <a href="/trending-emojis/">🔥 Trending Emojis</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="category-hero">
+    <div class="container">
+      <span class="main-emoji">🍔</span>
+      <h1>Food & Drink Emojis</h1>
+      <p>
+        From the slang-heavy <strong>Peach 🍑</strong> to the celebratory <strong>Clinking Glasses 🥂</strong>, explore the digital menu. Decode what these tasty emojis really mean when used in texts and social media.
+      </p>
+
+      <a href="/category/" class="back-directory-btn">
+        <span>←</span> Back to All Categories
+      </a>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterEmojis('all')">View All</button>
+        <button class="filter-btn" onclick="filterEmojis('fruit')">Fruits & Veg</button>
+        <button class="filter-btn" onclick="filterEmojis('meal')">Meals</button>
+        <button class="filter-btn" onclick="filterEmojis('sweet')">Sweets</button>
+        <button class="filter-btn" onclick="filterEmojis('drink')">Drinks</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="emoji-grid" id="main-grid">
+      
+      <a href="/emoji/red-apple/" class="emoji-card" data-cat="fruit" onclick="copyEmoji(event, '🍎')">
+        <div class="icon-wrapper"><span class="icon">🍎</span></div>
+        <h3>Red Apple</h3>
+        <span class="desc">Teachers & Health</span>
+      </a>
+
+      <a href="/emoji/banana/" class="emoji-card" data-cat="fruit" onclick="copyEmoji(event, '🍌')">
+        <div class="icon-wrapper"><span class="icon">🍌</span></div>
+        <h3>Banana</h3>
+        <span class="desc">Potassium & Slang</span>
+      </a>
+
+      <a href="/emoji/grapes/" class="emoji-card" data-cat="fruit" onclick="copyEmoji(event, '🍇')">
+        <div class="icon-wrapper"><span class="icon">🍇</span></div>
+        <h3>Grapes</h3>
+        <span class="desc">Vineyards & Wine</span>
+      </a>
+
+      <a href="/emoji/watermelon/" class="emoji-card" data-cat="fruit" onclick="copyEmoji(event, '🍉')">
+        <div class="icon-wrapper"><span class="icon">🍉</span></div>
+        <h3>Watermelon</h3>
+        <span class="desc">Summer Vibes</span>
+      </a>
+
+      <a href="/emoji/avocado/" class="emoji-card" data-cat="fruit" onclick="copyEmoji(event, '🥑')">
+        <div class="icon-wrapper"><span class="icon">🥑</span></div>
+        <h3>Avocado</h3>
+        <span class="desc">Millennial Toast</span>
+      </a>
+
+      <a href="/emoji/hamburger/" class="emoji-card" data-cat="meal" onclick="copyEmoji(event, '🍔')">
+        <div class="icon-wrapper"><span class="icon">🍔</span></div>
+        <h3>Hamburger</h3>
+        <span class="desc">Fast Food & BBQs</span>
+      </a>
+
+      <a href="/emoji/pizza/" class="emoji-card" data-cat="meal" onclick="copyEmoji(event, '🍕')">
+        <div class="icon-wrapper"><span class="icon">🍕</span></div>
+        <h3>Pizza</h3>
+        <span class="desc">Parties & Cravings</span>
+      </a>
+
+      <a href="/emoji/french-fries/" class="emoji-card" data-cat="meal" onclick="copyEmoji(event, '🍟')">
+        <div class="icon-wrapper"><span class="icon">🍟</span></div>
+        <h3>French Fries</h3>
+        <span class="desc">Salty Snacks</span>
+      </a>
+
+      <a href="/emoji/hot-dog/" class="emoji-card" data-cat="meal" onclick="copyEmoji(event, '🌭')">
+        <div class="icon-wrapper"><span class="icon">🌭</span></div>
+        <h3>Hot Dog</h3>
+        <span class="desc">Baseball & Summer</span>
+      </a>
+
+      <a href="/emoji/taco/" class="emoji-card" data-cat="meal" onclick="copyEmoji(event, '🌮')">
+        <div class="icon-wrapper"><span class="icon">🌮</span></div>
+        <h3>Taco</h3>
+        <span class="desc">Taco Tuesday</span>
+      </a>
+
+      <a href="/emoji/doughnut/" class="emoji-card" data-cat="sweet" onclick="copyEmoji(event, '🍩')">
+        <div class="icon-wrapper"><span class="icon">🍩</span></div>
+        <h3>Doughnut</h3>
+        <span class="desc">Sweet Breakfast</span>
+      </a>
+
+      <a href="/emoji/ice-cream/" class="emoji-card" data-cat="sweet" onclick="copyEmoji(event, '🍦')">
+        <div class="icon-wrapper"><span class="icon">🍦</span></div>
+        <h3>Ice Cream</h3>
+        <span class="desc">Dessert & Cold</span>
+      </a>
+
+      <a href="/emoji/shortcake/" class="emoji-card" data-cat="sweet" onclick="copyEmoji(event, '🍰')">
+        <div class="icon-wrapper"><span class="icon">🍰</span></div>
+        <h3>Shortcake</h3>
+        <span class="desc">Birthdays & Cafes</span>
+      </a>
+
+      <a href="/emoji/chocolate-bar/" class="emoji-card" data-cat="sweet" onclick="copyEmoji(event, '🍫')">
+        <div class="icon-wrapper"><span class="icon">🍫</span></div>
+        <h3>Chocolate</h3>
+        <span class="desc">Valentine's & Sugar</span>
+      </a>
+
+      <a href="/emoji/cookie/" class="emoji-card" data-cat="sweet" onclick="copyEmoji(event, '🍪')">
+        <div class="icon-wrapper"><span class="icon">🍪</span></div>
+        <h3>Cookie</h3>
+        <span class="desc">Baking & Treats</span>
+      </a>
+
+      <a href="/emoji/hot-beverage/" class="emoji-card" data-cat="drink" onclick="copyEmoji(event, '☕')">
+        <div class="icon-wrapper"><span class="icon">☕</span></div>
+        <h3>Hot Beverage</h3>
+        <span class="desc">Coffee & Tea</span>
+      </a>
+
+      <a href="/emoji/wine-glass/" class="emoji-card" data-cat="drink" onclick="copyEmoji(event, '🍷')">
+        <div class="icon-wrapper"><span class="icon">🍷</span></div>
+        <h3>Wine Glass</h3>
+        <span class="desc">Fine Dining & Relaxing</span>
+      </a>
+
+      <a href="/emoji/beer-mug/" class="emoji-card" data-cat="drink" onclick="copyEmoji(event, '🍺')">
+        <div class="icon-wrapper"><span class="icon">🍺</span></div>
+        <h3>Beer Mug</h3>
+        <span class="desc">Pubs & Weekends</span>
+      </a>
+
+      <a href="/emoji/bubble-tea/" class="emoji-card" data-cat="drink" onclick="copyEmoji(event, '🧋')">
+        <div class="icon-wrapper"><span class="icon">🧋</span></div>
+        <h3>Bubble Tea</h3>
+        <span class="desc">Boba & Aesthetics</span>
+      </a>
+
+      <a href="/emoji/clinking-glasses/" class="emoji-card" data-cat="drink" onclick="copyEmoji(event, '🥂')">
+        <div class="icon-wrapper"><span class="icon">🥂</span></div>
+        <h3>Clinking Glasses</h3>
+        <span class="desc">Cheers & Celebrations</span>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="container">
+    <div class="rich-content">
+      <h2>Appetite for Slang</h2>
+      <p>
+        The Food and Drink category is famous for its double meanings. While you might legitimately use the <strong>Avocado 🥑</strong> to talk about brunch, many food emojis are heavily associated with dating, pop culture, and internet slang.
+      </p>
+      
+      <div class="food-tip">
+        <strong>💡 Pro Tip:</strong> The <strong>Hot Beverage ☕</strong> is rarely used to talk about actual coffee! In internet slang, "Tea" means gossip. If someone sends "Spill the ☕," they are demanding that you tell them the latest drama.
+      </div>
+
+      <p>
+        Drink emojis are also the universal language of celebration. The <strong>Clinking Glasses 🥂</strong> is standard for New Year's Eve, weddings, and promotions, replacing text with a virtual "Cheers!"
+      </p>
+    </div>
+  </section>
+
+  <section class="container related-categories">
+    <h3>Explore Related Categories</h3>
+    <div class="related-links-wrapper">
+      <a href="/category/nature-and-animals/" class="related-cat-btn">🌿 Nature & Animals</a>
+      <a href="/category/celebration/" class="related-cat-btn">🎉 Celebration</a>
+      <a href="/category/clothing-and-accessories/" class="related-cat-btn">👗 Fashion & Style</a>
+    </div>
+  </section>
+
+  <div id="toast" class="copy-toast">Copied to clipboard! 🍔</div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 SmileyMeaning.com</p>
+    <nav class="footer-links">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/terms/">Terms</a>
+      <a href="/cookie-policy/">Cookie Policy</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
+
+<script>
+  // 1. Initialize Twemoji with Lazy Loading
+  document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+      base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
+      folder: 'svg',
+      ext: '.svg',
+      attributes: function(icon, variant) {
+        return { loading: 'lazy' }; 
+      }
+    });
+
+    // Start Monkey Animation after Twemoji renders
+    setTimeout(startHungryMonkey, 1500);
+  });
+
+  // 2. BACKGROUND FLOATING CAFE ELEMENTS
+  document.addEventListener('DOMContentLoaded', () => {
+    const bgContainer = document.getElementById('food-background');
+    const foodSymbols = ['🍩', '☕', '✨', '🍕', '🍓', '🥂'];
+    
+    setInterval(() => {
+      const el = document.createElement('div');
+      el.classList.add('floating-food-bg');
+      el.innerText = foodSymbols[Math.floor(Math.random() * foodSymbols.length)];
+      
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.fontSize = (Math.random() * 20 + 15) + 'px';
+      el.style.animationDuration = (Math.random() * 8 + 12) + 's';
+      
+      bgContainer.appendChild(el);
+      
+      setTimeout(() => {
+        el.remove();
+      }, 20000);
+    }, 1000);
+  });
+
+  // 3. FILTER LOGIC
+  function filterEmojis(category) {
+    const cards = document.querySelectorAll('.emoji-card');
+    const buttons = document.querySelectorAll('.filter-btn');
+
+    buttons.forEach(btn => btn.classList.remove('active'));
+    event.target.classList.add('active');
+
+    cards.forEach(card => {
+      const cardCat = card.getAttribute('data-cat');
+      if (category === 'all' || cardCat === category) {
+        card.style.display = 'block';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // 4. COPY & NAVIGATE LOGIC (Bug Fixed)
+  function copyEmoji(e, emoji) {
+    // navigator.clipboard.writeText happens instantly.
+    navigator.clipboard.writeText(emoji).then(() => {
+      const toast = document.getElementById('toast');
+      if (toast) {
+        toast.innerText = `Copied ${emoji}!`;
+        toast.classList.add('show');
+      }
+      createConfetti(e.clientX, e.clientY);
+    });
+  }
+
+  // 5. TASTY CONFETTI LOGIC
+  function createConfetti(x, y) {
+    for (let i = 0; i < 12; i++) {
+      const el = document.createElement('div');
+      el.innerText = ['✨', '🤤', '🔥', '🧡'][Math.floor(Math.random() * 4)];
+      el.style.position = 'fixed';
+      el.style.left = x + 'px';
+      el.style.top = y + 'px';
+      el.style.fontSize = (Math.random() * 15 + 10) + 'px';
+      el.style.pointerEvents = 'none';
+      el.style.transform = `translate(${Math.random()*100 - 50}px, ${Math.random()*100 - 50}px)`;
+      el.style.opacity = '0';
+      el.style.transition = 'transform 0.6s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.6s ease-out';
+      el.style.zIndex = '1000';
+      
+      document.body.appendChild(el);
+
+      setTimeout(() => {
+        el.style.opacity = '1'; 
+        el.style.transform = `translate(${Math.random()*200 - 100}px, ${Math.random()*200 - 100}px) rotate(${Math.random()*360}deg)`;
+      }, 10);
+
+      setTimeout(() => el.remove(), 600);
+    }
+  }
+
+  // 6. THE HUNGRY MONKEY ANIMATION
+  function startHungryMonkey() {
+    const monkey = document.getElementById('hungry-monkey');
+    
+    setInterval(() => {
+      // Find all currently visible emoji icons in the grid
+      const visibleCards = Array.from(document.querySelectorAll('.emoji-card')).filter(card => card.style.display !== 'none');
+      if(visibleCards.length === 0) return;
+
+      // Pick a random food item to eat
+      const targetCard = visibleCards[Math.floor(Math.random() * visibleCards.length)];
+      const targetIcon = targetCard.querySelector('.icon');
+      
+      // Calculate coordinates relative to the page
+      const rect = targetIcon.getBoundingClientRect();
+      const scrollY = window.pageYOffset || document.documentElement.scrollTop;
+      const scrollX = window.pageXOffset || document.documentElement.scrollLeft;
+      
+      const targetX = rect.left + scrollX - 10;
+      const targetY = rect.top + scrollY - 20;
+
+      // Make monkey visible and swing to target
+      monkey.style.opacity = '1';
+      monkey.style.transform = `translate(${targetX}px, ${targetY - 50}px) rotate(-15deg)`;
+      
+      // Monkey arrives, takes a bite
+      setTimeout(() => {
+        // Monkey "chomp" bounce
+        monkey.style.transform = `translate(${targetX}px, ${targetY + 10}px) scale(1.1) rotate(5deg)`;
+        
+        // Food item shrinks (gets eaten)
+        targetIcon.style.transform = 'scale(0) rotate(180deg)';
+        targetIcon.style.opacity = '0';
+
+        // Monkey finishes bite and prepares to leave
+        setTimeout(() => {
+          monkey.style.transform = `translate(${targetX}px, ${targetY - 20}px) scale(1)`;
+          
+          // Monkey fades away
+          setTimeout(() => {
+            monkey.style.opacity = '0';
+            
+            // Food regenerates after monkey leaves
+            setTimeout(() => {
+              targetIcon.style.transform = 'scale(1) rotate(0deg)';
+              targetIcon.style.opacity = '1';
+            }, 1000);
+
+          }, 500);
+        }, 300);
+      }, 600); // Wait for monkey to travel
+
+    }, 3500); // Monkey attacks every 3.5 seconds
+  }
+</script>
+
+</body>
+</html>
