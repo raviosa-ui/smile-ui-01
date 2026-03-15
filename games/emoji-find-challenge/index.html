@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>🎯 Emoji Find Challenge | SmileyMeaning</title>
+  <meta name="description" content="Test your reflexes! Find the odd emoji out in under 5 seconds. Play the addictive Emoji Find Challenge on SmileyMeaning." />
+  <link rel="canonical" href="https://smileymeaning.com/games/emoji-find-challenge/" />
+
+  <meta property="og:title" content="🎯 Emoji Find Challenge" />
+  <meta property="og:description" content="Test your reflexes! Find the odd emoji out in under 5 seconds. Can you become an Emoji Grandmaster?" />
+  <meta property="og:url" content="https://smileymeaning.com/games/emoji-find-challenge/" />
+  <meta property="og:type" content="website" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="🎯 Emoji Find Challenge" />
+  <meta name="twitter:description" content="Find the hidden emoji in under 5 seconds. Warning: Highly Addictive!" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  
+  <link rel="stylesheet" href="/static/style.css" />
+
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NJ2WQ8LH');</script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <style>
+    /* Game Specific Styles */
+    .game-wrapper {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        max-width: 700px;
+        margin: 40px auto;
+        background: #fdfdfd;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+        padding: 20px;
+        user-select: none;
+    }
+    .game-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #222;
+        color: white;
+        padding: 15px 25px;
+        border-radius: 8px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        margin-bottom: 15px;
+    }
+    .target-display {
+        font-size: 2.5rem;
+        background: #fff;
+        padding: 5px 15px;
+        border-radius: 8px;
+        box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+    }
+    .timer-box {
+        background: #fff;
+        color: #222;
+        padding: 5px 10px;
+        border-radius: 5px;
+        font-family: monospace;
+        font-size: 1.5rem;
+        width: 100px;
+        text-align: right;
+    }
+    #game-container {
+        position: relative;
+        width: 100%;
+        height: 450px;
+        background: #eef2f5;
+        border: 4px solid #222;
+        border-radius: 8px;
+        overflow: hidden;
+    }
+    .emoji {
+        position: absolute;
+        font-size: 36px;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        transition: transform 0.1s;
+    }
+    .emoji:active { transform: scale(1.3); }
+    
+    #overlay {
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        z-index: 10;
+        text-align: center;
+        padding: 20px;
+    }
+    #overlay h2 { margin: 0 0 10px 0; font-size: 2.5rem; }
+    #overlay .rank-display { font-size: 1.5rem; color: #ffb300; margin-bottom: 25px; font-weight: bold; }
+    
+    .btn-group { display: flex; gap: 15px; flex-wrap: wrap; justify-content: center;}
+    
+    button, .link-btn {
+        padding: 12px 25px;
+        font-size: 1.2rem;
+        font-weight: bold;
+        cursor: pointer;
+        border: none;
+        border-radius: 8px;
+        background: #ffb300;
+        color: #222;
+        text-decoration: none;
+        transition: transform 0.1s, background 0.2s;
+    }
+    button:hover, .link-btn:hover { background: #ffc133; }
+    button:active, .link-btn:active { transform: scale(0.95); }
+    .btn-secondary { background: #555; color: white; }
+    .btn-secondary:hover { background: #666; }
+    .danger-text { color: #ff4d4d !important; }
+  </style>
+</head>
+
+<body class="emoji-page emotion-Activities">
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ2WQ8LH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <a href="/">😊 SmileyMeaning</a>
+      </div>
+      <nav class="top-nav">
+        <a href="/all-emojis/">📋 All Emojis</a>
+        <a href="/quiz/">🧩 Quiz</a>
+        <a href="/games/">🎮 Games</a>
+        <a href="/emoji-mixer/">🎛️ Emoji Mixer</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="emoji-container">
+  <div class="game-wrapper">
+    <h1>Find the Hidden Emoji!</h1>
+    <p>Find the odd one out before 5.000 seconds run out. Fail, and you restart at Level 1!</p>
+
+    <div class="game-header">
+        <div>Level: <span id="round-display">1</span>/10</div>
+        <div>Find: <span id="target-emoji" class="target-display">❓</span></div>
+        <div class="timer-box" id="time-display">0.000</div>
+    </div>
+
+    <div id="game-container">
+        <div id="overlay">
+            <h2 id="overlay-msg">Ready to test your focus?</h2>
+            <div id="rank-text" class="rank-display"></div>
+            <div class="btn-group">
+                <button id="primary-btn" onclick="startGame()">Start Challenge</button>
+                <a href="https://smileymeaning.com/games/" class="link-btn btn-secondary" style="display:none;" id="back-btn">Back to Games</a>
+            </div>
+        </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 SmileyMeaning.com</p>
+    <nav class="footer-links">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+    // --- Audio Engine (No external files needed) ---
+    const AudioContext = window.AudioContext || window.webkitAudioContext;
+    const audioCtx = new AudioContext();
+
+    function playTone(freq, type, duration, vol=0.1) {
+        if(audioCtx.state === 'suspended') audioCtx.resume();
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = type;
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        gain.gain.setValueAtTime(vol, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+    }
+
+    function playPop() { playTone(600, 'sine', 0.1, 0.2); }
+    function playWin() {
+        playTone(400, 'square', 0.1, 0.1);
+        setTimeout(() => playTone(500, 'square', 0.1, 0.1), 100);
+        setTimeout(() => playTone(650, 'square', 0.3, 0.1), 200);
+    }
+    function playFail() {
+        playTone(300, 'sawtooth', 0.2, 0.1);
+        setTimeout(() => playTone(250, 'sawtooth', 0.4, 0.1), 200);
+    }
+
+    // --- Game Logic ---
+    const container = document.getElementById('game-container');
+    const roundDisplay = document.getElementById('round-display');
+    const targetDisplay = document.getElementById('target-emoji');
+    const timeDisplay = document.getElementById('time-display');
+    const overlay = document.getElementById('overlay');
+    const overlayMsg = document.getElementById('overlay-msg');
+    const rankText = document.getElementById('rank-text');
+    const primaryBtn = document.getElementById('primary-btn');
+    const backBtn = document.getElementById('back-btn');
+
+    let currentRound = 1;
+    let startTime;
+    let timerInterval;
+    let animationFrame;
+    let emojisData = [];
+    let isPlaying = false;
+
+    const emojiSets = [
+        ['😀', '😃'], ['🙂', '🙃'], ['🤤', '😴'], ['😎', '🤓'], ['🤔', '🤫'], 
+        ['😵‍💫', '😵'], ['😲', '😯'], ['😏', '😒'], ['🥵', '🥶'], ['😈', '👿']
+    ];
+
+    function getRank(level) {
+        if(level <= 2) return "Rank: Clueless Clicker 🥉";
+        if(level <= 4) return "Rank: Novice Spotter 🥈";
+        if(level <= 6) return "Rank: Rookie 🥇";
+        if(level <= 8) return "Rank: Pro 🔥";
+        if(level <= 9) return "Rank: Master 💎";
+        return "Rank: EMOJI GRANDMASTER 👑";
+    }
+
+    class BouncingEmoji {
+        constructor(emojiChar, isTarget, speedBase) {
+            this.el = document.createElement('div');
+            this.el.className = 'emoji';
+            this.el.innerText = emojiChar;
+            this.isTarget = isTarget;
+            
+            this.x = Math.random() * (container.clientWidth - 40);
+            this.y = Math.random() * (container.clientHeight - 40);
+            
+            const angle = Math.random() * Math.PI * 2;
+            const speed = speedBase + (Math.random() * 2); 
+            this.vx = Math.cos(angle) * speed;
+            this.vy = Math.sin(angle) * speed;
+
+            if(isTarget) this.el.style.zIndex = "5"; 
+
+            this.el.style.left = this.x + 'px';
+            this.el.style.top = this.y + 'px';
+
+            this.el.addEventListener('mousedown', () => handleClick(this.isTarget));
+            this.el.addEventListener('touchstart', (e) => { e.preventDefault(); handleClick(this.isTarget); });
+
+            container.appendChild(this.el);
+        }
+
+        update() {
+            this.x += this.vx;
+            this.y += this.vy;
+            if (this.x <= 0 || this.x >= container.clientWidth - 35) { this.vx *= -1; this.x = Math.max(0, Math.min(this.x, container.clientWidth - 35)); }
+            if (this.y <= 0 || this.y >= container.clientHeight - 35) { this.vy *= -1; this.y = Math.max(0, Math.min(this.y, container.clientHeight - 35)); }
+            this.el.style.left = this.x + 'px';
+            this.el.style.top = this.y + 'px';
+        }
+    }
+
+    function startGame() {
+        if(audioCtx.state === 'suspended') audioCtx.resume();
+        currentRound = 1;
+        startRound();
+    }
+
+    function startRound() {
+        overlay.style.display = 'none';
+        backBtn.style.display = 'none';
+        isPlaying = true;
+        roundDisplay.innerText = currentRound;
+        timeDisplay.style.color = "#222";
+        timeDisplay.innerText = "0.000";
+        
+        Array.from(container.getElementsByClassName('emoji')).forEach(e => e.remove());
+        emojisData = [];
+
+        const setIndex = currentRound - 1;
+        const targetChar = emojiSets[setIndex][0];
+        const distractorChar = emojiSets[setIndex][1];
+        targetDisplay.innerText = targetChar;
+
+        const numDistractors = 15 + (currentRound * 8); 
+        const speedBase = 1.5 + (currentRound * 1.5); 
+
+        emojisData.push(new BouncingEmoji(targetChar, true, speedBase));
+        for (let i = 0; i < numDistractors; i++) {
+            emojisData.push(new BouncingEmoji(distractorChar, false, speedBase));
+        }
+
+        startTime = performance.now();
+        clearInterval(timerInterval);
+        
+        // Timer counts up from 0.000 to 5.000
+        timerInterval = setInterval(() => {
+            if(!isPlaying) return;
+            let elapsed = (performance.now() - startTime) / 1000;
+            
+            if (elapsed >= 3.5) timeDisplay.style.color = "#ff4d4d"; 
+            
+            if (elapsed >= 5.0) {
+                elapsed = 5.0;
+                timeDisplay.innerText = "5.000";
+                handleFail("Time's up! Too slow.");
+            } else {
+                timeDisplay.innerText = elapsed.toFixed(3);
+            }
+        }, 10);
+
+        cancelAnimationFrame(animationFrame);
+        animate();
+    }
+
+    function animate() {
+        if (!isPlaying) return;
+        emojisData.forEach(e => e.update());
+        animationFrame = requestAnimationFrame(animate);
+    }
+
+    function handleClick(isTarget) {
+        if (!isPlaying) return;
+        
+        if (isTarget) {
+            playPop();
+            isPlaying = false;
+            clearInterval(timerInterval);
+            
+            if (currentRound >= 10) {
+                handleWin(true);
+            } else {
+                handleWin(false);
+            }
+        } else {
+            handleFail("Oops! Wrong Emoji!");
+        }
+    }
+
+    function handleWin(gameBeaten) {
+        playWin();
+        confetti({ particleCount: 150, spread: 80, origin: { y: 0.6 } });
+        
+        if(gameBeaten) {
+            overlayMsg.innerHTML = "🏆 YOU BEAT THE GAME! 🏆";
+            rankText.innerText = getRank(10);
+            primaryBtn.innerText = "Play Again";
+            primaryBtn.onclick = startGame;
+        } else {
+            overlayMsg.innerHTML = `Level ${currentRound} Cleared!`;
+            rankText.innerText = getRank(currentRound);
+            primaryBtn.innerText = "Next Level";
+            
+            // Replay logic attached directly to the primary button 
+            primaryBtn.onclick = () => {
+                currentRound++;
+                startRound();
+            };
+            
+            // Add a secondary restart button between rounds
+            backBtn.innerText = "Restart at Lvl 1";
+            backBtn.href = "#";
+            backBtn.onclick = (e) => { e.preventDefault(); startGame(); };
+            backBtn.style.display = 'inline-block';
+        }
+        overlay.style.display = 'flex';
+    }
+
+    function handleFail(reason) {
+        isPlaying = false;
+        clearInterval(timerInterval);
+        cancelAnimationFrame(animationFrame);
+        playFail();
+        
+        overlayMsg.innerHTML = `<span class="danger-text">${reason}</span>`;
+        rankText.innerText = `You died at Level ${currentRound}. \n\n ${getRank(currentRound)}`;
+        
+        primaryBtn.innerText = "Try Again (Back to Lvl 1)";
+        primaryBtn.onclick = startGame;
+        
+        backBtn.innerText = "Back to Games";
+        backBtn.href = "https://smileymeaning.com/games/";
+        backBtn.onclick = null; // restore normal link behavior
+        backBtn.style.display = 'inline-block';
+        
+        overlay.style.display = 'flex';
+    }
+</script>
+</body>
+</html>
