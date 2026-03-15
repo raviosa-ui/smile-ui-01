@@ -30,6 +30,7 @@
   j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-NJ2WQ8LH');</script>
+  <script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 
   <style>
@@ -47,18 +48,22 @@
         transition: all 0.3s ease;
     }
     
-    /* Fullscreen specific tweaks */
-    :fullscreen .game-wrapper {
-        max-width: 100%;
-        margin: 0;
-        height: 100vh;
-        border-radius: 0;
+    /* Strict Fullscreen Fixes */
+    .game-wrapper.is-fullscreen {
+        max-width: 100% !important;
+        width: 100vw !important;
+        height: 100vh !important;
+        margin: 0 !important;
+        border-radius: 0 !important;
         display: flex;
         flex-direction: column;
+        background: #fdfdfd;
+        overflow: hidden;
     }
-    :fullscreen #game-container {
-        flex-grow: 1;
-        height: auto;
+    .game-wrapper.is-fullscreen #game-container {
+        flex: 1 1 auto;
+        height: 100%;
+        min-height: 0;
     }
 
     .top-controls {
@@ -96,7 +101,27 @@
         padding: 5px 15px;
         border-radius: 8px;
         box-shadow: inset 0 0 5px rgba(0,0,0,0.2);
+        display: flex;
+        align-items: center;
+        justify-content: center;
     }
+    
+    /* Twemoji Specific Overrides */
+    .target-display img { width: 35px; height: 35px; }
+    .emoji {
+        position: absolute;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+        transition: transform 0.1s;
+    }
+    .emoji img {
+        width: 45px; 
+        height: 45px;
+        pointer-events: none; /* Passes click to the parent .emoji div */
+        user-select: none;
+    }
+    .emoji:active { transform: scale(1.3); }
+
     .timer-box {
         background: #fff;
         color: #222;
@@ -116,14 +141,6 @@
         border-radius: 8px;
         overflow: hidden;
     }
-    .emoji {
-        position: absolute;
-        font-size: 40px; /* Slightly larger for visibility */
-        cursor: pointer;
-        -webkit-tap-highlight-color: transparent;
-        transition: transform 0.1s;
-    }
-    .emoji:active { transform: scale(1.3); }
     
     #overlay {
         position: absolute;
@@ -138,6 +155,7 @@
         text-align: center;
         padding: 20px;
     }
+    #overlay img { width: 30px; height: 30px; vertical-align: middle; } /* For emojis in overlay text */
     #overlay h2 { margin: 0 0 10px 0; font-size: 2.5rem; }
     #overlay .rank-display { font-size: 1.5rem; color: #ffb300; margin-bottom: 25px; font-weight: bold; }
     
@@ -176,8 +194,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <nav class="top-nav">
         <a href="/all-emojis/">📋 All Emojis</a>
         <a href="/quiz/">🧩 Quiz</a>
-        <a href="/games/">🎮 Games</a>
         <a href="/emoji-mixer/">🎛️ Emoji Mixer</a>
+        <a href="/emoji-combo/">➕ Emoji Combo</a>
+        <a href="/emoji-history/">📖 History</a>
+        <a href="/trending-emojis/">🔥 Trending Emojis</a>
+        <a href="/games/">🎮 Games</a>
       </nav>
     </div>
   </div>
@@ -186,7 +207,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main class="emoji-container">
   <div class="game-wrapper" id="game-wrapper">
     <div class="top-controls">
-        <button class="fullscreen-btn" onclick="toggleFullScreen()" id="fs-btn">⛶ Full Screen</button>
+        <button class="fullscreen-btn" id="fs-btn">⛶ Full Screen</button>
     </div>
     
     <h1 id="game-title">Find the Hidden Emoji!</h1>
@@ -216,35 +237,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p>© 2026 SmileyMeaning.com</p>
     <nav class="footer-links">
       <a href="/privacy/">Privacy Policy</a>
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
       <a href="/terms/">Terms</a>
+      <a href="/cookie-policy/">Cookie Policy</a>
     </nav>
   </div>
 </footer>
 
 <script>
-    // --- Fullscreen Logic ---
-    function toggleFullScreen() {
-        const wrapper = document.getElementById("game-wrapper");
-        const fsBtn = document.getElementById("fs-btn");
-        const title = document.getElementById("game-title");
-        const desc = document.getElementById("game-desc");
+    // --- Twemoji Helper ---
+    function renderTwemoji(element, text) {
+        element.innerText = text;
+        twemoji.parse(element, {
+            base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
+            folder: 'svg',
+            ext: '.svg'
+        });
+    }
 
+    // --- Fullscreen Logic ---
+    const wrapper = document.getElementById("game-wrapper");
+    const fsBtn = document.getElementById("fs-btn");
+    
+    fsBtn.addEventListener('click', () => {
         if (!document.fullscreenElement) {
             wrapper.requestFullscreen().catch(err => {
                 alert(`Error attempting to enable full-screen mode: ${err.message}`);
             });
-            fsBtn.innerText = "✖ Exit Full Screen";
-            title.style.display = "none";
-            desc.style.display = "none";
         } else {
             document.exitFullscreen();
-            fsBtn.innerText = "⛶ Full Screen";
-            title.style.display = "block";
-            desc.style.display = "block";
         }
-    }
+    });
 
-    // --- Audio Engine (No external files needed) ---
+    document.addEventListener('fullscreenchange', () => {
+        if (document.fullscreenElement) {
+            wrapper.classList.add("is-fullscreen");
+            fsBtn.innerText = "✖ Exit Full Screen";
+            document.getElementById("game-title").style.display = "none";
+            document.getElementById("game-desc").style.display = "none";
+        } else {
+            wrapper.classList.remove("is-fullscreen");
+            fsBtn.innerText = "⛶ Full Screen";
+            document.getElementById("game-title").style.display = "block";
+            document.getElementById("game-desc").style.display = "block";
+        }
+    });
+
+    // --- Audio Engine ---
     const AudioContext = window.AudioContext || window.webkitAudioContext;
     const audioCtx = new AudioContext();
 
@@ -291,19 +331,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     let emojisData = [];
     let isPlaying = false;
 
-    // Completely revamped Emoji Sets to ensure a fair difficulty curve
-    // [Target, Distractor]
     const emojiSets = [
-        ['😎', '😭'], // Level 1: Very Easy (Contrasting colors and shapes)
-        ['😍', '🥰'], // Level 2: Easy (Similar theme, clear visual differences)
-        ['😛', '😋'], // Level 3: Medium (Small mouth differences)
-        ['🤔', '🤫'], // Level 4: Medium (Hand positioning)
-        ['🤤', '😴'], // Level 5: Hard (Zs vs Drool)
-        ['😵‍💫', '😵'], // Level 6: Hard (Spiral eyes vs Xs)
-        ['😲', '😯'], // Level 7: Very Hard (Slight eye size difference)
-        ['😏', '😒'], // Level 8: Very Hard (Eye glance direction)
-        ['🥵', '🥶'], // Level 9: Extreme (Color swap, same layout)
-        ['😀', '😃']  // Level 10: Evil (The ultimate eye test)
+        ['😎', '😭'], ['😍', '🥰'], ['😛', '😋'], ['🤔', '🤫'], ['🤤', '😴'], 
+        ['😵‍💫', '😵'], ['😲', '😯'], ['😏', '😒'], ['🥵', '🥶'], ['😀', '😃']
     ];
 
     function getRank(level) {
@@ -319,7 +349,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         constructor(emojiChar, isTarget, speedBase) {
             this.el = document.createElement('div');
             this.el.className = 'emoji';
-            this.el.innerText = emojiChar;
+            
+            // Render the Twemoji SVG instead of plain text
+            renderTwemoji(this.el, emojiChar);
+            
             this.isTarget = isTarget;
             
             this.x = Math.random() * (container.clientWidth - 50);
@@ -330,7 +363,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             this.vx = Math.cos(angle) * speed;
             this.vy = Math.sin(angle) * speed;
 
-            // Ensure the target is never buried at the very bottom
             if(isTarget) this.el.style.zIndex = "100"; 
 
             this.el.style.left = this.x + 'px';
@@ -372,11 +404,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         const setIndex = currentRound - 1;
         const targetChar = emojiSets[setIndex][0];
         const distractorChar = emojiSets[setIndex][1];
-        targetDisplay.innerText = targetChar;
+        
+        // Render target emoji as Twemoji
+        renderTwemoji(targetDisplay, targetChar);
 
-        // Significantly reduced number of distractors for early levels
         const numDistractors = 6 + (currentRound * 3); 
-        // Start much slower
         const speedBase = 0.5 + (currentRound * 0.6); 
 
         emojisData.push(new BouncingEmoji(targetChar, true, speedBase));
@@ -454,6 +486,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             backBtn.onclick = (e) => { e.preventDefault(); startGame(); };
             backBtn.style.display = 'inline-block';
         }
+        renderTwemoji(overlay, overlay.innerText); // Parse emojis in the rank text
         overlay.style.display = 'flex';
     }
 
@@ -474,8 +507,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         backBtn.onclick = null; 
         backBtn.style.display = 'inline-block';
         
+        renderTwemoji(overlay, overlay.innerText); // Parse emojis in the rank text
         overlay.style.display = 'flex';
     }
+    
+    // Initial parse to convert UI elements to Twemoji on load
+    document.addEventListener("DOMContentLoaded", () => {
+        twemoji.parse(document.body, {
+            base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
+            folder: 'svg',
+            ext: '.svg'
+        });
+    });
 </script>
 </body>
 </html>
