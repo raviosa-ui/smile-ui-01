@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jungle Magic Words - Level 1</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            background-color: #e0f7fa; /* Soft, calming blue background */
+            margin: 0;
+            padding: 50px;
+        }
+        #game-container {
+            background-color: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        #animal-display {
+            font-size: 120px; /* Big emoji replacing an image */
+            margin: 20px 0;
+            transition: transform 0.3s ease;
+        }
+        /* A fun little bounce animation for success */
+        .bounce {
+            animation: bounce 0.5s infinite alternate;
+        }
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-20px); }
+        }
+        h1 { color: #00796b; }
+        p { font-size: 20px; color: #555; }
+        
+        #mic-btn {
+            background-color: #ff9800;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 24px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 10px rgba(255, 152, 0, 0.3);
+            transition: background-color 0.3s;
+        }
+        #mic-btn:hover { background-color: #f57c00; }
+        #mic-btn.listening {
+            background-color: #f44336; /* Turns red when listening */
+            animation: pulse 1s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        #feedback-text {
+            margin-top: 20px;
+            font-size: 22px;
+            font-weight: bold;
+            color: #d32f2f;
+            min-height: 30px;
+        }
+        #success-message {
+            color: #388e3c;
+            font-size: 28px;
+            font-weight: bold;
+            display: none; /* Hidden until he gets it right */
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="game-container">
+        <h1>Jungle Magic Words</h1>
+        <p>Say the magic word to feed the dog!</p>
+        <p>Target Word: <strong>खा (Kha)</strong></p>
+
+        <div id="animal-display">🐶🥣</div>
+
+        <button id="mic-btn">🎙️ Start Listening</button>
+        
+        <div id="feedback-text"></div>
+        
+        <div id="success-message">🎉 YAY! The dog is eating! 🍖🐕</div>
+    </div>
+
+    <script>
+        // Check if the browser supports speech recognition
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        
+        if (!SpeechRecognition) {
+            alert("Sorry, your browser doesn't support the Web Speech API. Please try Google Chrome.");
+        } else {
+            const recognition = new SpeechRecognition();
+            
+            // Set language to Hindi (India)
+            recognition.lang = 'hi-IN';
+            // We don't want continuous listening for a single-word game, it should stop after he speaks
+            recognition.continuous = false; 
+            recognition.interimResults = false; // Only trigger when he is done speaking
+
+            const micBtn = document.getElementById('mic-btn');
+            const animalDisplay = document.getElementById('animal-display');
+            const feedbackText = document.getElementById('feedback-text');
+            const successMessage = document.getElementById('success-message');
+
+            // When the button is clicked, start listening
+            micBtn.addEventListener('click', () => {
+                recognition.start();
+                micBtn.textContent = "Listening... 👂";
+                micBtn.classList.add('listening');
+                feedbackText.textContent = "";
+                feedbackText.style.color = "#d32f2f";
+            });
+
+            // When the microphone captures speech and translates it to text
+            recognition.onresult = (event) => {
+                const spokenText = event.results[0][0].transcript.trim();
+                console.log("Heard:", spokenText); // Good for debugging in the browser console
+                
+                // Show what the computer heard so you can guide him
+                feedbackText.textContent = "Heard: " + spokenText;
+
+                // Check if the spoken text includes our target words
+                // Using .includes() is better than exact match (===) because speech API might add punctuation
+                if (spokenText.includes('खा') || spokenText.includes('खाओ') || spokenText.toLowerCase().includes('kha')) {
+                    
+                    // SUCCESS STATE!
+                    animalDisplay.textContent = "🐕🍖"; // Change emoji to eating dog
+                    animalDisplay.classList.add('bounce'); // Add fun animation
+                    successMessage.style.display = "block"; // Show yay message
+                    feedbackText.style.color = "#388e3c"; // Turn "heard" text green
+                    
+                    // Optional: Play a sound effect here using standard JS Audio object
+                    // let audio = new Audio('cheer.mp3'); audio.play();
+                    
+                    micBtn.style.display = "none"; // Hide mic button so he can enjoy the reward
+                } else {
+                    // Try again state
+                    feedbackText.textContent += " - Let's try again!";
+                }
+            };
+
+            // Reset the button when it stops listening
+            recognition.onspeechend = () => {
+                recognition.stop();
+                micBtn.textContent = "🎙️ Start Listening";
+                micBtn.classList.remove('listening');
+            };
+
+            // Handle errors (like if he stays quiet for too long)
+            recognition.onerror = (event) => {
+                micBtn.textContent = "🎙️ Start Listening";
+                micBtn.classList.remove('listening');
+                feedbackText.textContent = "Didn't catch that. Try again!";
+            };
+        }
+    </script>
+</body>
+</html>
