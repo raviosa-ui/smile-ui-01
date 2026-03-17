@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Emoji Cat Rescue Short</title>
+    <title>Emoji Cat Rescue - Right to Left</title>
     <style>
         /* General Page Setup */
         body {
@@ -16,60 +16,99 @@
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
 
-        /* The YouTube Shorts Canvas (9:16 ratio) */
+        /* The YouTube Shorts Canvas */
         .shorts-frame {
             width: 400px;
             height: 711px;
-            background: linear-gradient(to bottom, #ff7e5f, #feb47b); /* Sunset starting sky */
+            background-color: #87CEEB; /* Blank daytime sky blue */
             border-radius: 20px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.8);
             position: relative;
             overflow: hidden;
         }
 
-        /* Dynamic Background Animation */
-        .shorts-frame.animate-sky {
-            animation: skyDarken 5s linear forwards;
+        /* Scenery: Sun and Greenery */
+        #sun {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-size: 60px;
         }
-        @keyframes skyDarken {
-            0% { background: linear-gradient(to bottom, #ff7e5f, #feb47b); }
-            50% { background: linear-gradient(to bottom, #2b5876, #4e4376); }
-            100% { background: linear-gradient(to bottom, #141e30, #243b55); } /* Night sky */
+        .greenery {
+            position: absolute;
+            bottom: 60px; /* Sits right above the road */
+            font-size: 50px;
+            z-index: 1; /* Behind the buildings */
+            white-space: nowrap;
+        }
+        #trees-left { left: -10px; }
+        #trees-right { right: -10px; }
+
+        /* Scenery: CSS Road */
+        #road {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 70px;
+            background-color: #333333; /* Dark asphalt */
+            z-index: 2;
+        }
+        /* Dashed line on the road */
+        #road::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: repeating-linear-gradient(
+                90deg,
+                transparent,
+                transparent 15px,
+                #ffffff 15px,
+                #ffffff 35px
+            );
+            transform: translateY(-50%);
         }
 
         /* Story Text Overlay */
         #story-text {
             position: absolute;
-            top: 40px;
+            top: 100px;
             left: 20px;
             right: 20px;
-            font-size: 26px;
+            font-size: 24px;
             font-weight: bold;
             color: #ffffff;
             text-align: center;
-            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
-            z-index: 10;
+            background-color: rgba(0, 0, 0, 0.6); /* Makes text pop */
+            padding: 15px;
+            border-radius: 10px;
+            z-index: 15;
             line-height: 1.4;
         }
 
-        /* Building Setup */
+        /* Buildings */
         .building {
             position: absolute;
-            bottom: 0;
+            bottom: 60px; /* Sits on the road */
             font-size: 60px;
             line-height: 1;
             letter-spacing: -10px;
-            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+            z-index: 3;
         }
+        /* Adjusted positions for right-to-left jump */
         .left-bldg { left: 10px; }
-        .right-bldg { right: 10px; }
+        .right-bldg { left: 270px; }
 
-        /* The Fire */
+        /* The Fire (Now on the Right Building) */
         #fire {
             position: absolute;
-            bottom: 240px; /* On top of the left building */
-            left: 20px;
+            bottom: 300px; 
+            left: 290px;
             font-size: 50px;
+            z-index: 4;
             animation: flicker 0.4s infinite alternate;
         }
         @keyframes flicker {
@@ -80,41 +119,43 @@
         /* The Cat */
         #cat {
             position: absolute;
-            bottom: 240px; /* Starts on roof */
-            left: 60px;
+            /* Starting position on the right building */
+            left: 270px; 
+            bottom: 300px; 
             font-size: 40px;
-            z-index: 5;
+            z-index: 6;
             transform-origin: center;
         }
 
         /* The Truck */
         #truck {
             position: absolute;
-            bottom: 20px; /* On the road */
-            left: -150px; /* Starts off screen */
+            bottom: 50px; 
+            left: 450px; /* Starts completely off-screen to the right */
             font-size: 80px;
-            z-index: 4;
+            z-index: 5;
         }
 
-        /* --- THE ACTION ANIMATIONS --- */
-        /* Total animation is 5 seconds. Everything is timed to match. */
+        /* --- THE NEW RIGHT-TO-LEFT ANIMATIONS --- */
+        /* Total animation is 6 seconds to allow for the waiting pause */
+        
         #cat.animate {
-            animation: catAction 5s linear forwards;
+            animation: catAction 6s linear forwards;
         }
         @keyframes catAction {
-            0%, 20% { left: 60px; bottom: 240px; transform: rotate(0deg); } /* Hesitating */
-            35% { left: 150px; bottom: 400px; transform: rotate(90deg); } /* Peak of jump in the gap */
-            50% { left: 200px; bottom: 85px; transform: rotate(180deg); } /* Lands INVERTED in the truck */
-            100% { left: 530px; bottom: 85px; transform: rotate(180deg); } /* Rides offscreen with truck */
+            0%, 25% { left: 270px; bottom: 300px; transform: rotate(0deg); } /* WAITS for 1.5 seconds */
+            40% { left: 180px; bottom: 420px; transform: rotate(-45deg); } /* Peak of jump, rotating left */
+            55% { left: 140px; bottom: 95px; transform: rotate(-180deg); } /* Lands INVERTED in the truck */
+            100% { left: -160px; bottom: 95px; transform: rotate(-180deg); } /* Rides offscreen with truck */
         }
 
         #truck.animate {
-            animation: truckAction 5s linear forwards;
+            animation: truckAction 6s linear forwards;
         }
         @keyframes truckAction {
-            0% { left: -150px; } /* Driving in */
-            50% { left: 170px; } /* Exactly underneath the cat when it falls */
-            100% { left: 500px; } /* Driving out */
+            0%, 25% { left: 450px; } /* Waits offscreen while cat hesitates */
+            55% { left: 80px; } /* Arrives exactly under the cat (Cat left + 60px for truck bed) */
+            100% { left: -220px; } /* Drives offscreen left */
         }
 
         /* Play Button */
@@ -143,21 +184,23 @@
 </head>
 <body>
 
-    <div class="shorts-frame" id="scene">
+    <div class="shorts-frame">
         <div id="start-screen">
             <button onclick="startAction()">🎬 Play Scene</button>
         </div>
 
-        <div id="story-text"></div>
+        <div id="story-text">Ready...</div>
+
+        <div id="sun">☀️</div>
+        <div class="greenery" id="trees-left">🌳🌲🌳</div>
+        <div class="greenery" id="trees-right">🌲🌳🌲</div>
+        <div id="road"></div>
 
         <div id="fire">🔥🔥</div>
         <div id="cat">🐈</div>
-        <div id="truck">🚚</div>
-
-        <div class="building left-bldg">
+        <div id="truck">🚚</div> <div class="building left-bldg">
             🏢🏢<br>🏢🏢<br>🏢🏢<br>🏢🏢
         </div>
-
         <div class="building right-bldg">
             🏢🏢<br>🏢🏢<br>🏢🏢<br>🏢🏢
         </div>
@@ -172,53 +215,47 @@
         const textDisplay = document.getElementById('story-text');
         const cat = document.getElementById('cat');
         const truck = document.getElementById('truck');
-        const scene = document.getElementById('scene');
         const startScreen = document.getElementById('start-screen');
 
-        // Audio elements
         const soundJump = document.getElementById('sfx-jump');
         const soundFall = document.getElementById('sfx-fall');
         const soundRelief = document.getElementById('sfx-relief');
         const soundTruck = document.getElementById('sfx-truck');
 
-        // Function to safely play audio (ignores errors if files aren't linked yet)
         function playSound(audioElement) {
             audioElement.currentTime = 0;
             audioElement.play().catch(e => console.log("Audio file missing or blocked:", e));
         }
 
         function startAction() {
-            // 1. Hide the play button
             startScreen.style.display = 'none';
 
-            // 2. Add animation classes to trigger the CSS keyframes
             cat.classList.add('animate');
             truck.classList.add('animate');
-            scene.classList.add('animate-sky');
 
-            // 3. Timeline Sequence (Synchronized with the 5-second CSS animation)
+            // --- TIMELINE SEQUENCE (6 Seconds Total) ---
 
-            // T = 0 Seconds (0%)
-            textDisplay.innerText = "Cat jumping from the roof...";
-            playSound(soundTruck); // Start truck engine sound
-
-            // T = 1.0 Seconds (20%) - Cat begins the jump
+            // T = 0s: The Wait
+            textDisplay.innerText = "Fire on the roof! She's trapped... 🙀";
+            
+            // T = 1.5s (25%): The Jump Begins
             setTimeout(() => {
-                textDisplay.innerText = "...tries to get across...";
+                textDisplay.innerText = "She tries to make the jump across...";
                 playSound(soundJump);
-            }, 1000);
+                playSound(soundTruck); // Truck engine starts approaching
+            }, 1500);
 
-            // T = 1.75 Seconds (35%) - Cat reaches peak and begins falling
+            // T = 2.4s (40%): The Peak / Falling
             setTimeout(() => {
-                textDisplay.innerText = "...but fails and falls on truck...";
+                textDisplay.innerText = "...but falls short! 😱";
                 playSound(soundFall);
-            }, 1750);
+            }, 2400);
 
-            // T = 2.5 Seconds (50%) - Cat lands perfectly inside the truck (inverted)
+            // T = 3.3s (55%): The Catch
             setTimeout(() => {
-                textDisplay.innerText = "Ah miracle, she survived! 😮‍💨";
+                textDisplay.innerText = "Ah, a miracle! Landed safely in a passing truck. 😮‍💨";
                 playSound(soundRelief);
-            }, 2500);
+            }, 3300);
         }
     </script>
 </body>
