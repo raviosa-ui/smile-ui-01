@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emoji Cat Rescue Short</title>
+    <style>
+        /* General Page Setup */
+        body {
+            background-color: #121212;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* The YouTube Shorts Canvas (9:16 ratio) */
+        .shorts-frame {
+            width: 400px;
+            height: 711px;
+            background: linear-gradient(to bottom, #ff7e5f, #feb47b); /* Sunset starting sky */
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.8);
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Dynamic Background Animation */
+        .shorts-frame.animate-sky {
+            animation: skyDarken 5s linear forwards;
+        }
+        @keyframes skyDarken {
+            0% { background: linear-gradient(to bottom, #ff7e5f, #feb47b); }
+            50% { background: linear-gradient(to bottom, #2b5876, #4e4376); }
+            100% { background: linear-gradient(to bottom, #141e30, #243b55); } /* Night sky */
+        }
+
+        /* Story Text Overlay */
+        #story-text {
+            position: absolute;
+            top: 40px;
+            left: 20px;
+            right: 20px;
+            font-size: 26px;
+            font-weight: bold;
+            color: #ffffff;
+            text-align: center;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+            z-index: 10;
+            line-height: 1.4;
+        }
+
+        /* Building Setup */
+        .building {
+            position: absolute;
+            bottom: 0;
+            font-size: 60px;
+            line-height: 1;
+            letter-spacing: -10px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+        }
+        .left-bldg { left: 10px; }
+        .right-bldg { right: 10px; }
+
+        /* The Fire */
+        #fire {
+            position: absolute;
+            bottom: 240px; /* On top of the left building */
+            left: 20px;
+            font-size: 50px;
+            animation: flicker 0.4s infinite alternate;
+        }
+        @keyframes flicker {
+            0% { transform: scale(1) rotate(-5deg); opacity: 0.9; }
+            100% { transform: scale(1.2) rotate(5deg); opacity: 1; }
+        }
+
+        /* The Cat */
+        #cat {
+            position: absolute;
+            bottom: 240px; /* Starts on roof */
+            left: 60px;
+            font-size: 40px;
+            z-index: 5;
+            transform-origin: center;
+        }
+
+        /* The Truck */
+        #truck {
+            position: absolute;
+            bottom: 20px; /* On the road */
+            left: -150px; /* Starts off screen */
+            font-size: 80px;
+            z-index: 4;
+        }
+
+        /* --- THE ACTION ANIMATIONS --- */
+        /* Total animation is 5 seconds. Everything is timed to match. */
+        #cat.animate {
+            animation: catAction 5s linear forwards;
+        }
+        @keyframes catAction {
+            0%, 20% { left: 60px; bottom: 240px; transform: rotate(0deg); } /* Hesitating */
+            35% { left: 150px; bottom: 400px; transform: rotate(90deg); } /* Peak of jump in the gap */
+            50% { left: 200px; bottom: 85px; transform: rotate(180deg); } /* Lands INVERTED in the truck */
+            100% { left: 530px; bottom: 85px; transform: rotate(180deg); } /* Rides offscreen with truck */
+        }
+
+        #truck.animate {
+            animation: truckAction 5s linear forwards;
+        }
+        @keyframes truckAction {
+            0% { left: -150px; } /* Driving in */
+            50% { left: 170px; } /* Exactly underneath the cat when it falls */
+            100% { left: 500px; } /* Driving out */
+        }
+
+        /* Play Button */
+        #start-screen {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: rgba(0,0,0,0.8);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            z-index: 20;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            background: #ff4757;
+            color: white;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 71, 87, 0.5);
+        }
+        button:hover { background: #ff6b81; }
+    </style>
+</head>
+<body>
+
+    <div class="shorts-frame" id="scene">
+        <div id="start-screen">
+            <button onclick="startAction()">🎬 Play Scene</button>
+        </div>
+
+        <div id="story-text"></div>
+
+        <div id="fire">🔥🔥</div>
+        <div id="cat">🐈</div>
+        <div id="truck">🚚</div>
+
+        <div class="building left-bldg">
+            🏢🏢<br>🏢🏢<br>🏢🏢<br>🏢🏢
+        </div>
+
+        <div class="building right-bldg">
+            🏢🏢<br>🏢🏢<br>🏢🏢<br>🏢🏢
+        </div>
+
+        <audio id="sfx-jump" src="jump.mp3"></audio>
+        <audio id="sfx-fall" src="fall.mp3"></audio>
+        <audio id="sfx-relief" src="relief.mp3"></audio>
+        <audio id="sfx-truck" src="truck.mp3"></audio>
+    </div>
+
+    <script>
+        const textDisplay = document.getElementById('story-text');
+        const cat = document.getElementById('cat');
+        const truck = document.getElementById('truck');
+        const scene = document.getElementById('scene');
+        const startScreen = document.getElementById('start-screen');
+
+        // Audio elements
+        const soundJump = document.getElementById('sfx-jump');
+        const soundFall = document.getElementById('sfx-fall');
+        const soundRelief = document.getElementById('sfx-relief');
+        const soundTruck = document.getElementById('sfx-truck');
+
+        // Function to safely play audio (ignores errors if files aren't linked yet)
+        function playSound(audioElement) {
+            audioElement.currentTime = 0;
+            audioElement.play().catch(e => console.log("Audio file missing or blocked:", e));
+        }
+
+        function startAction() {
+            // 1. Hide the play button
+            startScreen.style.display = 'none';
+
+            // 2. Add animation classes to trigger the CSS keyframes
+            cat.classList.add('animate');
+            truck.classList.add('animate');
+            scene.classList.add('animate-sky');
+
+            // 3. Timeline Sequence (Synchronized with the 5-second CSS animation)
+
+            // T = 0 Seconds (0%)
+            textDisplay.innerText = "Cat jumping from the roof...";
+            playSound(soundTruck); // Start truck engine sound
+
+            // T = 1.0 Seconds (20%) - Cat begins the jump
+            setTimeout(() => {
+                textDisplay.innerText = "...tries to get across...";
+                playSound(soundJump);
+            }, 1000);
+
+            // T = 1.75 Seconds (35%) - Cat reaches peak and begins falling
+            setTimeout(() => {
+                textDisplay.innerText = "...but fails and falls on truck...";
+                playSound(soundFall);
+            }, 1750);
+
+            // T = 2.5 Seconds (50%) - Cat lands perfectly inside the truck (inverted)
+            setTimeout(() => {
+                textDisplay.innerText = "Ah miracle, she survived! 😮‍💨";
+                playSound(soundRelief);
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
