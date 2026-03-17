@@ -36,9 +36,9 @@
         }
         .greenery {
             position: absolute;
-            bottom: 60px; /* Sits right above the road */
+            bottom: 60px; 
             font-size: 50px;
-            z-index: 1; /* Behind the buildings */
+            z-index: 1; 
             white-space: nowrap;
         }
         #trees-left { left: -10px; }
@@ -51,10 +51,9 @@
             left: 0;
             width: 100%;
             height: 70px;
-            background-color: #333333; /* Dark asphalt */
+            background-color: #333333; 
             z-index: 2;
         }
-        /* Dashed line on the road */
         #road::after {
             content: '';
             position: absolute;
@@ -82,7 +81,7 @@
             font-weight: bold;
             color: #ffffff;
             text-align: center;
-            background-color: rgba(0, 0, 0, 0.6); /* Makes text pop */
+            background-color: rgba(0, 0, 0, 0.6); 
             padding: 15px;
             border-radius: 10px;
             z-index: 15;
@@ -92,21 +91,22 @@
         /* Buildings */
         .building {
             position: absolute;
-            bottom: 60px; /* Sits on the road */
+            bottom: 60px; 
             font-size: 60px;
             line-height: 1;
             letter-spacing: -10px;
             z-index: 3;
+            /* THIS IS THE FIX: Prevents the emojis from wrapping into a tall tower */
+            white-space: nowrap; 
         }
-        /* Adjusted positions for right-to-left jump */
         .left-bldg { left: 10px; }
-        .right-bldg { left: 270px; }
+        .right-bldg { left: 260px; } /* Shifted slightly left to ensure it fits perfectly */
 
-        /* The Fire (Now on the Right Building) */
+        /* The Fire */
         #fire {
             position: absolute;
             bottom: 300px; 
-            left: 290px;
+            left: 280px;
             font-size: 50px;
             z-index: 4;
             animation: flicker 0.4s infinite alternate;
@@ -119,8 +119,7 @@
         /* The Cat */
         #cat {
             position: absolute;
-            /* Starting position on the right building */
-            left: 270px; 
+            left: 260px; 
             bottom: 300px; 
             font-size: 40px;
             z-index: 6;
@@ -131,31 +130,29 @@
         #truck {
             position: absolute;
             bottom: 50px; 
-            left: 450px; /* Starts completely off-screen to the right */
+            left: 450px; 
             font-size: 80px;
             z-index: 5;
         }
 
-        /* --- THE NEW RIGHT-TO-LEFT ANIMATIONS --- */
-        /* Total animation is 6 seconds to allow for the waiting pause */
-        
+        /* --- ANIMATIONS --- */
         #cat.animate {
             animation: catAction 6s linear forwards;
         }
         @keyframes catAction {
-            0%, 25% { left: 270px; bottom: 300px; transform: rotate(0deg); } /* WAITS for 1.5 seconds */
-            40% { left: 180px; bottom: 420px; transform: rotate(-45deg); } /* Peak of jump, rotating left */
-            55% { left: 140px; bottom: 95px; transform: rotate(-180deg); } /* Lands INVERTED in the truck */
-            100% { left: -160px; bottom: 95px; transform: rotate(-180deg); } /* Rides offscreen with truck */
+            0%, 25% { left: 260px; bottom: 300px; transform: rotate(0deg); } 
+            40% { left: 170px; bottom: 420px; transform: rotate(-45deg); } 
+            55% { left: 130px; bottom: 95px; transform: rotate(-180deg); } 
+            100% { left: -170px; bottom: 95px; transform: rotate(-180deg); } 
         }
 
         #truck.animate {
             animation: truckAction 6s linear forwards;
         }
         @keyframes truckAction {
-            0%, 25% { left: 450px; } /* Waits offscreen while cat hesitates */
-            55% { left: 80px; } /* Arrives exactly under the cat (Cat left + 60px for truck bed) */
-            100% { left: -220px; } /* Drives offscreen left */
+            0%, 25% { left: 450px; } 
+            55% { left: 70px; } 
+            100% { left: -230px; } 
         }
 
         /* Play Button */
@@ -198,7 +195,9 @@
 
         <div id="fire">🔥🔥</div>
         <div id="cat">🐈</div>
-        <div id="truck">🚚</div> <div class="building left-bldg">
+        <div id="truck">🚚</div>
+
+        <div class="building left-bldg">
             🏢🏢<br>🏢🏢<br>🏢🏢<br>🏢🏢
         </div>
         <div class="building right-bldg">
@@ -224,7 +223,7 @@
 
         function playSound(audioElement) {
             audioElement.currentTime = 0;
-            audioElement.play().catch(e => console.log("Audio file missing or blocked:", e));
+            audioElement.play().catch(e => console.log("Audio skipped:", e));
         }
 
         function startAction() {
@@ -233,25 +232,19 @@
             cat.classList.add('animate');
             truck.classList.add('animate');
 
-            // --- TIMELINE SEQUENCE (6 Seconds Total) ---
-
-            // T = 0s: The Wait
             textDisplay.innerText = "Fire on the roof! She's trapped... 🙀";
             
-            // T = 1.5s (25%): The Jump Begins
             setTimeout(() => {
                 textDisplay.innerText = "She tries to make the jump across...";
                 playSound(soundJump);
-                playSound(soundTruck); // Truck engine starts approaching
+                playSound(soundTruck); 
             }, 1500);
 
-            // T = 2.4s (40%): The Peak / Falling
             setTimeout(() => {
                 textDisplay.innerText = "...but falls short! 😱";
                 playSound(soundFall);
             }, 2400);
 
-            // T = 3.3s (55%): The Catch
             setTimeout(() => {
                 textDisplay.innerText = "Ah, a miracle! Landed safely in a passing truck. 😮‍💨";
                 playSound(soundRelief);
