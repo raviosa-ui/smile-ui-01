@@ -1,0 +1,112 @@
+{
+  "slug": "drop-of-blood",
+  "emoji": "🩸",
+  "name": "Drop of Blood",
+  "category": "Sick",
+
+  "meaning": "The Drop of Blood emoji depicts a single red droplet. It represents blood donations, menstruation (periods), medical tests, injuries, or Halloween/horror aesthetics.",
+
+  "usage_examples": [
+    "Donated blood today! Feels good to help out 🩸🏥",
+    "That horror movie was way too gory for me 🩸🔪",
+    "Time of the month again 🩸🍫"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Blood Donation",
+      "person_a": "Where are you?",
+      "person_b": "At the clinic giving blood! 🩸"
+    },
+    {
+      "context": "Menstruation",
+      "person_a": "Are you feeling okay today?",
+      "person_b": "Cramps are terrible today. I just want to lay in bed 🩸🛌"
+    },
+    {
+      "context": "Injury",
+      "person_a": "Be careful chopping those onions.",
+      "person_b": "Too late. Just nicked my finger 🩸🩹"
+    }
+  ],
+
+  "fun_fact": "This emoji was originally proposed by Plan International UK as part of a campaign to destigmatize conversations around menstruation and periods, giving people a safe and simple way to talk about it digitally.",
+
+  "faqs": [
+    {
+      "q": "What does the 🩸 Drop of Blood emoji mean?",
+      "a": "It represents blood, encompassing blood donations, medical tests, injuries, menstruation, and horror themes."
+    },
+    {
+      "q": "Is the 🩸 emoji used for periods?",
+      "a": "Yes! It was actually campaigned for and added specifically to help destigmatize menstruation, allowing people to communicate about their periods easily."
+    },
+    {
+      "q": "How is 🩸 used in healthcare?",
+      "a": "It is widely used by hospitals, the Red Cross, and clinics to encourage blood donation drives."
+    },
+    {
+      "q": "Does 🩸 mean someone is hurt?",
+      "a": "It can be used alongside bandages to indicate a minor cut or scrape."
+    },
+    {
+      "q": "Is the 🩸 emoji used for Halloween?",
+      "a": "Absolutely. It is the go-to emoji for representing vampires, gore, true crime, and spooky aesthetics."
+    },
+    {
+      "q": "Can 🩸 represent blood types?",
+      "a": "Yes, many people add it next to their blood type in medical bios (e.g., O-Negative 🩸)."
+    },
+    {
+      "q": "When was the drop of blood emoji added?",
+      "a": "It was approved in Unicode 12.0 in 2019."
+    },
+    {
+      "q": "What emojis pair well with 🩸?",
+      "a": "Syringe 💉 (for medical tests), Hospital 🏥 (for healthcare), and Face with Medical Mask 😷."
+    }
+  ],
+
+  "when_to_use": "Use this when discussing blood donation, talking openly about menstruation, complaining about a paper cut, or getting into the Halloween spirit.",
+  "when_not_to_use": "Avoid using it to describe severe, life-threatening injuries in text messages without providing context, as it could cause the reader unnecessary panic.",
+
+  "unicode_name": "DROP OF BLOOD",
+  "unicode_version": "Unicode 12.0",
+  "codepoint": "U+1FA78",
+  "shortcodes": [":drop_of_blood:"],
+
+  "related_emojis": [
+    "syringe",
+    "hospital",
+    "face-with-medical-mask"
+  ],
+
+  "detailed_meaning": [
+    "The Drop of Blood emoji 🩸 shows a single, stylized droplet of dark red blood. It is a powerful symbol that bridges the gap between everyday medical care and the human body.",
+    "Its addition to the emoji keyboard was a landmark moment for women's health advocates, providing a universal shorthand for a natural biological process that lacked digital representation."
+  ],
+
+  "real_life_usage": [
+    "Used in period-tracking apps and related digital calendars.",
+    "Used by local blood banks alerting the community to a shortage.",
+    "Used by special effects makeup artists showcasing gory Halloween looks."
+  ],
+
+  "tone_impact": [
+    "In a medical context, it is informative and urgent.",
+    "In personal chats, it is highly practical and normalizing."
+  ],
+
+  "misuse": [
+    "Using it to caption aggressive or violent threats is strictly against community guidelines on almost all social platforms."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is used for health tracking and horror aesthetics.",
+    "In professional settings, it is strictly tied to public health campaigns and phlebotomy."
+  ],
+
+  "platform_appearance": [
+    "Universally depicted as a heavy, dark red droplet."
+  ]
+}

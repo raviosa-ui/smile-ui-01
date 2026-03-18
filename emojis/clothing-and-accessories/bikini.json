@@ -1,0 +1,100 @@
+{
+  "slug": "bikini",
+  "emoji": "👙",
+  "name": "Bikini",
+  "category": "Clothing & Accessories",
+  "meaning": "The Bikini emoji depicts a two-piece women's swimsuit. It represents summer, going to the beach, swimming, tropical vacations, tanning, and warm weather.",
+  "usage_examples": [
+    "Can't wait for our trip to Hawaii! 👙🌴",
+    "It is finally warm enough to go swimming 👙☀️",
+    "Need to buy a new swimsuit for the weekend 👙🛍️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Vacation / Travel",
+      "person_a": "Are you packed for the cruise yet?",
+      "person_b": "Almost! Just making sure I have enough sunscreen and a 👙!"
+    },
+    {
+      "context": "Weather / Summer",
+      "person_a": "It's supposed to be 95 degrees tomorrow.",
+      "person_b": "Pool day immediately. Grab your 👙 and come over!"
+    },
+    {
+      "context": "Shopping",
+      "person_a": "What did you get at the mall?",
+      "person_b": "Found the cutest new 👙 for the lake house."
+    }
+  ],
+  "fun_fact": "Like many clothing emojis, the color changes based on your device! It is pink with white polka dots on Apple, solid orange on Google, and yellow on Microsoft.",
+  "faqs": [
+    {
+      "q": "What does the 👙 Bikini emoji mean?",
+      "a": "It represents swimwear, beaches, pools, summer vacation, and tanning."
+    },
+    {
+      "q": "Is the 👙 emoji only used for women?",
+      "a": "While it specifically depicts a women's two-piece, it is universally used as the general symbol for 'swimwear' or 'going swimming' by everyone."
+    },
+    {
+      "q": "What is the difference between 👙 and 🩱?",
+      "a": "The 👙 is a two-piece bikini, while the 🩱 is a one-piece swimsuit. Both are used for swimming and beach days."
+    },
+    {
+      "q": "Does 👙 mean hot weather?",
+      "a": "Yes, it is heavily associated with heat waves and the arrival of summer."
+    },
+    {
+      "q": "Is the 👙 emoji appropriate for work?",
+      "a": "Generally no, unless you are discussing an upcoming PTO beach vacation with close colleagues or work in the fashion/travel industry."
+    },
+    {
+      "q": "Can it be used for fitness?",
+      "a": "Sometimes! People use it when talking about getting in shape for the summer ('bikini body')."
+    },
+    {
+      "q": "When was the bikini emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 👙?",
+      "a": "Water Wave 🌊 (for the beach), Sun ☀️ (for tanning), and Tropical Drink 🍹 (for vacation)."
+    }
+  ],
+  "when_to_use": "Use this to announce a tropical vacation, organize a pool party, or celebrate the arrival of summer weather.",
+  "when_not_to_use": "Avoid using it in strictly professional contexts, as swimwear is generally considered informal.",
+  "unicode_name": "BIKINI",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F459",
+  "shortcodes": [
+    ":bikini:"
+  ],
+  "related_emojis": [
+    "water-wave",
+    "sun",
+    "tropical-drink"
+  ],
+  "detailed_meaning": [
+    "The Bikini emoji 👙 displays a two-piece swimsuit consisting of a top and a bottom, usually rendered in a bright, summery color.",
+    "It is the digital emblem of summer leisure. It instantly brings to mind the smell of sunscreen, the sound of waves, and the relaxation of a long-awaited vacation."
+  ],
+  "real_life_usage": [
+    "Used in Instagram captions for beach photos.",
+    "Used in group chats to coordinate outfits for a weekend at the lake.",
+    "Used to celebrate booking a flight to a tropical destination."
+  ],
+  "tone_impact": [
+    "It adds a sunny, relaxed, and excited tone.",
+    "It brings a sense of 'out-of-office' leisure to a conversation."
+  ],
+  "misuse": [
+    "None, it is a straightforward symbol for summer and swimming."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is essential for summer plans and travel.",
+    "In professional settings, it is rarely used, except perhaps in an out-of-office Slack status."
+  ],
+  "platform_appearance": [
+    "Colors vary widely: Apple (Pink with polka dots), Google (Orange), Samsung (Red), and Microsoft (Yellow)."
+  ]
+}

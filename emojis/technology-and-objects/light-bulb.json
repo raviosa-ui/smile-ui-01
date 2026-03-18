@@ -1,0 +1,100 @@
+{
+  "slug": "light-bulb",
+  "emoji": "💡",
+  "name": "Light Bulb",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Light Bulb emoji depicts a classic, glowing incandescent light bulb. It represents having a great idea, a 'eureka' moment, innovation, learning something new, creativity, or turning on the lights.",
+  "usage_examples": [
+    "Wait, I just had a brilliant idea! 💡🧠",
+    "Here is a quick tip for your next project 💡📝",
+    "That makes so much sense now 💡🤯"
+  ],
+  "chat_examples": [
+    {
+      "context": "Great Idea",
+      "person_a": "We have no idea what to do for her birthday.",
+      "person_b": "💡 What if we throw her a surprise picnic in the park?!"
+    },
+    {
+      "context": "Advice / Pro-Tip",
+      "person_a": "I can't get this stain out of my shirt.",
+      "person_b": "💡 Pro tip: try using baking soda and vinegar!"
+    },
+    {
+      "context": "Realization (Eureka)",
+      "person_a": "You just have to press the blue button twice, not once.",
+      "person_b": "Oh wow, the lightbulb just went off in my head. Thank you! 💡"
+    }
+  ],
+  "fun_fact": "The visual trope of a light bulb appearing over a character's head when they have an idea actually originated in the 1920s in early Felix the Cat comic strips!",
+  "faqs": [
+    {
+      "q": "What does the 💡 Light Bulb emoji mean?",
+      "a": "It means you just had a great idea, you are sharing a helpful tip, or you suddenly understand something."
+    },
+    {
+      "q": "Why does a 💡 mean an idea?",
+      "a": "It is a famous cartoon trope. When a character suddenly has a 'bright idea,' a glowing light bulb appears over their head. The emoji carries this exact same meaning."
+    },
+    {
+      "q": "What is a 'Eureka' moment?",
+      "a": "It is the sudden, triumphant realization of a solution to a problem. The 💡 emoji perfectly captures this feeling."
+    },
+    {
+      "q": "Is the 💡 emoji used for electricity?",
+      "a": "Yes, occasionally people use it to talk literally about power outages, changing bulbs, or electric bills."
+    },
+    {
+      "q": "Does it represent innovation?",
+      "a": "Absolutely. Businesses and startups frequently use it to symbolize creativity, problem-solving, and 'bright' new products."
+    },
+    {
+      "q": "When was the light bulb emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 💡?",
+      "a": "Brain 🧠 (for thinking/smart ideas), Exploding Head 🤯 (for mind-blowing facts), and Sparkles ✨ (for inspiration)."
+    },
+    {
+      "q": "Is the 💡 emoji safe for work?",
+      "a": "Yes! It is one of the best and most appropriate emojis to use when pitching an idea to a team or boss."
+    }
+  ],
+  "when_to_use": "Use this when you want to share a life hack, pitch a brilliant idea to your friends, or express that you finally understand a confusing topic.",
+  "when_not_to_use": "It is a highly positive, intelligent, and safe emoji with no negative slang associations.",
+  "unicode_name": "LIGHT BULB",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F4A1",
+  "shortcodes": [
+    ":bulb:"
+  ],
+  "related_emojis": [
+    "brain",
+    "exploding-head",
+    "sparkles"
+  ],
+  "detailed_meaning": [
+    "The Light Bulb emoji 💡 shows a classic glass incandescent light bulb, glowing bright yellow with lines radiating outward to indicate illumination.",
+    "It is the digital symbol for sudden clarity. Long before emojis existed, the glowing light bulb was the universal icon for a 'bright idea.' In texting, it serves as a visual announcement that the sender is about to drop a brilliant suggestion or a highly useful life hack."
+  ],
+  "real_life_usage": [
+    "Used heavily on LinkedIn to format 'Pro Tips' or 'Did You Know?' posts.",
+    "Used in group chats to interrupt a conversation with a new plan.",
+    "Used in educational TikToks to highlight a key takeaway."
+  ],
+  "tone_impact": [
+    "It adds an inspired, helpful, intelligent, and exciting tone.",
+    "It draws immediate attention to the text that follows it."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is great for organizing plans and sharing life hacks.",
+    "In professional settings, it is an essential tool for pitching ideas and formatting helpful advice."
+  ],
+  "platform_appearance": [
+    "Universally shown as a glowing yellow bulb. Apple features a very realistic screw base, while Twitter (Twemoji) uses a flatter, more cartoonish design."
+  ]
+}

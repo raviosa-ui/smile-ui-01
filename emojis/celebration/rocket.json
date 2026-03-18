@@ -1,0 +1,96 @@
+{
+  "slug": "rocket",
+  "emoji": "🚀",
+  "name": "Rocket",
+  "category": "Celebration",
+  "meaning": "The Rocket emoji depicts a space rocket blasting off into the sky. It represents space travel, science, and extreme speed. In internet slang, business, and crypto culture, it is the universal symbol for rapid growth, a successful product launch, or something 'going to the moon' (skyrocketing in value).",
+  "usage_examples": [
+    "The new app update is officially live! 🚀🎉",
+    "This crypto coin is going straight to the moon 🚀📈",
+    "Hold on tight, things are about to get crazy 🚀"
+  ],
+  "chat_examples": [
+    {
+      "context": "Business / Launching",
+      "person_a": "Did you push the website redesign to the live server?",
+      "person_b": "Yes! We have officially launched 🚀"
+    },
+    {
+      "context": "Rapid Success",
+      "person_a": "How is your new YouTube channel doing?",
+      "person_b": "The latest video just went viral. The views are skyrocketing 🚀"
+    },
+    {
+      "context": "Crypto / Stocks",
+      "person_a": "Did you see the price of Bitcoin today?",
+      "person_b": "To the moon! 🚀🌕"
+    }
+  ],
+  "fun_fact": "The phrase 'To the Moon' and the 🚀 emoji became globally famous in 2021 during the GameStop (GME) and Dogecoin stock market phenomena, becoming the official battle cry of retail investors.",
+  "faqs": [
+    {
+      "q": "What does the 🚀 Rocket emoji mean?",
+      "a": "It means rapid growth, a successful launch, taking off, or financial value 'skyrocketing.'"
+    },
+    {
+      "q": "Why do crypto and finance bros use the 🚀 emoji?",
+      "a": "In finance culture, a rocket represents a stock or cryptocurrency whose price is shooting upward exponentially ('To the moon!')."
+    },
+    {
+      "q": "Is the 🚀 emoji used for business?",
+      "a": "Absolutely. It is the most popular emoji for startups and developers to use when they 'launch' a new product, app, or website."
+    },
+    {
+      "q": "Does 🚀 mean speed?",
+      "a": "Yes! If someone says they are going to finish a task 'like a 🚀,' it means they are going to do it incredibly fast."
+    },
+    {
+      "q": "Can 🚀 be used for travel?",
+      "a": "While the Airplane ✈️ is better for normal travel, the rocket can be used playfully to say you are leaving somewhere incredibly quickly."
+    },
+    {
+      "q": "When was the rocket emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🚀?",
+      "a": "Fire 🔥 (for taking off), Party Popper 🎉 (for a successful launch), and Sparkles ✨ (for space/stars)."
+    }
+  ],
+  "when_to_use": "Use this to announce a new project, celebrate a viral post, discuss the stock market, or talk about space exploration.",
+  "when_not_to_use": "There is no wrong way to use it! It is a universally positive symbol of upward momentum.",
+  "unicode_name": "ROCKET",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F680",
+  "shortcodes": [
+    ":rocket:"
+  ],
+  "related_emojis": [
+    "fire",
+    "party-popper",
+    "sparkles"
+  ],
+  "detailed_meaning": [
+    "The Rocket emoji 🚀 features a classic space shuttle or cartoon-style rocket blasting upward with a trail of orange flames.",
+    "It is the ultimate symbol of upward trajectory. Whether it is a business revenue chart, a follower count, or a cryptocurrency, the rocket indicates that gravity no longer applies and success is imminent."
+  ],
+  "real_life_usage": [
+    "Used constantly on LinkedIn to announce new job roles or company launches.",
+    "Spammed in crypto and stock market subreddits like WallStreetBets.",
+    "Used by tech companies when deploying new software updates."
+  ],
+  "tone_impact": [
+    "It adds an incredibly hype, energetic, and ambitious tone.",
+    "It conveys extreme forward (and upward) momentum."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is great for hyping up personal success.",
+    "In professional settings, it is the absolute gold standard for marketing, product launches, and startup culture."
+  ],
+  "platform_appearance": [
+    "Generally consistent. Apple shows a realistic red and white shuttle, while Google uses a slightly more rounded, retro-futuristic red rocket."
+  ]
+}

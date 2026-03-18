@@ -1,0 +1,112 @@
+{
+  "slug": "nerd-face",
+  "emoji": "🤓",
+  "name": "Nerd Face",
+  "category": "Attitude",
+
+  "meaning": "The Nerd Face emoji depicts a smiling face with thick black glasses and buck teeth. While it originally meant intelligence or 'geekiness,' the internet now uses it sarcastically to mock someone who is being overly pedantic, correcting grammar, or ruining a joke with facts.",
+
+  "usage_examples": [
+    "Um, actually, it's pronounced 'GIF', not 'JIF' 🤓",
+    "I just finished my homework on a Friday night 🤓",
+    "According to my calculations, you are wrong 🤓"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Mocking a correction",
+      "person_a": "I aint going to the party.",
+      "person_b": "*I'm not going to the party 🤓"
+    },
+    {
+      "context": "Self-deprecation",
+      "person_a": "What are you doing this weekend?",
+      "person_b": "Studying for my calculus exam 🤓"
+    },
+    {
+      "context": "Genuine excitement for a hobby",
+      "person_a": "I just bought the limited edition comic book!",
+      "person_b": "Omg show me!! 🤓"
+    }
+  ],
+
+  "fun_fact": "This emoji is the face of the 'Ackchyually' meme. If you correct someone in a comment section, expect them to reply with just this emoji to call you a nerd!",
+
+  "faqs": [
+    {
+      "q": "What does the 🤓 Nerd Face emoji mean?",
+      "a": "It means intelligence, geekiness, or studying. However, in slang, it is used to mock someone for being a 'know-it-all'."
+    },
+    {
+      "q": "Is the 🤓 emoji an insult?",
+      "a": "It can be! If someone sends it after you explain something, they are playfully calling you a nerd or telling you that you are being boring."
+    },
+    {
+      "q": "What does 'Um actually 🤓' mean?",
+      "a": "It is a meme phrase used to mock someone who is correcting minor details or being pedantic about a topic."
+    },
+    {
+      "q": "Can 🤓 be used positively?",
+      "a": "Yes! It is often used to show excitement for 'geeky' hobbies like gaming, reading, or coding."
+    },
+    {
+      "q": "Why does the 🤓 emoji have buck teeth?",
+      "a": "It relies on the stereotypical 1950s trope of a 'nerd' (glasses and buck teeth), though some platforms like Facebook and Google have updated it to look cuter."
+    },
+    {
+      "q": "Does 🤓 mean you wear glasses?",
+      "a": "It can, but the 😎 (Sunglasses) or 🧐 (Monocle) emojis are also used for eyewear. 🤓 specifically implies 'smart' or 'geeky' glasses."
+    },
+    {
+      "q": "How do you respond to the 🤓 emoji?",
+      "a": "If they are mocking you, you can reply with 🙄 (Rolling Eyes) or 🤫 (Shushing Face)."
+    },
+    {
+      "q": "What implies being 'smart' in emojis?",
+      "a": "The 🤓 Nerd Face and 🧠 Brain emojis are the top symbols for intelligence."
+    }
+  ],
+
+  "when_to_use": "Use this when you are geeking out over a hobby, studying, or playfully mocking a friend who is acting like a 'know-it-all'.",
+  "when_not_to_use": "Avoid using it in professional settings where being called a 'nerd' might be taken as a genuine insult to a colleague's intelligence.",
+
+  "unicode_name": "NERD FACE",
+  "unicode_version": "Unicode 8.0",
+  "codepoint": "U+1F913",
+  "shortcodes": [":nerd_face:"],
+
+  "related_emojis": [
+    "face-with-monocle",
+    "smiling-face-with-sunglasses",
+    "brain"
+  ],
+
+  "detailed_meaning": [
+    "The Nerd Face emoji 🤓 shows a yellow face with thick black rimmed glasses and buck teeth (on most platforms). It is the universal symbol for intelligence, education, and obsessive fandoms.",
+    "Culturally, it has shifted from a symbol of being 'smart' to a symbol of being 'socially awkward' or 'pedantic' in online arguments."
+  ],
+
+  "real_life_usage": [
+    "Used constantly on Twitter/X to ratio people who are correcting grammar.",
+    "Used by students during finals week to show they are in 'study mode'.",
+    "Used by gamers and anime fans to express excitement about new releases."
+  ],
+
+  "tone_impact": [
+    "When used on yourself, it is humble and cute.",
+    "When used on others, it is sarcastic and mocking."
+  ],
+
+  "misuse": [
+    "Using it to genuinely compliment someone's glasses might be misinterpreted as calling them a nerd, so be careful!"
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a staple of internet humor.",
+    "In professional settings, it is safe to use when discussing IT, coding, or data tasks, but avoid directing it at a person."
+  ],
+
+  "platform_appearance": [
+    "Google and Apple feature the classic buck teeth. Facebook's version used to be much more detailed but has simplified over time."
+  ]
+}

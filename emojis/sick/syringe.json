@@ -1,0 +1,111 @@
+{
+  "slug": "syringe",
+  "emoji": "💉",
+  "name": "Syringe",
+  "category": "Sick & Unwell",
+
+  "meaning": "The Syringe emoji depicts a medical needle. Literally, it represents drawing blood, vaccinations, hospitals, and medical procedures. Metaphorically, it is highly popular for representing tattoos (getting 'inked') or a desperate need for a boost, like injecting caffeine straight into your veins.",
+
+  "usage_examples": [
+    "Got my flu shot today! 💉",
+    "I need coffee injected directly into my bloodstream 💉☕",
+    "Booking my next tattoo appointment 💉✨"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Vaccination",
+      "person_a": "Are you ready for your trip overseas?",
+      "person_b": "Almost, just need to get my travel vaccines tomorrow 💉"
+    },
+    {
+      "context": "Extreme Tiredness",
+      "person_a": "How are you surviving this morning shift?",
+      "person_b": "I'm not. Give me an espresso IV drip right now 💉"
+    },
+    {
+      "context": "Tattoos",
+      "person_a": "What are you doing this weekend?",
+      "person_b": "Getting my sleeve finished! So excited for some new ink 💉"
+    }
+  ],
+
+  "fun_fact": "In 2021, due to the global rollout of the COVID-19 vaccines, Apple and Google radically redesigned this emoji. They removed the red blood droplets and replaced the liquid with a clear/blue fluid to make it less scary and more representative of a vaccine.",
+"faqs": [
+    {
+      "q": "What does the 💉 Syringe emoji mean?",
+      "a": "It represents medical care, vaccinations, blood tests, or hospitals. In slang, it is used to represent getting a tattoo or intensely craving a boost (like coffee)."
+    },
+    {
+      "q": "Why does the 💉 emoji no longer have blood in it?",
+      "a": "During the 2021 vaccination campaigns, Apple and Google changed the red liquid to clear or blue liquid to make the emoji friendlier and less triggering for people who are afraid of blood or needles."
+    },
+    {
+      "q": "Is the 💉 emoji used for tattoos?",
+      "a": "Yes! Since there is no dedicated tattoo gun emoji, the syringe has become the universally accepted substitute among tattoo artists and enthusiasts."
+    },
+    {
+      "q": "How is 💉 used with coffee?",
+      "a": "It is a popular, humorous exaggeration to say you are so tired that you need caffeine 'injected straight into your veins' (e.g., 💉☕)."
+    },
+    {
+      "q": "Can the 💉 emoji mean donating blood?",
+      "a": "Absolutely. When paired with the Drop of Blood 🩸, it is widely used by blood banks and donors to encourage life-saving blood donations."
+    },
+    {
+      "q": "Does 💉 mean a 'cure'?",
+      "a": "Metaphorically, yes. People use it to say they have found the 'cure' or the perfect fix to a problem, whether that's a new song or a motivational quote."
+    },
+    {
+      "q": "Is the 💉 emoji safe to use?",
+      "a": "Yes, as long as it is used for healthcare, vaccines, tattoos, or harmless jokes. Social media platforms monitor it to ensure it isn't used to promote illicit substances."
+    },
+    {
+      "q": "What emojis pair well with the 💉?",
+      "a": "It pairs perfectly with the Hospital 🏥 for medical updates, the Microbe 🦠 for fighting germs, or Coffee ☕ for a morning energy boost."
+    }
+  ],
+
+  "when_to_use": "Use this when you are getting a shot, doing blood work, getting a new tattoo, or exaggerating how badly you need coffee to survive the day.",
+  "when_not_to_use": "Avoid using it if the person you are texting has severe trypanophobia (fear of needles), as the visual can genuinely cause them anxiety.",
+
+  "unicode_name": "SYRINGE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F489",
+  "shortcodes": [":syringe:"],
+
+  "related_emojis": [
+    "drop-of-blood",
+    "pill",
+    "hospital"
+  ],
+
+  "detailed_meaning": [
+    "The Syringe emoji 💉 shows a medical syringe with a sharp needle, a graduated barrel, and a plunger. It represents the sharp, clinical side of medicine.",
+    "Beyond its literal clinical use, the concept of 'injection' makes it a powerful metaphor for introducing a sudden burst of energy, enthusiasm, or addiction to a hobby (e.g., 'Inject this new album straight into my veins')."
+  ],
+
+  "real_life_usage": [
+    "Spikes massively during flu season or public health campaigns.",
+    "Used heavily in the bios of nurses, phlebotomists, and medical students.",
+    "Used by tattoo parlors to advertise openings ('Walk-ins available today 💉')."
+  ],
+
+  "tone_impact": [
+    "It has a very clinical, sharp tone when discussing health.",
+    "When used for coffee or hobbies, it is highly dramatic and hyperbolic."
+  ],
+
+  "misuse": [
+    "Like the pill emoji, using it casually to reference illicit intravenous drugs is heavily moderated by social media platforms."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is great for tattoo brags and caffeine addiction jokes.",
+    "In professional settings, it is strictly tied to actual healthcare contexts and public health announcements."
+  ],
+
+  "platform_appearance": [
+    "Historically, it showed red blood. Now, Apple, Google, and Twitter show an empty or clear-liquid syringe to promote vaccination friendliness."
+  ]
+}

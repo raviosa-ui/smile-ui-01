@@ -1,0 +1,113 @@
+{
+  "slug": "thumbs-up",
+  "emoji": "👍",
+  "name": "Thumbs Up",
+  "category": "Hand Gestures",
+
+  "meaning": "The Thumbs Up emoji traditionally means approval, agreement, or 'good job.' However, in modern texting (especially among Gen Z), it is frequently viewed as passive-aggressive, sarcastic, or a rude way to end a conversation.",
+
+  "usage_examples": [
+    "Sounds good, see you at 5 👍",
+    "Got the files, thank you 👍",
+    "Wow, great story. 👍"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Generational divide (Passive-Aggressive)",
+      "person_a": "I poured my heart out in that message.",
+      "person_b": "👍"
+    },
+    {
+      "context": "Professional acknowledgment",
+      "person_a": "I have uploaded the final reports to the drive.",
+      "person_b": "Thanks for the update 👍"
+    },
+    {
+      "context": "Casual agreement",
+      "person_a": "Should we order pizza for dinner?",
+      "person_b": "👍 Yes!"
+    }
+  ],
+
+  "fun_fact": "The Thumbs Up emoji is at the center of the biggest generational divide on the internet. Older generations use it sincerely to say 'okay,' while younger generations find it incredibly hostile and dismissive.",
+
+  "faqs": [
+    {
+      "q": "Why is the 👍 Thumbs Up emoji considered rude?",
+      "a": "Because it requires zero effort to send, younger generations often interpret it as a dismissive, passive-aggressive way to say 'I don't care' or 'End of conversation.'"
+    },
+    {
+      "q": "What does 👍 mean from a boss?",
+      "a": "From an older boss or colleague, it almost always sincerely means 'Okay, I acknowledge this and approve.' It is rarely meant to be rude in a workplace context."
+    },
+    {
+      "q": "How can I agree without using 👍?",
+      "a": "Using text like 'Sounds great!', 'Got it!', or a different emoji like 🙌 or 🫡 often feels warmer and less robotic."
+    },
+    {
+      "q": "Is 👍 sarcastic?",
+      "a": "It can be! If a friend tells a terrible joke or makes a silly mistake, sending a single 👍 is a sarcastic way of saying 'Good job, genius.'"
+    },
+    {
+      "q": "What does a 👍 reaction mean on a message?",
+      "a": "When used as a tapback/reaction on iMessage or WhatsApp, it simply means 'Message seen and acknowledged.'"
+    },
+    {
+      "q": "Does 👍 mean 'okay'?",
+      "a": "Yes, historically it is the universal symbol for 'Okay,' 'Yes,' or 'I agree.'"
+    },
+    {
+      "q": "Why do older generations love the 👍 emoji?",
+      "a": "It is efficient, clear, and perfectly replaces typing 'Okay' on a small phone keyboard."
+    },
+    {
+      "q": "Should I use 👍 in a professional email?",
+      "a": "It is perfectly fine for quick internal chats with colleagues (like Teams or Slack), but avoid it in formal emails to clients, as it looks too casual."
+    }
+  ],
+
+  "when_to_use": "Use this in professional settings to quickly acknowledge a message, or when confirming plans with someone in your own age group.",
+  "when_not_to_use": "Avoid sending a single '👍' in response to an emotional, long, or vulnerable message, as it will look incredibly cold and dismissive.",
+
+  "unicode_name": "THUMBS UP SIGN",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F44D",
+  "shortcodes": [":+1:", ":thumbsup:"],
+
+  "related_emojis": [
+    "saluting-face",
+    "grinning-face",
+    "skull"
+  ],
+
+  "detailed_meaning": [
+    "The Thumbs Up emoji 👍 features a closed fist with the thumb pointing straight upward. Historically, it is a universal sign of approval and success.",
+    "In the digital age, its meaning has fractured. Because it is often the default 'quick response' button on platforms like Facebook and iMessage, it has lost its warmth and is frequently perceived as a low-effort reply."
+  ],
+
+  "real_life_usage": [
+    "The standard reaction to messages in corporate chats (like Slack or Teams) to show a task has been seen and accepted.",
+    "Used sarcastically by younger people when someone says something foolish or unimpressive (e.g., 'Sure bro 👍').",
+    "Used by parents to reply to literally any text their children send them."
+  ],
+
+  "tone_impact": [
+    "This emoji carries a very dry, abrupt, and final tone.",
+    "It stops a conversation in its tracks, leaving no room for a follow-up response."
+  ],
+
+  "misuse": [
+    "Sending this in response to an apology ('I'm so sorry I hurt you' -> '👍') is considered highly toxic and aggressive.",
+    "In some Middle Eastern cultures, the physical thumbs-up gesture is considered deeply offensive, similar to the middle finger, though the digital emoji is becoming more globally standardized."
+  ],
+
+  "professional_vs_casual": [
+    "In professional settings, it is the absolute gold standard for quick communication and getting things done.",
+    "In casual settings, use it with extreme caution, as your friends might think you are angry with them."
+  ],
+
+  "platform_appearance": [
+    "The design is highly standardized across all platforms. Some platforms, like Facebook Messenger, allow you to hold down the button to send a giant, inflated thumbs up."
+  ]
+}

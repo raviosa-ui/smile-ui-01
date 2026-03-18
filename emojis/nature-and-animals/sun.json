@@ -1,0 +1,101 @@
+{
+  "slug": "sun",
+  "emoji": "☀️",
+  "name": "Sun",
+  "category": "Nature & Animals",
+  "meaning": "The Sun emoji depicts a bright yellow sun with radiating rays. It represents a sunny day, summer weather, warmth, light, happiness, and positivity. It is often used to say 'Good morning!'",
+  "usage_examples": [
+    "Good morning everyone! Have a great day ☀️",
+    "The weather today is absolutely perfect ☀️🏖️",
+    "Sending you lots of sunshine and positivity today ☀️💛"
+  ],
+  "chat_examples": [
+    {
+      "context": "Weather / Summer",
+      "person_a": "Are we still going to the beach?",
+      "person_b": "Definitely! Not a cloud in the sky ☀️"
+    },
+    {
+      "context": "Good Morning",
+      "person_a": "☀️ Rise and shine!",
+      "person_b": "Morning! Getting my coffee now."
+    },
+    {
+      "context": "Positivity",
+      "person_a": "I'm really nervous about my interview today.",
+      "person_b": "You are going to do amazing. Sending bright vibes your way ☀️✨"
+    }
+  ],
+  "fun_fact": "The Sun emoji is one of the oldest symbols in digital communication. It was included in the original set of weather icons created in Japan in the late 1990s.",
+  "faqs": [
+    {
+      "q": "What does the ☀️ Sun emoji mean?",
+      "a": "It means hot weather, summer, daytime, and is heavily used to express happiness and positivity."
+    },
+    {
+      "q": "Why is the ☀️ emoji used for mornings?",
+      "a": "It represents the sunrise and the start of a new day, making it the most popular emoji to include in a 'Good Morning' text."
+    },
+    {
+      "q": "What is the difference between ☀️ and 🌞?",
+      "a": "The ☀️ is a standard weather sun. The 🌞 (Sun with Face) has a serene smiling face, giving it a more whimsical, fairy-tale, or astrological vibe."
+    },
+    {
+      "q": "Can ☀️ mean happiness?",
+      "a": "Absolutely. Calling someone a 'ray of sunshine' means they bring joy, and this emoji represents that same bright, uplifting energy."
+    },
+    {
+      "q": "Is the ☀️ emoji used for vacations?",
+      "a": "Yes, it is a staple for out-of-office auto-replies and vacation photos, especially for tropical destinations."
+    },
+    {
+      "q": "Does ☀️ mean it is too hot?",
+      "a": "It can! If paired with the Hot Face 🥵 or Fire 🔥, it implies a blistering heatwave."
+    },
+    {
+      "q": "When was the sun emoji added?",
+      "a": "It was added very early on, in Unicode 1.1 in 1993, as a standard weather symbol."
+    },
+    {
+      "q": "What emojis pair well with ☀️?",
+      "a": "Smiling Face with Sunglasses 😎 (for cool summer vibes), Hot Face 🥵 (for heatwaves), and Fire 🔥."
+    }
+  ],
+  "when_to_use": "Use this to wish someone a good morning, complain about the heat, celebrate a beautiful day, or send positive energy.",
+  "when_not_to_use": "Avoid using it if a friend is complaining about a severe drought or sunburn, as it might seem insensitive to the heat.",
+  "unicode_name": "SUN",
+  "unicode_version": "Unicode 1.1",
+  "codepoint": "U+2600",
+  "shortcodes": [
+    ":sun_with_face:",
+    ":sunny:"
+  ],
+  "related_emojis": [
+    "smiling-face-with-sunglasses",
+    "hot-face",
+    "fire"
+  ],
+  "detailed_meaning": [
+    "The Sun emoji ☀️ shows a classic yellow or orange sun surrounded by a halo of pointed rays. It is the core symbol of the daytime sky and weather forecasts.",
+    "Metaphorically, it is a beacon of optimism. Because sunshine physically improves human mood, the emoji is universally recognized as a symbol of hope, warmth, and friendly greetings."
+  ],
+  "real_life_usage": [
+    "Used by weather apps and meteorologists on Twitter.",
+    "Used heavily in 'Good Morning' text chains among family members.",
+    "Used by travelers bragging about their tropical beach vacations."
+  ],
+  "tone_impact": [
+    "It adds an uplifting, bright, and cheerful tone.",
+    "It instantly makes a message feel warmer."
+  ],
+  "misuse": [
+    "None, it is universally positive and understood."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is great for morning greetings.",
+    "In professional settings, it is a friendly way to wish a client a 'great day' or signal that you are out of the office on a summer break."
+  ],
+  "platform_appearance": [
+    "Apple uses a vivid yellow sun with orange-tipped rays. Google uses a flat, bright yellow sun."
+  ]
+}

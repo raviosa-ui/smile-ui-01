@@ -1,0 +1,100 @@
+{
+  "slug": "red-apple",
+  "emoji": "🍎",
+  "name": "Red Apple",
+  "category": "Food & Drink",
+  "meaning": "The Red Apple emoji depicts a classic, shiny red apple with a stem and sometimes a green leaf. It represents teachers, education, health ('an apple a day'), autumn, or New York City ('The Big Apple').",
+  "usage_examples": [
+    "Back to school shopping is finally done! 🍎🎒",
+    "Trying to eat healthier this week 🍎🥗",
+    "Just booked my flight to New York! 🍎🗽"
+  ],
+  "chat_examples": [
+    {
+      "context": "Education / Teachers",
+      "person_a": "How was your first day teaching?",
+      "person_b": "Exhausting but so rewarding! The kids were great 🍎"
+    },
+    {
+      "context": "Health / Diet",
+      "person_a": "What are you having for a snack?",
+      "person_b": "Just an 🍎 and some peanut butter. Keeping it healthy!"
+    },
+    {
+      "context": "Travel (New York)",
+      "person_a": "Where are you going for vacation?",
+      "person_b": "We are heading to the Big Apple! 🍎🚕"
+    }
+  ],
+  "fun_fact": "The tradition of giving an apple to a teacher started in the 1700s when poor families in Scandinavia and the US would pay educators with food instead of money!",
+  "faqs": [
+    {
+      "q": "What does the 🍎 Red Apple emoji mean?",
+      "a": "It represents school, teachers, healthy eating, autumn, or New York City."
+    },
+    {
+      "q": "Why is the 🍎 used for teachers?",
+      "a": "It stems from the historical tradition of students bringing apples to their teachers as a sign of appreciation. It is now the universal symbol for education."
+    },
+    {
+      "q": "How is 🍎 different from 🍏?",
+      "a": "The Red Apple 🍎 is heavily tied to schools, Snow White, and New York. The Green Apple 🍏 is more often used strictly for tart fruit, baking, or green aesthetics."
+    },
+    {
+      "q": "Does 🍎 mean health?",
+      "a": "Yes! Because of the famous proverb 'An apple a day keeps the doctor away,' it is frequently used by fitness and diet communities."
+    },
+    {
+      "q": "Is the 🍎 emoji used for autumn?",
+      "a": "Absolutely. Apple picking is a massive fall activity, so it is often paired with pumpkins and falling leaves."
+    },
+    {
+      "q": "Can it represent technology?",
+      "a": "Sometimes! People use it as a stand-in logo when discussing Apple Inc. (iPhones, MacBooks)."
+    },
+    {
+      "q": "When was the red apple emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🍎?",
+      "a": "Backpack 🎒 (for school), Statue of Liberty 🗽 (for New York), and Books 📚 (for studying)."
+    }
+  ],
+  "when_to_use": "Use this when you are talking about going back to school, showing appreciation for a teacher, posting about a healthy diet, or visiting NYC.",
+  "when_not_to_use": "It is a perfectly safe, highly wholesome emoji with no negative slang associations.",
+  "unicode_name": "RED APPLE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F34E",
+  "shortcodes": [
+    ":apple:"
+  ],
+  "related_emojis": [
+    "green-apple",
+    "backpack",
+    "open-book"
+  ],
+  "detailed_meaning": [
+    "The Red Apple emoji 🍎 displays a vibrant, glossy red apple with a small brown stem and a single green leaf at the top.",
+    "It is a cornerstone of digital education conversations. Every August and September, this emoji surges in use as students return to class and teachers set up their rooms. Outside of academia, it serves as the ultimate icon for crisp autumn days and healthy, wholesome lifestyles."
+  ],
+  "real_life_usage": [
+    "Used in the social media bios of kindergarten and elementary school teachers.",
+    "Used by travelers checking into New York City.",
+    "Used in wellness blogs sharing nutrition tips."
+  ],
+  "tone_impact": [
+    "It adds a wholesome, academic, and fresh tone.",
+    "It evokes feelings of childhood, learning, and autumn air."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is great for health and travel.",
+    "In professional settings, it is heavily used by the education sector, PTAs, and tutoring services."
+  ],
+  "platform_appearance": [
+    "Universally shown as a shiny red apple. Apple's design includes a very prominent light glare to make it look extra crisp."
+  ]
+}

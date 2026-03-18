@@ -1,0 +1,112 @@
+{
+  "slug": "video-cassette",
+  "emoji": "📼",
+  "name": "Videocassette",
+  "category": "Music & Instruments",
+
+  "meaning": "The Videocassette emoji depicts a classic VHS tape. It represents retro movies, the 1980s and 1990s, home videos, 'found footage' horror films, and vintage media nostalgia.",
+
+  "usage_examples": [
+    "Let's have a retro movie night 📼🍿",
+    "Found all my old childhood home videos today 📼✨",
+    "This new horror movie has such a creepy found-footage vibe 📼💀"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Retro Aesthetics",
+      "person_a": "What are you watching?",
+      "person_b": "Just an old 80s classic to fit the weekend vibe 📼"
+    },
+    {
+      "context": "Nostalgia / Childhood",
+      "person_a": "I can't believe it's been 20 years since we graduated.",
+      "person_b": "I know! I still have the recording of the ceremony on tape somewhere 📼"
+    },
+    {
+      "context": "Horror / Spooky",
+      "person_a": "Have you seen the Blair Witch Project?",
+      "person_b": "Yes, that VHS tape aesthetic still gives me nightmares 📼💀"
+    }
+  ],
+
+  "fun_fact": "Because there is no separate emoji for a VHS tape versus an Audio Cassette on most keyboards, users have universally adopted this single emoji (📼) to represent BOTH retro music mixtapes and retro movie rentals.",
+
+  "faqs": [
+    {
+      "q": "What does the 📼 Videocassette emoji mean?",
+      "a": "It means retro media, VHS tapes, 90s nostalgia, classic movies, and home video recordings."
+    },
+    {
+      "q": "Is the 📼 emoji a VHS or an audio cassette?",
+      "a": "Technically, its Unicode name is 'Videocassette,' meaning it was designed to be a VHS tape. However, because it looks like a cassette tape, people use it for retro music as well."
+    },
+    {
+      "q": "Why is the 📼 emoji used for horror?",
+      "a": "It is heavily associated with 'found footage' horror movies (like The Ring or V/H/S) and analog horror series on YouTube."
+    },
+    {
+      "q": "Does 📼 mean 'recording'?",
+      "a": "Yes, saying you caught something 'on tape' 📼 is a common idiom meaning you successfully recorded a video of an event."
+    },
+    {
+      "q": "Is the 📼 emoji used for the 80s and 90s?",
+      "a": "Absolutely. It is a staple of Vaporwave, Synthwave, and general retro aesthetics."
+    },
+    {
+      "q": "Can 📼 be used for Blockbuster nostalgia?",
+      "a": "Yes! It perfectly captures the feeling of going to a video rental store on a Friday night."
+    },
+    {
+      "q": "When was the videocassette emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 📼?",
+      "a": "Radio 📻 (for retro media), Sparkles ✨ (for nostalgia), and Skull 💀 (for analog horror vibes)."
+    }
+  ],
+
+  "when_to_use": "Use this when talking about watching classic movies, discussing childhood home videos, or sharing analog horror content.",
+  "when_not_to_use": "Avoid using it for modern streaming services (like Netflix or YouTube), as it specifically represents outdated, physical media.",
+
+  "unicode_name": "VIDEOCASSETTE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F4FC",
+  "shortcodes": [":vhs:"],
+
+  "related_emojis": [
+    "cassette",
+    "radio",
+    "skull"
+  ],
+
+  "detailed_meaning": [
+    "The Videocassette emoji 📼 shows a rectangular black plastic tape cartridge with a white label, instantly recognizable to anyone who grew up before DVDs and streaming.",
+    "It evokes a highly specific type of nostalgia: the whirring sound of a VCR, the instruction to 'Be Kind, Rewind,' and the grainy, imperfect quality of analog film."
+  ],
+
+  "real_life_usage": [
+    "Used by indie filmmakers to describe the aesthetic of their new project.",
+    "Used in family group chats when someone digitizes old childhood tapes.",
+    "Used in the true crime and horror communities."
+  ],
+
+  "tone_impact": [
+    "It adds a deeply nostalgic, cinematic, and slightly grainy tone.",
+    "It grounds the conversation in the past."
+  ],
+
+  "misuse": [
+    "None, it is a beloved symbol of retro pop culture."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for movie nights and Throwback Thursdays.",
+    "In professional settings, it is rarely used unless working in the film or media archiving industry."
+  ],
+
+  "platform_appearance": [
+    "Apple shows it as a standard black VHS tape. Google's version looks slightly more like a mini-DV tape or an audio cassette, leading to its dual-usage."
+  ]
+}

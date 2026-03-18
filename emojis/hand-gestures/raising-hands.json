@@ -1,0 +1,112 @@
+{
+  "slug": "raising-hands",
+  "emoji": "🙌",
+  "name": "Raising Hands",
+  "category": "Hand Gestures",
+
+  "meaning": "The Raising Hands emoji represents celebration, joy, praise, or relief. It is frequently referred to as 'praise hands' to strongly agree with someone, or a 'high ten' to celebrate a success.",
+
+  "usage_examples": [
+    "We finally finished the massive project! 🙌",
+    "Preach! You are completely right 🙌",
+    "Thank goodness it is finally Friday 🙌"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Celebrating a win",
+      "person_a": "I just got the email, I passed the exam!",
+      "person_b": "Let's goooo! So proud of you 🙌"
+    },
+    {
+      "context": "Strong agreement",
+      "person_a": "Coffee is the only thing keeping me going today.",
+      "person_b": "Amen to that 🙌"
+    },
+    {
+      "context": "Expressing relief",
+      "person_a": "The boss just canceled our 4 PM meeting.",
+      "person_b": "Best news I've heard all day 🙌"
+    }
+  ],
+
+  "fun_fact": "When this emoji was first created, it was actually intended to represent 'Banzai!'—a Japanese cheer of enthusiasm meaning 'Ten thousand years!' Today, the global internet mostly uses it as 'Hallelujah' or 'Praise' hands.",
+
+  "faqs": [
+    {
+      "q": "What does the 🙌 Raising Hands emoji mean?",
+      "a": "It is used to celebrate a success, show extreme relief, or aggressively agree with a statement (like saying 'Preach!')."
+    },
+    {
+      "q": "Is the 🙌 emoji a high five?",
+      "a": "It is often used as a 'High Ten' (two hands high fiving), whereas the 🙏 Folded Hands emoji is more commonly debated as a single high five."
+    },
+    {
+      "q": "What is the difference between 🙌 and 🙏?",
+      "a": "🙌 represents loud celebration, praise, and excitement. 🙏 represents quiet gratitude, prayer, or pleading."
+    },
+    {
+      "q": "Does 🙌 mean 'hallelujah'?",
+      "a": "Yes! It is very commonly known as the 'Hallelujah' or 'Praise' hands to express deep gratitude or relief."
+    },
+    {
+      "q": "What does 🙌 mean from a guy?",
+      "a": "From a guy, it usually means 'Heck yes,' 'Awesome job,' or 'I completely agree with you.' It is very enthusiastic but platonic."
+    },
+    {
+      "q": "Can 🙌 be used sarcastically?",
+      "a": "Sometimes! If someone says 'Only 5 more hours of work left,' replying with 🙌 can be a sarcastic cheer of exhaustion."
+    },
+    {
+      "q": "Is 🙌 appropriate for work?",
+      "a": "Yes, it is a fantastic emoji to use in a professional group chat to celebrate a team milestone or a closed deal."
+    },
+    {
+      "q": "What emojis go well with 🙌?",
+      "a": "It pairs beautifully with 🎉 (Party Popper), 🔥 (Fire), and 💯 (Hundred Points) for ultimate hype."
+    }
+  ],
+
+  "when_to_use": "Use this to celebrate good news, hype up a friend, agree strongly with an opinion, or express relief that something is finally over.",
+  "when_not_to_use": "Avoid using it in somber or serious situations, as the hands are visually thrown up in loud, energetic celebration.",
+
+  "unicode_name": "PERSON RAISING BOTH HANDS IN CELEBRATION",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F64C",
+  "shortcodes": [":raised_hands:"],
+
+  "related_emojis": [
+    "clapping-hands",
+    "partying-face",
+    "fire"
+  ],
+
+  "detailed_meaning": [
+    "The Raising Hands emoji 🙌 depicts two hands raised in the air, palms facing forward, with small 'motion' lines above them to indicate throwing the hands up.",
+    "It physically mimics the action of throwing your hands up in the air at a concert, after scoring a goal, or when hearing fantastic news."
+  ],
+
+  "real_life_usage": [
+    "Used in workplace Slack or Teams channels to say 'Great job team!' after a launch.",
+    "Used constantly on Twitter/X to reply to a highly relatable quote or opinion.",
+    "Sent in response to someone posting a beautiful selfie to act as a digital hype-man."
+  ],
+
+  "tone_impact": [
+    "This emoji adds a loud, energetic, and highly supportive tone to any message.",
+    "It turns a simple 'Good job' into a massive digital cheer."
+  ],
+
+  "misuse": [
+    "Because it looks similar to the 'Hands Up' gesture (surrendering to police), using it in contexts discussing crime or danger can severely confuse the tone."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is the ultimate hype emoji.",
+    "In professional settings, it is a highly welcomed morale-booster for celebrating team accomplishments."
+  ],
+
+  "platform_appearance": [
+    "Across Apple, Google, and Samsung, the hands are consistently raised with motion lines. Older versions of Android used to show a full little person throwing their hands up!"
+  ]
+}

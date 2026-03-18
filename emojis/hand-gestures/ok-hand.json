@@ -1,0 +1,112 @@
+{
+  "slug": "ok-hand",
+  "emoji": "👌",
+  "name": "OK Hand",
+  "category": "Hand Gestures",
+
+  "meaning": "The OK Hand emoji depicts an index finger and thumb touching to make an open circle. It universally represents 'I'm okay,' 'Yes,' 'Correct,' or 'Perfect' (like a chef's kiss). However, in certain cultures and internet subcultures, it has vastly different or even offensive meanings.",
+
+  "usage_examples": [
+    "The food at that restaurant was just 👌",
+    "I'll be there in 5 minutes 👌",
+    "Everything is going according to plan 👌"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Agreement",
+      "person_a": "Can you pick up some milk on the way home?",
+      "person_b": "Got it 👌"
+    },
+    {
+      "context": "Perfection (Chef's Kiss)",
+      "person_a": "How is the new playlist I sent you?",
+      "person_b": "Absolute perfection. No skips 👌🔥"
+    },
+    {
+      "context": "Reassurance",
+      "person_a": "Are you sure you don't need help moving the couch?",
+      "person_b": "I'm good, it's not too heavy 👌"
+    }
+  ],
+
+  "fun_fact": "While harmless in most of the world, this gesture is considered extremely offensive in Brazil and parts of the Middle East, where it is equivalent to the middle finger!",
+
+"faqs": [
+    {
+      "q": "What does the 👌 OK Hand emoji mean?",
+      "a": "It universally represents 'Okay,' 'Yes,' 'Correct,' or 'Perfect.' It is used to signify that something is exactly right or flawless."
+    },
+    {
+      "q": "Does the 👌 emoji mean 'Chef's Kiss'?",
+      "a": "Yes! Because there is no specific 'chef's kiss' emoji, people use 👌 to say a meal, an outfit, or a song is deliciously perfect."
+    },
+    {
+      "q": "Are there cultural differences for the 👌 emoji?",
+      "a": "Yes! While harmless in North America, this gesture is considered a highly offensive and vulgar insult in Brazil and parts of the Middle East."
+    },
+    {
+      "q": "What is the difference between 👌 and 👍?",
+      "a": "The 👍 (Thumbs Up) is a general sign of approval or 'Good job.' The 👌 (OK) is used for precision, meaning 'Spot on' or 'Exactly right.'"
+    },
+    {
+      "q": "Can the 👌 emoji mean a small amount?",
+      "a": "Sometimes people use it to mean 'just a little bit,' but the 🤏 Pinching Hand is much better suited for describing tiny sizes."
+    },
+    {
+      "q": "How is the 👌 emoji used in scuba diving?",
+      "a": "It is the universal underwater hand signal for 'I am safe' or 'Everything is okay,' making it popular among divers and swimmers."
+    },
+    {
+      "q": "What does 👌 mean in internet slang?",
+      "a": "In slang, it often means 'Top tier' or 'On point.' If someone says your new haircut is 👌, it means it looks absolutely fantastic."
+    },
+    {
+      "q": "Why do people pair the 👌 emoji with the 💯 emoji?",
+      "a": "Combining 👌 and 💯 is the ultimate way to emphasize 100% agreement, undeniable perfection, or a flawlessly executed plan."
+    }
+  ],
+
+  "when_to_use": "Use this to agree to a plan, confirm you understand an instruction, or praise something for being absolutely perfect.",
+  "when_not_to_use": "Avoid using it if you are texting someone from Brazil or a culture where the symbol is considered vulgar.",
+
+  "unicode_name": "OK HAND SIGN",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F44C",
+  "shortcodes": [":ok_hand:"],
+
+  "related_emojis": [
+    "thumbs-up",
+    "pinching-hand",
+    "hundred-points"
+  ],
+
+  "detailed_meaning": [
+    "The OK Hand emoji 👌 features a hand forming a circle with the thumb and index finger, with the other three fingers pointing upward.",
+    "It is a versatile gesture that bridges the gap between simple agreement ('Got it') and high praise ('Flawless')."
+  ],
+
+  "real_life_usage": [
+    "Used to confirm receipt of information in group chats.",
+    "Used to review food, music, or outfits as 'top tier'.",
+    "Used by scuba divers to signal they are safe underwater."
+  ],
+
+  "tone_impact": [
+    "It adds a tone of easygoing compliance or enthusiastic approval.",
+    "It is sharper and more stylish than a simple thumbs-up."
+  ],
+
+  "misuse": [
+    "Confusing it with the Pinching Hand 🤏 can lead to awkward misunderstandings when discussing size."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a fun, stylish way to agree.",
+    "In professional settings, it is widely accepted as a quick confirmation that a task is understood."
+  ],
+
+  "platform_appearance": [
+    "The design is highly consistent across platforms, typically shown as a right hand facing outward."
+  ]
+}

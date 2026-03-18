@@ -1,116 +1,100 @@
 {
-  "slug": "trophy",
-  "emoji": "🏆",
-  "name": "Trophy",
+  "slug": "trumpet",
+  "emoji": "🎺",
+  "name": "Trumpet",
   "category": "Celebration",
-
-  "meaning": "The trophy emoji represents victory, achievement, success, and formal recognition earned through effort, talent, or competition.",
-
+  "meaning": "The Trumpet emoji depicts a classic brass trumpet with three valves. It represents music, marching bands, jazz, and playing instruments. In internet slang and communication, it is heavily used to represent a 'fanfare' (a major announcement) or the idiom 'tooting your own horn' (bragging).",
   "usage_examples": [
-    "We won first place 🏆",
-    "Hard work pays off 🏆",
-    "Champion of the season 🏆"
+    "Major announcement coming soon! 🎺📣",
+    "Not to toot my own horn, but I aced the test 🎺💅",
+    "Listening to some smooth jazz tonight 🎺🎷"
   ],
-
   "chat_examples": [
     {
-      "context": "Achievement",
-      "person_a": "We won the competition!",
-      "person_b": "Congratulations 🏆"
+      "context": "Fanfare / Announcements",
+      "person_a": "Do you have any news on the house yet?",
+      "person_b": "🎺🎺🎺 Our offer just got accepted!"
     },
     {
-      "context": "Sports",
-      "person_a": "Our team took the title",
-      "person_b": "Well deserved 🏆"
+      "context": "Bragging / Tooting Your Own Horn",
+      "person_a": "This dinner you cooked is absolutely amazing.",
+      "person_b": "Thank you! I don't mean to toot my own horn, but it is my specialty 🎺"
     },
     {
-      "context": "Big win",
-      "person_a": "Guess what?",
-      "person_b": "What happened?",
-      "person_a_2": "I won the award",
-      "person_b_2": "That’s amazing 🏆"
+      "context": "Music / Concerts",
+      "person_a": "Are we still going to the festival this weekend?",
+      "person_b": "Yes! I can't wait to hear the live band 🎺🥁"
     }
   ],
-
-  "fun_fact": "The 🏆 Trophy emoji is not just for athletes! It is widely used online to playfully award someone for doing something completely mundane perfectly, like a 'Trophy for surviving Monday 🏆'.",
-
+  "fun_fact": "The Trumpet emoji is half of one of the most famous internet memes of all time: the 'Skull Trumpet' (or 'Spooky Scary Skeletons' meme), where a 3D animated skull aggressively plays a trumpet. It goes viral every single October!",
   "faqs": [
     {
-      "q": "What does the 🏆 emoji mean?",
-      "a": "It represents winning, success, championships, and recognition."
+      "q": "What does the 🎺 Trumpet emoji mean?",
+      "a": "It means playing music, jazz, brass bands, celebrating, or making a loud, exciting announcement."
     },
     {
-      "q": "Is 🏆 only for sports?",
-      "a": "No, it widely applies to achievements in work, school, gaming, or personal goals."
+      "q": "What does 'tooting your own horn' mean?",
+      "a": "It is a popular idiom that means bragging or proudly praising your own achievements. People often send the 🎺 emoji to playfully apologize before bragging about themselves."
     },
     {
-      "q": "Can 🏆 be used professionally?",
-      "a": "Yes, it is highly encouraged for acknowledging team accomplishments or corporate awards."
+      "q": "Is the 🎺 emoji used for announcements?",
+      "a": "Yes! Just like a royal fanfare played at a castle, dropping a few trumpet emojis before a message means 'Pay attention, big news is coming!'"
     },
     {
-      "q": "Is 🏆 a positive emoji?",
-      "a": "Yes, it strongly conveys ultimate success and pride."
+      "q": "Why do people use the 🎺 emoji with a skull?",
+      "a": "The Skull 💀 and Trumpet 🎺 combination is a reference to the viral 'Skull Trumpet' (or 'Doot Doot') meme, which is extremely popular during the Halloween season."
     },
     {
-      "q": "When should 🏆 be avoided?",
-      "a": "Avoid using it in situations where boasting might hurt someone else's feelings."
+      "q": "Is 🎺 considered a celebration emoji?",
+      "a": "Absolutely. Along with drums and confetti, it represents the loud, lively music played at parades, festivals, and parties."
     },
     {
-      "q": "Does 🏆 imply competition?",
-      "a": "Often yes, as trophies are usually won, but it can also symbolize overcoming a personal challenge."
+      "q": "Does 🎺 represent jazz music?",
+      "a": "Yes, it is the primary symbol for jazz and blues music, often paired with the Saxophone 🎷."
     },
     {
-      "q": "Is 🏆 popular on social media?",
-      "a": "Yes, especially in achievement announcements and 'end of season' wrap-ups."
+      "q": "When was the trumpet emoji added?",
+      "a": "It was approved as part of Unicode 6.0 in 2010."
     },
     {
-      "q": "How does 🏆 differ from 🥇?",
-      "a": "🥇 specifically means first place in a race or ranking, while 🏆 represents winning the entire championship or overall award."
+      "q": "What emojis pair well with 🎺?",
+      "a": "Skull 💀 (for the 'doot' meme), Party Popper 🎉 (for loud celebrations), and Drum 🥁 (for a marching band)."
     }
   ],
-
-  "when_to_use": "Use this emoji when celebrating major wins, official awards, championships, or incredible personal accomplishments.",
-  "when_not_to_use": "Avoid using it in casual updates where no clear achievement was made, or in sensitive contexts where boasting is inappropriate.",
-
-  "unicode_name": "TROPHY",
+  "when_to_use": "Use this to hype up a major personal announcement, to playfully brag about an achievement, or to talk about your favorite band.",
+  "when_not_to_use": "It is a loud, positive, and harmless emoji; there is no real negative context for it.",
+  "unicode_name": "TRUMPET",
   "unicode_version": "Unicode 6.0",
-  "codepoint": "U+1F3C6",
-  "shortcodes": [":trophy:"],
-
+  "codepoint": "U+1F3BA",
+  "shortcodes": [
+    ":trumpet:"
+  ],
   "related_emojis": [
-    "first-place-medal",
+    "skull",
     "party-popper",
-    "clinking-glasses"
+    "drum"
   ],
-
   "detailed_meaning": [
-    "The Trophy emoji 🏆 is the ultimate digital symbol of being a champion. It represents reaching the pinnacle of a journey, overcoming obstacles, and being officially recognized as the best.",
-    "It signifies that hard work has paid off and that the sender or recipient has earned the right to be celebrated."
+    "The Trumpet emoji 🎺 displays a shiny golden brass instrument, complete with a flared bell, tubing, and three finger valves.",
+    "It is the digital equivalent of a loud, attention-grabbing sound. Whether you are literally discussing a jazz concert or metaphorically blowing a horn to announce that you just got a promotion, it demands the reader's attention."
   ],
-
   "real_life_usage": [
-    "It is extensively used in sports communities to celebrate a team winning a championship, the Super Bowl, or the World Cup.",
-    "Gamers use it when they unlock a rare achievement or win an online tournament.",
-    "Parents proudly use it when their children graduate or win a school competition."
+    "Used to preface big personal news, like getting engaged or landing a new job.",
+    "Used heavily in October to reference the 'Skull Trumpet' internet meme.",
+    "Used by musicians to promote their upcoming gigs."
   ],
-
   "tone_impact": [
-    "This emoji carries a highly triumphant, proud, and authoritative tone.",
-    "It makes a standard congratulatory message feel official, indicating that the victory is a massive deal."
+    "It adds a loud, triumphant, and proud tone.",
+    "It acts as a digital drumroll or fanfare."
   ],
-
   "misuse": [
-    "Constantly using a trophy to describe your own everyday actions can come across as highly arrogant.",
-    "Sending it to a friend who just lost a competition or failed a test will be seen as mocking or cruel."
+    "None, it is a very straightforward and fun symbol."
   ],
-
   "professional_vs_casual": [
-    "In casual settings, it is a fun way to crown your friends as the 'best' at something, even if it's just picking the best restaurant for dinner.",
-    "In professional settings, it is a fantastic and highly acceptable way for management to recognize an 'Employee of the Month' or celebrate a team hitting a record-breaking sales goal."
+    "In casual settings, it is perfect for memes and self-praise.",
+    "In professional settings, it is a great way to announce a company milestone or praise a team member ('Time to toot our own horn about this quarter's results 🎺')."
   ],
-
   "platform_appearance": [
-    "It universally displays a classic gold loving cup trophy resting on a brown or black base.",
-    "Some platforms include subtle light reflections on the gold surface to emphasize its shiny, premium nature."
+    "Consistently depicted as a gold or brass trumpet facing the left."
   ]
 }

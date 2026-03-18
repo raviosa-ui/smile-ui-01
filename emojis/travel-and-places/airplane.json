@@ -1,0 +1,100 @@
+{
+  "slug": "airplane",
+  "emoji": "✈️",
+  "name": "Airplane",
+  "category": "Travel & Places",
+  "meaning": "The Airplane emoji depicts a commercial passenger jet flying. It represents travel, vacations, airports, flights, long-distance relationships, or putting your phone on 'Airplane Mode'.",
+  "usage_examples": [
+    "Catching flights, not feelings ✈️💅",
+    "See you in 10 hours! ✈️🌍",
+    "Just booked my tickets to Japan! ✈️🇯🇵"
+  ],
+  "chat_examples": [
+    {
+      "context": "Vacation / Travel",
+      "person_a": "Have a safe trip today!",
+      "person_b": "Thank you! Boarding the ✈️ right now."
+    },
+    {
+      "context": "Airplane Mode",
+      "person_a": "Why weren't your texts going through?",
+      "person_b": "Sorry, I was on ✈️ mode during the movie."
+    },
+    {
+      "context": "Long Distance",
+      "person_a": "When do you get to see him again?",
+      "person_b": "In two weeks! He is taking a ✈️ down to visit me."
+    }
+  ],
+  "fun_fact": "This is one of the oldest emojis in existence! It wasn't actually created for smartphones; it was originally part of the 'Wingdings' and 'Zapf Dingbats' fonts used in early 1990s word processors.",
+  "faqs": [
+    {
+      "q": "What does the ✈️ Airplane emoji mean?",
+      "a": "It means traveling, booking a vacation, airports, or flying."
+    },
+    {
+      "q": "What does 'catching flights, not feelings' mean?",
+      "a": "It is a popular internet slogan meaning the person is prioritizing travel, money, and independence over dating and romantic drama."
+    },
+    {
+      "q": "How is ✈️ different from 🛫 and 🛬?",
+      "a": "The ✈️ is the general symbol for flying. The Airplane Departure 🛫 is used to say 'I am leaving,' while the Airplane Arrival 🛬 is used to say 'I just landed.'"
+    },
+    {
+      "q": "Is the ✈️ emoji used for business?",
+      "a": "Yes! It is heavily used on LinkedIn to indicate business trips or working as a 'digital nomad'."
+    },
+    {
+      "q": "Can it mean ignoring someone?",
+      "a": "Yes. If someone says 'Going on ✈️ mode,' it means they are turning off their notifications to avoid talking to people or dealing with stress."
+    },
+    {
+      "q": "When was the airplane emoji added?",
+      "a": "Because of its history in early fonts, it was approved way back in Unicode 1.1 in 1993!"
+    },
+    {
+      "q": "What emojis pair well with ✈️?",
+      "a": "Globe 🌍 (for international travel), Luggage 🧳 (for packing), and Passport 🛂 (for airport aesthetics)."
+    },
+    {
+      "q": "Is it safe to use?",
+      "a": "Absolutely, it is a universal symbol for travel."
+    }
+  ],
+  "when_to_use": "Use this to announce a vacation, tell someone you are boarding a flight, or build an adventurous travel aesthetic on your social media profile.",
+  "when_not_to_use": "It is a perfectly safe and widely understood emoji with no negative contexts.",
+  "unicode_name": "AIRPLANE",
+  "unicode_version": "Unicode 1.1",
+  "codepoint": "U+2708 U+FE0F",
+  "shortcodes": [
+    ":airplane:"
+  ],
+  "related_emojis": [
+    "backpack",
+    "sunglasses",
+    "bikini"
+  ],
+  "detailed_meaning": [
+    "The Airplane emoji ✈️ displays a classic white or silver passenger jet, angled upwards to the right as if it is taking off.",
+    "It is the ultimate symbol of wanderlust. Seeing an airplane emoji pop up in a text or feed instantly evokes the excitement of the airport, the promise of a well-deserved vacation, and the thrill of exploring a new place."
+  ],
+  "real_life_usage": [
+    "Used constantly in travel vlogs and Instagram captions.",
+    "Used in social media bios to show off a love of traveling.",
+    "Used to let family members know a flight is about to take off."
+  ],
+  "tone_impact": [
+    "It adds an adventurous, exciting, and 'out-of-office' tone.",
+    "It implies movement and distance."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is essential for vacation updates.",
+    "In professional settings, it is highly appropriate for indicating corporate travel or logging off for PTO."
+  ],
+  "platform_appearance": [
+    "Universally shown as a white or silver jet pointing top-right."
+  ]
+}

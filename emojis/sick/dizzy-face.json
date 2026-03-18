@@ -1,0 +1,112 @@
+{
+  "slug": "dizzy-face",
+  "emoji": "😵",
+  "name": "Dizzy Face",
+  "category": "Sick & Unwell",
+
+  "meaning": "The Dizzy Face emoji depicts a face with X's or spirals for eyes and an open, gasping mouth. It represents feeling dizzy, disoriented, shocked, overwhelmed, or intoxicated. In internet slang, it is frequently used to say 'I am dead' (from exhaustion or laughter) or 'My brain is fried.'",
+
+  "usage_examples": [
+    "I just spun around too fast 😵",
+    "That math test completely broke my brain 😵",
+    "Working 12 hours straight today... I'm exhausted 😵"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Physical Dizziness / Illness",
+      "person_a": "How was the roller coaster?",
+      "person_b": "I feel like the room is still spinning 😵🤢"
+    },
+    {
+      "context": "Mental Exhaustion",
+      "person_a": "Did you finish the 50-page report?",
+      "person_b": "Yes, but my eyes are crossing. I can't think anymore 😵"
+    },
+    {
+      "context": "Shock / Disbelief",
+      "person_a": "Did you see the price of those concert tickets? $500!",
+      "person_b": "What?! That is insane 😵"
+    }
+  ],
+
+  "fun_fact": "This emoji borrows heavily from classic anime and cartoon tropes, where a character's eyes turn into X's or spirals to show that they have been knocked out, are completely confused, or have fainted.",
+
+ "faqs": [
+    {
+      "q": "What does the 😵 Dizzy Face emoji mean?",
+      "a": "It means you are dizzy, totally confused, completely overwhelmed, or physically exhausted to the point of feeling faint."
+    },
+    {
+      "q": "Why does the 😵 emoji have 'X' eyes?",
+      "a": "It borrows heavily from classic cartoons and anime, where a character's eyes turn into X's to show that they have been knocked out, fainted, or are extremely dizzy."
+    },
+    {
+      "q": "Does 😵 mean 'I am dead'?",
+      "a": "Figuratively, yes! In internet slang, people use it to say 'I'm dead tired' or 'I am dead from laughing so hard.' It represents a total system shutdown."
+    },
+    {
+      "q": "What is the difference between 😵 and 😵‍💫?",
+      "a": "The 😵 (X-eyes) represents being knocked out, shocked, or exhausted. The 😵‍💫 (Spiral eyes) specifically represents active dizziness, spinning, or being hypnotized."
+    },
+    {
+      "q": "Can 😵 mean you are confused?",
+      "a": "Yes! It perfectly captures the feeling of sensory overload or having your 'brain fried' by trying to understand complex information."
+    },
+    {
+      "q": "Is the 😵 emoji used for hangovers?",
+      "a": "It is very popular on weekend mornings to describe the feeling of the 'spins' or waking up with a massive headache after a late night out."
+    },
+    {
+      "q": "Is 😵 a negative emoji?",
+      "a": "Not necessarily. While it can mean you are exhausted, it is usually used in a highly comedic, exaggerated way rather than representing true suffering."
+    },
+    {
+      "q": "What emojis pair well with 😵?",
+      "a": "It pairs well with the Exploding Head 🤯 (for shock), the Bed 🛏️ (for exhaustion), and the Zany Face 🤪 (for goofy confusion)."
+    }
+  ],
+
+  "when_to_use": "Use this when you are completely wiped out after a long day, confused by complex information, or reeling from a massive shock.",
+  "when_not_to_use": "Avoid using it to represent literal death or tragedy, as the cartoon 'X' eyes make it inherently goofy and disrespectful for serious situations.",
+
+  "unicode_name": "DIZZY FACE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F635",
+  "shortcodes": [":dizzy_face:"],
+
+  "related_emojis": [
+    "face-with-spiral-eyes",
+    "exploding-head",
+    "zany-face"
+  ],
+
+  "detailed_meaning": [
+    "The Dizzy Face emoji 😵 features a wide-open mouth and 'X' marks where the eyes should be. This specific visual shorthand communicates a total system failure—whether physical or mental.",
+    "It perfectly captures the feeling of sensory overload. When the world is too loud, the work is too hard, or the news is too shocking, this emoji indicates that your brain has temporarily shut down."
+  ],
+
+  "real_life_usage": [
+    "Used heavily during finals week by university students.",
+    "Used to react to chaotic, fast-paced news cycles.",
+    "Used to describe the morning after a very wild party."
+  ],
+
+  "tone_impact": [
+    "This emoji adds a tone of dramatic exaggeration and total surrender.",
+    "It is highly expressive and usually indicates a plea for rest or a break."
+  ],
+
+  "misuse": [
+    "It shouldn't be confused with the Astonished Face 😲. The Dizzy Face implies you are physically or mentally incapacitated by the shock."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is the perfect response for being overwhelmed.",
+    "In professional settings, it can be used humorously among close colleagues to describe a difficult project, but might seem unprofessional to clients."
+  ],
+
+  "platform_appearance": [
+    "Apple and Google use 'X' eyes with a gasping mouth. Notably, in late 2020, an update separated this into two emojis: 😵 (X eyes) and 😵‍💫 (Spiral eyes) to provide more specific options for confusion vs. dizziness."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "grey-heart",
+  "emoji": "🩶",
+  "name": "Grey Heart",
+  "category": "Hearts",
+
+  "meaning": "The Grey Heart emoji represents neutrality, balance, maturity, or muted emotions. It is often used to show subtle sympathy, a lack of strong romantic feelings, or to match a minimalist, silver aesthetic.",
+
+  "usage_examples": [
+    "I'm really sorry for your loss 🩶",
+    "Just keeping to myself today 🩶",
+    "Loving the new minimalist decor 🩶"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Subtle sympathy",
+      "person_a": "It's been a really tough week for me.",
+      "person_b": "I'm always here if you need me 🩶"
+    },
+    {
+      "context": "Neutral response",
+      "person_a": "Did you decide on what to wear?",
+      "person_b": "Going with the monochrome look 🩶"
+    },
+    {
+      "context": "Muted affection",
+      "person_a": "Thanks for understanding my boundaries.",
+      "person_b": "Of course. Take your time 🩶"
+    }
+  ],
+
+  "fun_fact": "The 🩶 emoji was introduced because users wanted a 'silver' heart! Before its release in 2022, users had to use the White 🤍 or Black 🖤 hearts, but grey offers a perfect middle ground of emotional neutrality.",
+
+  "faqs": [
+    {
+      "q": "What does the 🩶 Grey Heart mean?",
+      "a": "It means emotional neutrality, subtle sympathy, balance, or it is used simply for a silver/grey visual aesthetic."
+    },
+    {
+      "q": "Is the 🩶 emoji sad?",
+      "a": "It can be. It is often used to express a muted, somber feeling or to send condolences when a bright red heart feels inappropriate."
+    },
+    {
+      "q": "What does 🩶 mean from a girl?",
+      "a": "She might be expressing guarded affection, showing sympathy, or keeping the conversation strictly platonic and neutral."
+    },
+    {
+      "q": "Does 🩶 mean 'friendzone'?",
+      "a": "Yes, it is arguably the most 'neutral' heart, making it a very clear signal that someone wants to keep things casual and non-romantic."
+    },
+    {
+      "q": "How is 🩶 different from 🖤?",
+      "a": "🖤 (Black Heart) is strong, edgy, and dark, while 🩶 is quiet, faded, and balanced."
+    },
+    {
+      "q": "Can 🩶 mean silver?",
+      "a": "Yes! Many people use it to represent silver jewelry, hardware, or metallic aesthetics."
+    },
+    {
+      "q": "Is 🩶 used for old age?",
+      "a": "Sometimes! It is playfully used to represent maturity, wisdom, or 'going grey'."
+    },
+    {
+      "q": "When was the 🩶 emoji created?",
+      "a": "It was approved in late 2022 (Unicode 15.0) alongside the Light Blue and Pink hearts."
+    }
+  ],
+
+  "when_to_use": "Use this when sending condolences, expressing neutral or guarded feelings, or when posting photos with a black-and-white or silver color scheme.",
+  "when_not_to_use": "Avoid using it when trying to show intense excitement or passionate love, as it visually translates to a lack of energy.",
+
+  "unicode_name": "GREY HEART",
+  "unicode_version": "Unicode 15.0",
+  "codepoint": "U+1FA76",
+  "shortcodes": [":grey_heart:"],
+
+  "related_emojis": [
+    "white-heart",
+    "black-heart",
+    "mending-heart"
+  ],
+
+  "detailed_meaning": [
+    "The Grey Heart emoji 🩶 is a standard heart shape colored in a solid grey. Because grey is the color between black and white, this emoji represents the 'grey areas' of emotion: compromise, neutrality, and emotional distance.",
+    "It is a highly mature emoji. It doesn't scream for attention like the bright colored hearts, making it perfect for serious or delicate situations."
+  ],
+
+  "real_life_usage": [
+    "Used in text messages to show support during a difficult time when a bright colored heart feels too 'happy.'",
+    "A favorite for designers and influencers who use monochrome, minimalist, or grayscale themes on their social media.",
+    "Used by people who want to acknowledge a message kindly without leading someone on romantically."
+  ],
+
+  "tone_impact": [
+    "This emoji adds a somber, mature, and remarkably calm tone to any message.",
+    "It lowers the energy of a conversation, promoting quiet reflection."
+  ],
+
+  "misuse": [
+    "Using it to celebrate a massive victory (like a wedding or a new baby) can make you look unenthusiastic or secretly depressed about the news."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a polite and distant way to show you care.",
+    "In professional settings, it is one of the only hearts that *might* be acceptable when sending professional condolences to a coworker."
+  ],
+
+  "platform_appearance": [
+    "It appears as a standard grey across all platforms. Some older devices may not support it yet and will display a blank box."
+  ]
+}

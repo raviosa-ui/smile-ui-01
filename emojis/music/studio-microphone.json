@@ -1,0 +1,112 @@
+{
+  "slug": "studio-microphone",
+  "emoji": "🎙️",
+  "name": "Studio Microphone",
+  "category": "Music & Instruments",
+
+  "meaning": "The Studio Microphone emoji depicts a vintage, broadcasting-style microphone. It represents podcasting, radio shows, voiceover acting, ASMR, and studio recording.",
+
+  "usage_examples": [
+    "New podcast episode dropping tomorrow 🎙️🔥",
+    "In the recording booth all day 🎙️🎧",
+    "Welcome to my ASMR channel 🎙️✨"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Podcasting",
+      "person_a": "Did you finish editing the audio?",
+      "person_b": "Almost done! The interview sounds great 🎙️"
+    },
+    {
+      "context": "Voice Acting / Recording",
+      "person_a": "What are you up to today?",
+      "person_b": "Heading to the studio to record some commercial voiceovers 🎙️"
+    },
+    {
+      "context": "Interviewing",
+      "person_a": "I'm so nervous to talk to the press.",
+      "person_b": "You'll do fine! Just speak clearly into the mic 🎙️"
+    }
+  ],
+
+  "fun_fact": "The design of this emoji is based on classic 1940s and 1950s radio broadcasting microphones (like the Shure 55SH), giving it a distinctly retro, professional vibe.",
+
+  "faqs": [
+    {
+      "q": "What does the 🎙️ Studio Microphone emoji mean?",
+      "a": "It means broadcasting, podcasting, radio interviews, voiceover work, or recording music in a studio."
+    },
+    {
+      "q": "What is the difference between 🎙️ and 🎤?",
+      "a": "The 🎤 (Handheld Mic) is for live stage performances, karaoke, and 'mic drops.' The 🎙️ (Studio Mic) is for stationary, professional recording like podcasts and radio."
+    },
+    {
+      "q": "Is the 🎙️ emoji used for podcasts?",
+      "a": "Yes! It is the absolute standard emoji used by creators to announce a new podcast episode or an audio interview."
+    },
+    {
+      "q": "Does 🎙️ represent ASMR?",
+      "a": "Absolutely. ASMR (Autonomous Sensory Meridian Response) creators use this emoji heavily, as high-quality studio microphones are central to their content."
+    },
+    {
+      "q": "Can 🎙️ mean 'radio'?",
+      "a": "Yes, it is often paired with the Radio 📻 emoji to symbolize a live radio broadcast or talk show."
+    },
+    {
+      "q": "Do gamers use the 🎙️ emoji?",
+      "a": "Streamers on platforms like Twitch and YouTube use it to represent their high-end desk microphones used for streaming."
+    },
+    {
+      "q": "When was the studio microphone emoji added?",
+      "a": "It was added in Unicode 7.0 in 2014, just in time for the massive global boom in podcasting."
+    },
+    {
+      "q": "What emojis pair well with 🎙️?",
+      "a": "Headphones 🎧 (for editing/listening), Radio 📻 (for broadcasting), and Sparkles ✨ (for ASMR content)."
+    }
+  ],
+
+  "when_to_use": "Use this when launching a podcast, recording audio, participating in an interview, or doing a live stream.",
+  "when_not_to_use": "Avoid using it for live singing or concerts, as the Handheld Microphone (🎤) is much more accurate for stage performances.",
+
+  "unicode_name": "STUDIO MICROPHONE",
+  "unicode_version": "Unicode 7.0",
+  "codepoint": "U+1F399",
+  "shortcodes": [":studio_microphone:"],
+
+  "related_emojis": [
+    "microphone",
+    "headphones",
+    "radio"
+  ],
+
+  "detailed_meaning": [
+    "The Studio Microphone emoji 🎙️ shows a vintage, stand-mounted condenser microphone, typically silver and black.",
+    "Unlike the dynamic stage microphone, this emoji implies a controlled, professional environment. It is the visual shorthand for modern digital broadcasting, making it a staple for internet personalities, journalists, and voice actors."
+  ],
+
+  "real_life_usage": [
+    "Used in the Twitter bios of podcasters and radio hosts.",
+    "Used to caption photos of recording studios or voice acting booths.",
+    "Used by Twitch streamers announcing they are 'going live' with audio."
+  ],
+
+  "tone_impact": [
+    "It adds a professional, communicative, and 'on the air' tone.",
+    "It signifies that someone has something important to broadcast."
+  ],
+
+  "misuse": [
+    "Using it to say 'karaoke night' looks a bit out of place, as this is a heavy studio mic, not a party mic."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is great for hobbyist streamers and content creators.",
+    "In professional settings, it is the perfect icon for webinars, official company podcasts, and media appearances."
+  ],
+
+  "platform_appearance": [
+    "While Apple and Google show a classic 1950s 'Elvis' style microphone, some platforms show a modern cylindrical condenser mic. All convey 'professional audio'."
+  ]
+}

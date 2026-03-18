@@ -1,0 +1,112 @@
+{
+  "slug": "guitar",
+  "emoji": "🎸",
+  "name": "Guitar",
+  "category": "Music & Instruments",
+
+  "meaning": "The Guitar emoji depicts an electric guitar, typically red. It represents music, concerts, rock and roll, playing an instrument, or having a 'rockstar' attitude.",
+
+  "usage_examples": [
+    "Got front row tickets for the show! 🎸",
+    "Time for band practice 🎸🥁",
+    "That solo melted my face off 🎸🔥"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Concerts",
+      "person_a": "What are you doing tonight?",
+      "person_b": "Going to see my favorite indie band live 🎸"
+    },
+    {
+      "context": "Hobbies",
+      "person_a": "I finally learned how to play Wonderwall.",
+      "person_b": "Nice! You're basically a rockstar now 🎸😂"
+    },
+    {
+      "context": "Hype / Energy",
+      "person_a": "Let's absolutely crush this presentation tomorrow.",
+      "person_b": "Let's rock and roll! 🎸🤘"
+    }
+  ],
+
+  "fun_fact": "Despite acoustic guitars being incredibly popular worldwide, the official Unicode emoji represents an electric guitar (specifically resembling a classic Fender Stratocaster on Apple devices).",
+
+  "faqs": [
+    {
+      "q": "What does the 🎸 Guitar emoji mean?",
+      "a": "It means music, rock and roll, live concerts, or playing an instrument."
+    },
+    {
+      "q": "Is there an acoustic guitar emoji?",
+      "a": "No, currently there is only the electric guitar 🎸. People use it for all types of guitar music, from heavy metal to acoustic country, because there is no alternative."
+    },
+    {
+      "q": "Does 🎸 mean 'rock on'?",
+      "a": "Yes! When paired with 🤘 (Sign of the Horns), it is the ultimate symbol for 'Rock On' or having a great time."
+    },
+    {
+      "q": "What does 🎸 mean in internet slang?",
+      "a": "It is often used metaphorically to call someone a 'rockstar'—meaning they did a fantastic job, saved the day, or are exceptionally cool."
+    },
+    {
+      "q": "Why is the 🎸 emoji usually red?",
+      "a": "Apple and Google's designs are heavily inspired by the iconic red Fender Stratocaster, one of the most famous and recognizable electric guitars in music history."
+    },
+    {
+      "q": "Can 🎸 mean practicing?",
+      "a": "Yes, musicians and hobbyists frequently use it to show they are 'woodshedding' (practicing their instrument) or writing new music."
+    },
+    {
+      "q": "What genres of music use the 🎸 emoji?",
+      "a": "While it physically represents an electric guitar (rock, pop, metal), it is used generically for indie, folk, jazz, and blues as well."
+    },
+    {
+      "q": "What emojis pair well with 🎸?",
+      "a": "Sign of the Horns 🤘, Drum 🥁, Microphone 🎤, and Fire 🔥 (for describing an epic guitar solo)."
+    }
+  ],
+
+  "when_to_use": "Use this when talking about live music, sharing a great song, discussing your hobbies, or hyping someone up with a 'let's rock' attitude.",
+  "when_not_to_use": "There are rarely bad times to use this emoji, as it is overwhelmingly positive and energetic.",
+
+  "unicode_name": "GUITAR",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F3B8",
+  "shortcodes": [":guitar:"],
+
+  "related_emojis": [
+    "sign-of-the-horns",
+    "musical-notes",
+    "drum"
+  ],
+
+  "detailed_meaning": [
+    "The Guitar emoji 🎸 shows a solid-body electric guitar. It is the visual embodiment of modern music, performance, and the 'rockstar' lifestyle.",
+    "Because music is deeply emotional, this emoji is often used to convey excitement, passion, and high energy rather than just the literal instrument."
+  ],
+
+  "real_life_usage": [
+    "Used heavily on Spotify and Apple Music playlists.",
+    "Used by musicians to announce new songs or tour dates.",
+    "Used in the phrase 'Let's rock' before a big event."
+  ],
+
+  "tone_impact": [
+    "It adds a vibrant, loud, and energetic tone to any message.",
+    "It makes the sender seem passionate about their tastes."
+  ],
+
+  "misuse": [
+    "None specifically, though classical music fans might prefer the Violin 🎻."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for discussing weekend plans and music.",
+    "In professional settings, it is often used metaphorically (e.g., 'You are a rockstar for finishing that report 🎸')."
+  ],
+
+  "platform_appearance": [
+    "Apple and Google use a classic red electric guitar. WhatsApp uses a slightly more rounded, reddish-brown guitar."
+  ]
+}

@@ -1,106 +1,101 @@
 {
-  "slug": "smiling-face-with-big-eyes",
-  "emoji": "😃",
-  "name": "Smiling Face with Big Eyes",
+  "slug": "smiling-face-with-smiling-eyes",
+  "emoji": "😊",
+  "name": "Smiling Face with Smiling Eyes",
   "category": "Joy",
-
-  "meaning": "The Smiling Face with Big Eyes emoji represents happiness, excitement, and a bright, enthusiastic emotional state. It conveys a more energetic and expressive form of joy than a simple, closed-mouth smile.",
-
+  "meaning": "The Smiling Face with Smiling Eyes emoji depicts a yellow face with a warm, genuine smile, rosy cheeks, and happy, closed eyes. It represents pure happiness, warmth, gratitude, friendliness, and affection.",
   "usage_examples": [
-    "I’m so excited about this 😃",
-    "That sounds really fun 😃",
-    "Great to see you here 😃"
+    "Thank you so much for the beautiful gift 😊",
+    "Just finished my last exam, feeling so relieved 😊📚",
+    "Have a wonderful day everyone! 😊✨"
   ],
-
   "chat_examples": [
     {
-      "context": "Excited response",
-      "person_a": "Guess what? We’re going on a trip!",
-      "person_b": "That’s amazing 😃"
+      "context": "Gratitude",
+      "person_a": "I left some coffee on your desk for when you get in!",
+      "person_b": "You are the absolute best, thank you! 😊☕"
     },
     {
-      "context": "Friendly enthusiasm",
-      "person_a": "Did you enjoy the event?",
-      "person_b": "Yes, it was awesome 😃"
+      "context": "Warm Greeting",
+      "person_a": "Hey! It has been so long, how are you?",
+      "person_b": "I'm doing great! It's so nice to hear from you 😊"
     },
     {
-      "context": "Positive reaction",
-      "person_a": "We got the results today",
-      "person_b": "I’m really happy to hear that 😃"
+      "context": "Satisfaction",
+      "person_a": "Did you like the dinner?",
+      "person_b": "It was delicious. I am so full and happy 😊"
     }
   ],
-
-  "fun_fact": "😃 is incredibly expressive and often feels a bit more 'awake' and eager than the standard grinning face, making it the perfect emoji to show that you are paying close attention and loving what you hear!",
-
+  "fun_fact": "Because the eyes are smiling (crinkled up in a 'smize'), this emoji is psychologically perceived as far more genuine and trustworthy than the standard Slightly Smiling Face 🙂, which is frequently used to convey sarcasm or passive-aggressiveness.",
   "faqs": [
     {
-      "q": "What does the 😃 Smiling Face with Big Eyes emoji mean?",
-      "a": "It represents happy excitement, enthusiasm, and cheerful energy."
+      "q": "What does the 😊 Smiling Face with Smiling Eyes emoji mean?",
+      "a": "It means genuine happiness, warmth, gratitude, friendliness, and sincere affection."
     },
     {
-      "q": "Is 😃 more expressive than 😀?",
-      "a": "Yes, the wider eyes in 😃 convey stronger enthusiasm and a more alert sense of excitement."
+      "q": "How is 😊 different from 🙂?",
+      "a": "The Slightly Smiling Face 🙂 has open, blank eyes and can seem passive-aggressive or fake. The 😊 has closed, 'smiling' eyes and rosy cheeks, making it feel completely sincere and warm."
     },
     {
-      "q": "Can 😃 be used as a reaction?",
-      "a": "Yes, it is commonly used to eagerly react to good news or fun plans."
+      "q": "Is the 😊 emoji romantic?",
+      "a": "It can be! While it isn't as intense as a red heart, it is heavily used in the early stages of dating to show warm affection and interest without being overly aggressive."
     },
     {
-      "q": "Is 😃 appropriate for work chats?",
-      "a": "It is fantastic for informal or friendly professional communication."
+      "q": "Can I use 😊 in professional emails?",
+      "a": "Yes, it is one of the safest and most popular emojis for the workplace. It adds a polite, warm tone to an email without seeming unprofessional."
     },
     {
-      "q": "Does 😃 imply eagerness?",
-      "a": "Yes, the wide eyes strongly suggest an upbeat eagerness or readiness."
+      "q": "What do the rosy cheeks mean?",
+      "a": "The rosy cheeks indicate a slight blush, representing modesty, feeling flattered, or experiencing a heartwarming, wholesome moment."
     },
     {
-      "q": "Is 😃 suitable for social media?",
-      "a": "Yes, it is widely used in positive captions and encouraging comments."
+      "q": "When was the 😊 emoji added?",
+      "a": "It is one of the original emojis, approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "Why do people use it to say 'thank you'?",
+      "a": "It acts as a digital polite nod or a warm, appreciative smile. It softens text messages to ensure they sound grateful rather than demanding or robotic."
+    },
+    {
+      "q": "What emojis pair well with 😊?",
+      "a": "Sparkles ✨ (for extra positivity), Red Heart ❤️ (for deep affection), and Folded Hands 🙏 (for sincere gratitude)."
     }
   ],
-
-  "when_to_use": "Use this emoji when expressing excitement, eagerness, warm enthusiasm, and highly positive reactions.",
-  "when_not_to_use": "Avoid using it in serious, sad, or sensitive discussions where high-energy happiness may feel completely inappropriate.",
-
-  "unicode_name": "SMILING FACE WITH OPEN MOUTH",
+  "when_to_use": "Use this when you want to express genuine, warm happiness, say 'thank you' sincerely, or add a polite and friendly tone to a text message.",
+  "when_not_to_use": "Avoid using it in extremely serious or somber situations where a smiling face of any kind would be inappropriate.",
+  "unicode_name": "SMILING FACE WITH SMILING EYES",
   "unicode_version": "Unicode 6.0",
-  "codepoint": "U+1F603",
-  "shortcodes": [":smiley:"],
-
+  "codepoint": "U+1F60A",
+  "shortcodes": [
+    ":blush:",
+    ":smile:"
+  ],
   "related_emojis": [
-    "grinning-face",
-    "smiling-face-with-smiling-eyes",
-    "beaming-face-with-smiling-eyes"
+    "slightly-smiling-face",
+    "smiling-face-with-hearts",
+    "red-heart"
   ],
-
   "detailed_meaning": [
-    "The Smiling Face with Big Eyes emoji 😃 features a wide, open-mouthed smile and distinctly large, oval-shaped eyes. It represents an elevated state of joy, moving past simple contentment into active excitement.",
-    "The wide eyes give the impression of being highly alert, fascinated, and eager to engage with the topic."
+    "The Smiling Face with Smiling Eyes emoji 😊 features a classic yellow face with a gentle, curved smile, rosy red blushes on the cheeks, and happy, crescent-shaped eyes.",
+    "It is the digital equivalent of a warm hug. It lacks the explosive excitement of a laughing face, replacing it with a quiet, contented, and deeply genuine sense of joy and gratitude."
   ],
-
   "real_life_usage": [
-    "It is frequently used to show enthusiastic agreement when making plans, like 'I would love to go to dinner! 😃'.",
-    "People use it when sharing highly anticipated personal updates, or to warmly welcome someone into a group chat.",
-    "It is also a staple for reacting to impressive photos or exciting life changes from friends."
+    "Used at the end of polite work emails to soften the tone.",
+    "Used when texting a crush to show gentle interest and happiness.",
+    "Used to graciously accept compliments or say 'thank you'."
   ],
-
   "tone_impact": [
-    "This emoji sets an upbeat, highly approachable, and eager tone.",
-    "It makes the sender appear energetic, positive, and fully invested in the conversation."
+    "It adds a soft, warm, sincere, and deeply friendly tone.",
+    "It neutralizes any potential passive-aggressiveness in a text message, assuring the reader that the sender is truly happy."
   ],
-
   "misuse": [
-    "Using it to deliver negative feedback or bad news creates a jarring, almost manic contrast that will confuse or upset the recipient.",
-    "Overusing it in a single paragraph can make the sender seem a bit overwhelmingly enthusiastic or hyperactive."
+    "Rarely misused, though it is occasionally confused with the Flushed Face 😳, which indicates deep embarrassment rather than pure, warm joy."
   ],
-
   "professional_vs_casual": [
-    "In casual settings, it is perfect for showing your friends that you are fully on board with their ideas.",
-    "In a professional setting, it is highly useful. It shows eager compliance and positivity when taking on a new task or agreeing with a manager's suggestion, making you look like a great team player."
+    "In casual settings, it is a daily staple for positive interactions and thanking friends.",
+    "In professional settings, it is highly appropriate and frequently used in B2B and internal team communication to maintain a friendly, approachable culture."
   ],
-
   "platform_appearance": [
-    "It universally features a yellow face with a wide, toothy smile and large, open, oval eyes.",
-    "Apple and Google maintain a very bright and eager look, while Samsung's version has slightly thicker eyebrows, giving it an extra touch of expressive excitement."
+    "Universally recognized. Almost all platforms feature the signature closed 'smiling' eyes and red rosy cheeks to distinguish it from standard smiley faces."
   ]
 }

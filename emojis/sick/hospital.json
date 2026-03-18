@@ -1,0 +1,112 @@
+{
+  "slug": "hospital",
+  "emoji": "🏥",
+  "name": "Hospital",
+  "category": "Sick",
+
+  "meaning": "The Hospital emoji depicts a medical building with a large red cross on the front. It represents healthcare, visiting a doctor, emergencies, working in the medical field, or recovering from a major illness or surgery.",
+
+  "usage_examples": [
+    "Heading to the ER to get these stitches looked at 🏥",
+    "My sister just had her baby! Everyone is healthy 🏥🍼",
+    "First day of my nursing residency! 🏥🩺"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Medical Emergency",
+      "person_a": "Why weren't you at work today?",
+      "person_b": "I broke my arm skiing. Stuck in the waiting room 🏥"
+    },
+    {
+      "context": "Healthcare Workers",
+      "person_a": "When does your shift end?",
+      "person_b": "It's a 12-hour shift today. Still at the clinic 🏥"
+    },
+    {
+      "context": "Good News / Recovery",
+      "person_a": "How did your dad's surgery go?",
+      "person_b": "Perfectly! We are bringing him home tomorrow 🏥❤️"
+    }
+  ],
+
+  "fun_fact": "The cross symbol on the building is the internationally recognized symbol for medical aid, heavily popularized by the International Red Cross movement.",
+
+  "faqs": [
+    {
+      "q": "What does the 🏥 Hospital emoji mean?",
+      "a": "It means medical care, going to the doctor, emergencies, or the healthcare profession."
+    },
+    {
+      "q": "Is the 🏥 emoji used for good or bad news?",
+      "a": "It can be both! It is used for emergencies and illnesses, but also for joyous occasions like the birth of a baby or successful surgeries."
+    },
+    {
+      "q": "Who uses the 🏥 emoji the most?",
+      "a": "Nurses, doctors, medical students, and healthcare professionals frequently use it in their bios or when talking about their shifts."
+    },
+    {
+      "q": "Does 🏥 mean clinic?",
+      "a": "Yes, it represents any type of official medical building, from a massive city hospital to a small local clinic or urgent care."
+    },
+    {
+      "q": "Can 🏥 represent mental health care?",
+      "a": "Yes, it is often used to discuss therapy, psychiatric facilities, or taking time off work to focus on mental health recovery."
+    },
+    {
+      "q": "Why is there an 'H' on some hospital emojis?",
+      "a": "Some platforms (like older Windows versions) use a blue 'H' instead of a red cross to comply with regional symbols for hospitals."
+    },
+    {
+      "q": "When was the hospital emoji added?",
+      "a": "It was approved as part of Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🏥?",
+      "a": "Face with Medical Mask 😷, Pill 💊, and Syringe 💉."
+    }
+  ],
+
+  "when_to_use": "Use this to update friends about an injury, announce the birth of a child, or talk about your job as a healthcare professional.",
+  "when_not_to_use": "Avoid using it casually as a joke (e.g., 'This workout put me in the 🏥') if you are talking to someone who genuinely worries about your health easily.",
+
+  "unicode_name": "HOSPITAL",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F3E5",
+  "shortcodes": [":hospital:"],
+
+  "related_emojis": [
+    "face-with-medical-mask",
+    "pill",
+    "syringe"
+  ],
+
+  "detailed_meaning": [
+    "The Hospital emoji 🏥 shows a multi-story building prominently displaying a large red cross or the letter 'H'. It is the ultimate symbol of the medical infrastructure.",
+    "While buildings are usually static emojis, the hospital carries heavy emotional weight, ranging from the fear of injury to the joy of healing and bringing new life into the world."
+  ],
+
+  "real_life_usage": [
+    "Used to update family group chats about the status of a loved one.",
+    "Used by new parents checking in for delivery.",
+    "Used to celebrate 'Nurses Week' and front-line medical workers."
+  ],
+
+  "tone_impact": [
+    "It adds a serious, urgent, or deeply caring tone.",
+    "It signals that the topic is focused on health, safety, and wellbeing."
+  ],
+
+  "misuse": [
+    "Jokingly telling someone they 'need to go to the 🏥' during an argument can be seen as an aggressive insult regarding their mental state."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is essential for medical life updates.",
+    "In professional settings, it is the standard way to communicate a medical leave of absence to HR or a manager."
+  ],
+
+  "platform_appearance": [
+    "Most platforms show a white or cream building with a red cross. Apple's version includes a heart inside the cross."
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "slug": "smiling-face-with-tear",
+  "emoji": "🥲",
+  "name": "Smiling Face with Tear",
+  "category": "Joy",
+  "meaning": "The Smiling Face with Tear emoji depicts a yellow face with a gentle smile and a single tear rolling down its cheek. It represents bittersweet feelings, masking pain, feeling proud but emotional, or smiling through a tough situation.",
+  "usage_examples": [
+    "I am doing totally fine today 🥲",
+    "Watching my best friend get married today, I'm a mess 🥲💍",
+    "My rent just went up again, love that for me 🥲"
+  ],
+  "chat_examples": [
+    {
+      "context": "Smiling Through Pain",
+      "person_a": "Did you finish all that extra work your boss gave you?",
+      "person_b": "Yes, it only took me 6 hours of unpaid overtime 🥲"
+    },
+    {
+      "context": "Bittersweet Pride",
+      "person_a": "I can't believe it's our last day of college.",
+      "person_b": "I know. I'm so happy but so sad at the same time 🥲"
+    },
+    {
+      "context": "Sarcasm / Coping",
+      "person_a": "I accidentally dropped my new phone and the screen shattered.",
+      "person_b": "Oh no! Are you okay?",
+      "person_a": "Everything is great. Just fantastic 🥲"
+    }
+  ],
+  "fun_fact": "This emoji perfectly captures the famous 'This is Fine' internet meme, where a cartoon dog sits in a room burning with fire, smiling and pretending everything is okay.",
+  "faqs": [
+    {
+      "q": "What does the 🥲 Smiling Face with Tear emoji mean?",
+      "a": "It means smiling through pain, experiencing a bittersweet moment, or masking your true sadness with a brave face."
+    },
+    {
+      "q": "What is the difference between 🥲 and 🥹?",
+      "a": "The 🥲 (Single Tear) implies struggling, hiding pain, or coping. The 🥹 (Holding Back Tears) implies pure, overwhelming joy, pride, or feeling deeply touched."
+    },
+    {
+      "q": "Is the 🥲 emoji used sarcastically?",
+      "a": "Yes, heavily! People use it to say 'I am completely fine' when they are actually incredibly stressed, broke, or overwhelmed."
+    },
+    {
+      "q": "Can 🥲 mean you are proud?",
+      "a": "Absolutely. It is a great emoji for bittersweet milestones, like watching your kids grow up or moving away from your hometown."
+    },
+    {
+      "q": "Does 🥲 mean 'relieved'?",
+      "a": "Sometimes. It can represent the feeling of barely surviving a difficult task, wiping away a tear of relief after the stress is over."
+    },
+    {
+      "q": "Is the 🥲 emoji sad?",
+      "a": "It is a complex mix of emotions. It acknowledges sadness or hardship, but the smile shows resilience."
+    },
+    {
+      "q": "When was the smiling tear emoji added?",
+      "a": "It was added relatively recently in Unicode 13.0 in 2020, perfectly timing the global feelings of the pandemic."
+    },
+    {
+      "q": "What emojis pair well with 🥲?",
+      "a": "Slightly Smiling Face 🙂 (for passive-aggression), Crying Face 😢 (for actual sadness), and Face Holding Back Tears 🥹 (for pride)."
+    }
+  ],
+  "when_to_use": "Use this to react to minor inconveniences with humor, to express feeling bittersweet about a life change, or to sarcastically pretend everything is fine.",
+  "when_not_to_use": "Avoid using it for genuine, severe tragedy, as the smile makes it look like you are taking the pain lightly.",
+  "unicode_name": "SMILING FACE WITH TEAR",
+  "unicode_version": "Unicode 13.0",
+  "codepoint": "U+1F972",
+  "shortcodes": [
+    ":smiling_face_with_tear:"
+  ],
+  "related_emojis": [
+    "face-holding-back-tears",
+    "slightly-smiling-face",
+    "crying-face"
+  ],
+  "detailed_meaning": [
+    "The Smiling Face with Tear emoji 🥲 features a gentle, unassuming smile contrasted by a single teardrop falling from one eye.",
+    "It is the ultimate symbol of emotional resilience. It represents the human ability to put on a brave face, find humor in bad situations, and push through adversity while acknowledging that things are genuinely difficult."
+  ],
+  "real_life_usage": [
+    "Used when looking at your bank account after paying bills.",
+    "Used to congratulate a coworker who got promoted and is leaving your team.",
+    "Used to downplay personal stress in a group chat."
+  ],
+  "tone_impact": [
+    "It adds a deeply relatable, bittersweet, and sarcastically resilient tone.",
+    "It allows the sender to complain without sounding overly negative."
+  ],
+  "misuse": [
+    "None, it is widely understood as a complex, coping emoji."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for bonding over shared struggles.",
+    "In professional settings, it can be used humorously with close colleagues to survive a chaotic workday."
+  ],
+  "platform_appearance": [
+    "All platforms display a subtle smile and a single blue tear, usually on the left side of the face."
+  ]
+}
