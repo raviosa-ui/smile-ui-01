@@ -2,70 +2,200 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <title>{{PAGE_TITLE}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
 
+  <title>{{EMOJI}} {{EMOJI_NAME}} Emoji Meaning | SmileyMeaning</title>
   <meta name="description" content="{{META_DESCRIPTION}}" />
   <link rel="canonical" href="{{CANONICAL_URL}}" />
 
-  <meta property="og:title" content="{{OG_TITLE}}" />
+  <meta property="og:title" content="{{EMOJI}} {{EMOJI_NAME}} Emoji Meaning" />
   <meta property="og:description" content="{{OG_DESCRIPTION}}" />
   <meta property="og:url" content="{{CANONICAL_URL}}" />
   <meta property="og:type" content="article" />
 
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="{{TWITTER_TITLE}}" />
+  <meta name="twitter:title" content="{{EMOJI}} {{EMOJI_NAME}} Emoji Meaning" />
   <meta name="twitter:description" content="{{TWITTER_DESCRIPTION}}" />
 
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-
-  <!-- Favicons -->
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
+  
+  <link rel="stylesheet" href="/static/style.css" />
 
-  <!-- GLOBAL_HEAD_INJECT -->
-</head>
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NJ2WQ8LH');</script>
+  </head>
 
-<body>
-<!-- GLOBAL_BODY_TOP_INJECT -->
+<body class="emoji-page emotion-{{CATEGORY}}">
 
-<main>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ2WQ8LH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <a href="/">😊 SmileyMeaning</a>
+      </div>
+      <nav class="top-nav">
+        <a href="/all-emojis/">📋 All Emojis</a>
+        <a href="/quiz/">🧩 Quiz</a>
+        <a href="/emoji-mixer/">🎛️ Emoji Mixer</a>
+        <a href="/emoji-combo/">➕ Emoji Combo</a>
+        <a href="/emoji-history/">📖 History</a>
+        <a href="/trending-emojis/">🔥 Trending Emojis</a>
+      </nav>
+    </div>
+  </div>
+</header>
 
-<h1>{{H1}}</h1>
+<main class="emoji-container">
 
-<section>
-{{INTRO_MEANING}}
-</section>
+  <section class="emoji-hero">
+    <div class="emoji-big">{{EMOJI}}</div>
+    
+    <button class="copy-emoji-btn" onclick="copyThisEmoji('{{EMOJI}}')">
+      📋 Copy {{EMOJI_NAME}} Emoji
+    </button>
 
+    <h1>{{EMOJI}} {{EMOJI_NAME}} Emoji Meaning</h1>
+    <div class="emoji-meaning-tight">
+      {{INTRO_MEANING}}
+    </div>
+  </section>
 
-<section>
-<h2>When to use it</h2>
-<p>{{WHEN_TO_USE}}</p>
+  <section class="emoji-section">
+    <h2>Chat examples</h2>
+    {{CHAT_EXAMPLES}}
+  </section>
 
-<h2>When not to use it</h2>
-<p>{{WHEN_NOT_TO_USE}}</p>
-</section>
+  <section class="emoji-section">
+    <h2>How people use this emoji</h2>
+    {{USAGE_EXAMPLES}}
+  </section>
 
-<section>
-<h2>Unicode and technical information</h2>
-{{UNICODE_INFO}}
-</section>
+  <section class="emoji-section fun-fact">
+    <h2>Fun fact</h2>
+    {{FUN_FACT}}
+  </section>
 
-<section>
-<h2>Platform appearance</h2>
-{{PLATFORM_DISCLAIMER}}
-</section>
+  <section class="emoji-section faq">
+    <h2>Frequently asked questions</h2>
+    {{FAQ}}
+  </section>
 
+  <section class="emoji-section">
+    <h2>Emoji meaning in detail</h2>
+    {{DETAILED_MEANING}}
+  </section>
 
-<section>
-<h2>Related emojis</h2>
-{{RELATED_EMOJIS}}
-</section>
+  <section class="emoji-section">
+    <h2>Real-life usage scenarios</h2>
+    {{REAL_LIFE_USAGE}}
+  </section>
+
+  <section class="emoji-section">
+    <h2>How this emoji affects tone and emotion</h2>
+    {{TONE_IMPACT}}
+  </section>
+
+  <section class="emoji-section">
+    <h2>Professional vs casual usage</h2>
+    {{PROFESSIONAL_VS_CASUAL}}
+  </section>
+
+  <section class="emoji-section split">
+    <div>
+      <h3>When to use</h3>
+      <p>{{WHEN_TO_USE}}</p>
+    </div>
+    <div>
+      <h3>When not to use</h3>
+      <p>{{WHEN_NOT_TO_USE}}</p>
+    </div>
+  </section>
+
+  <section class="emoji-section warning">
+    <h2>Common mistakes and misuse</h2>
+    {{MISUSE}}
+  </section>
+
+  <section class="emoji-section info">
+    <h2>Unicode and technical information</h2>
+    {{UNICODE_INFO}}
+  </section>
+
+  <section class="emoji-section">
+    <h2>Platform appearance</h2>
+    {{PLATFORM_DISCLAIMER}}
+  </section>
+
+  <section class="emoji-section">
+    <h2>Related emojis</h2>
+    {{RELATED_EMOJIS}}
+  </section>
+
+  <div id="copyToast" class="copy-toast">Copied to clipboard!</div>
 
 </main>
 
-<!-- GLOBAL_BODY_BOTTOM_INJECT -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 SmileyMeaning.com</p>
+    <nav class="footer-links">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/terms/">Terms</a>
+      <a href="/cookie-policy/">Cookie Policy</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTerm",
+  "name": "{{EMOJI_NAME}} Emoji",
+  "description": "{{JSONLD_DESCRIPTION}}",
+  "url": "{{CANONICAL_URL}}"
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
+
+<script>
+  // 1. Initialize Twemoji with Lazy Loading
+  document.addEventListener('DOMContentLoaded', function() {
+    twemoji.parse(document.body, {
+      base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
+      folder: 'svg',
+      ext: '.svg',
+      attributes: function(icon, variant) {
+        return { loading: 'lazy' }; 
+      }
+    });
+  });
+
+  // 2. Copy Emoji Function
+  function copyThisEmoji(emojiChar) {
+    navigator.clipboard.writeText(emojiChar).then(() => {
+      const toast = document.getElementById('copyToast');
+      toast.innerText = `Copied ${emojiChar} to clipboard!`;
+      toast.classList.add('show');
+      
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 2000);
+    }).catch(err => {
+      console.error('Failed to copy emoji: ', err);
+    });
+  }
+</script>
 </body>
 </html>
