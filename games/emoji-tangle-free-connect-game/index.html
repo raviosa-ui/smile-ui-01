@@ -167,12 +167,11 @@
       height: 70vh; 
       min-height: 500px;
       background-color: #fdfdfd;
-      /* Graph Paper Pattern */
       background-image: 
         linear-gradient(rgba(37, 117, 252, 0.1) 1px, transparent 1px),
         linear-gradient(90deg, rgba(37, 117, 252, 0.1) 1px, transparent 1px);
       background-size: 20px 20px;
-      touch-action: none; 
+      touch-action: none; /* Critical for mobile touch drawing */
       cursor: crosshair;
     }
     
@@ -188,8 +187,7 @@
     
     #draw-canvas {
       z-index: 11;
-      /* This is toggled via JS so you can click emojis when needed */
-      pointer-events: auto; 
+      pointer-events: auto; /* Allows touching the canvas to draw */
     }
 
     /* NODES (Emojis) */
@@ -364,6 +362,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div id="game-board">
       <canvas id="main-canvas"></canvas>
       <canvas id="draw-canvas"></canvas>
+      
       <div id="game-modal">
         <h2 id="modal-title">You Win!</h2>
         <p id="modal-desc">Great job connecting all emojis.</p>
@@ -391,11 +390,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <script>
   /* --- GAME LOGIC --- */
-  
-  // Emoji Pool
   const emojiPool = ["🎃","👽","👻","🤖","💩","🤡","🐶","🐱","🦊","🐼","🐨","🐯","🦁","🐮","🐷","🐸","🐵","🐔","🦄","🦖","🐙","🦈"];
   
-  // Game State
   let mode = 1;
   let p1Name = "Player 1";
   let p2Name = "Player 2";
@@ -406,14 +402,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   let currentNodeId = 1;
   let targetNodeId = null;
   
-  let phase = "pick"; // 'pick' or 'draw'
-  let currentPlayerTurn = 1; // 1 or 2
+  let phase = "pick"; 
+  let currentPlayerTurn = 1; 
   
-  let committedPoints = []; // Array of {x, y, r}
+  let committedPoints = []; 
   let currentPath = []; 
   let isDrawing = false;
   let baseThickness = 3;
   let currentThickness = 3;
+  let currentLineColor = "#2575fc";
   
   // DOM Elements
   const setupScreen = document.getElementById('setup-screen');
@@ -427,13 +424,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   const statusSub = document.getElementById('status-sub');
   const modal = document.getElementById('game-modal');
 
-  // UI Toggles
+  // Toggles
   function togglePlayerInputs() {
     mode = parseInt(document.getElementById('mode-select').value);
     document.getElementById('player-names').style.display = mode === 2 ? 'flex' : 'none';
   }
 
-  // Cross-Platform Full Screen (Including iOS Fallback)
   function toggleFullScreen() {
     if (document.fullscreenEnabled || document.webkitFullscreenEnabled) {
       if (!document.fullscreenElement && !document.webkitFullscreenElement) {
@@ -447,7 +443,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         else if(document.webkitExitFullscreen) document.webkitExitFullscreen();
       }
     } else {
-      // Fallback for iOS Safari which doesn't support requestFullscreen
       gameScreen.classList.toggle('ios-fullscreen');
     }
   }
@@ -462,7 +457,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   // Initialization
   function startGame() {
-    // Read Settings
     mode = parseInt(document.getElementById('mode-select').value);
     p1Name = document.getElementById('p1-name').value || "Player 1";
     p2Name = document.getElementById('p2-name').value || "Player 2";
@@ -470,7 +464,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if(totalNodes < 10) totalNodes = 10;
     if(totalNodes > 20) totalNodes = 20;
 
-    // Reset State
     nodes = [];
     unvisited = [];
     committedPoints = [];
@@ -485,19 +478,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     gameScreen.style.display = 'block';
     modal.style.display = 'none';
 
-    // Set Canvas Internal Resolution
     const rect = board.getBoundingClientRect();
     mainCanvas.width = rect.width;
     mainCanvas.height = rect.height;
     drawCanvas.width = rect.width;
     drawCanvas.height = rect.height;
 
-    // Remove old nodes
+    // Clear previous
     document.querySelectorAll('.node').forEach(n => n.remove());
+    ctxMain.clearRect(0, 0, mainCanvas.width, mainCanvas.height);
+    ctxDraw.clearRect(0, 0, drawCanvas.width, drawCanvas.height);
 
     generateNodes(rect.width, rect.height);
-    
-    // Parse Twemoji
     twemoji.parse(board, { folder: 'svg', ext: '.svg' });
 
     if(mode === 1) {
@@ -525,9 +517,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         placed = true;
         for(let n of nodes) {
           let dist = Math.hypot(n.x - x, n.y - y);
-          if(dist < 70) { 
-            placed = false; break;
-          }
+          if(dist < 70) { placed = false; break; }
         }
         attempts++;
       }
@@ -546,22 +536,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       div.style.top = y + 'px';
       div.innerHTML = `<span class="emoji">${nodeObj.emoji}</span><span class="number-badge">${i}</span>`;
       
-      // Node click for 2-Player mode
       div.onclick = () => handleNodeClick(i);
-      
       board.appendChild(div);
     }
   }
-
-  // --- GAME FLOW ---
   
   function assignRandomTarget() {
     if(unvisited.length === 0) { winGame(); return; }
     
     const rIndex = Math.floor(Math.random() * unvisited.length);
     targetNodeId = unvisited[rIndex];
-    
     document.getElementById('node-' + targetNodeId).classList.add('target');
+    
+    currentLineColor = getRandomColor();
     updateStatusUI();
   }
 
@@ -572,12 +559,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     targetNodeId = id;
     document.getElementById('node-' + id).classList.add('target');
     
+    currentLineColor = getRandomColor();
     phase = 'draw';
     updateStatusUI();
   }
 
   function updateStatusUI() {
-    // Critical Fix: Toggle pointer-events on the canvas so you can click emojis during "pick" phase
+    // When it's time to draw, canvas blocks pointer events so it registers touch perfectly.
+    // When it's time to pick, canvas lets clicks pass through to the emojis beneath it.
     if(phase === 'draw') {
       drawCanvas.style.pointerEvents = 'auto';
     } else {
@@ -585,26 +574,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     }
 
     if(mode === 1) {
-      statusMain.innerText = `Connect ${currentNodeId} to ${targetNodeId}`;
-      statusSub.innerText = "Don't cross the lines! Draw carefully.";
+      statusMain.innerText = `Connect Emoji ${currentNodeId} to ${targetNodeId}`;
+      statusSub.innerText = "Touch/Click anywhere to auto-start the line from Emoji " + currentNodeId + "!";
     } else {
       let activeName = currentPlayerTurn === 1 ? p1Name : p2Name;
       let otherName = currentPlayerTurn === 1 ? p2Name : p1Name;
       
       if(phase === 'pick') {
-        statusMain.innerText = `${activeName}, pick the next emoji!`;
-        statusSub.innerText = "Tap any unvisited emoji to set the target.";
+        statusMain.innerText = `${activeName}, tap an emoji!`;
+        statusSub.innerText = "Pick the next target for the other player to connect to.";
       } else {
         statusMain.innerText = `${otherName}, draw the line!`;
-        statusSub.innerText = `Connect ${currentNodeId} to ${targetNodeId} without touching existing lines.`;
+        statusSub.innerText = `Touch anywhere to connect Emoji ${currentNodeId} to ${targetNodeId}.`;
       }
     }
   }
 
-  // --- DRAWING & COLLISION ---
-
+  // --- DRAWING & COLLISION ENGINE ---
   function setupInputListeners() {
-    // Use passive: false to allow e.preventDefault() on touch devices
     drawCanvas.addEventListener('touchstart', handleStart, {passive: false});
     window.addEventListener('touchmove', handleMove, {passive: false});
     window.addEventListener('touchend', handleEnd);
@@ -639,43 +626,47 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function handleStart(e) {
     if(phase !== 'draw' || !targetNodeId) return;
     
+    // NEW LOGIC: Instantly anchor the line to the current node, no matter where they touch!
+    isDrawing = true;
     const pos = getCoords(e);
     const cNode = nodes.find(n => n.id === currentNodeId);
     
-    // Check if drawing started near the current active node
-    if(Math.hypot(pos.x - cNode.x, pos.y - cNode.y) < 60) {
-      isDrawing = true;
-      currentPath = [pos];
-      
-      ctxDraw.lineWidth = currentThickness;
-      ctxDraw.lineCap = 'round';
-      ctxDraw.lineJoin = 'round';
-      ctxDraw.strokeStyle = getRandomColor();
-      
-      ctxDraw.beginPath();
-      ctxDraw.moveTo(pos.x, pos.y);
-    }
+    // The line officially starts from the center of the current emoji
+    currentPath = [{x: cNode.x, y: cNode.y}, pos];
+    
+    ctxDraw.lineWidth = currentThickness;
+    ctxDraw.lineCap = 'round';
+    ctxDraw.lineJoin = 'round';
+    ctxDraw.strokeStyle = currentLineColor;
+    
+    ctxDraw.beginPath();
+    ctxDraw.moveTo(cNode.x, cNode.y);
+    ctxDraw.lineTo(pos.x, pos.y);
+    ctxDraw.stroke();
+    
+    // Check if the auto-jump from the node to their finger crossed a line
+    checkInstantCollision(cNode.x, cNode.y, pos.x, pos.y);
   }
 
   function handleMove(e) {
     if(!isDrawing) return;
-    if(e.cancelable) e.preventDefault(); // Prevent scrolling on mobile while drawing
+    if(e.cancelable) e.preventDefault(); 
     
     const pos = getCoords(e);
     
     ctxDraw.lineTo(pos.x, pos.y);
     ctxDraw.stroke();
     
-    // Collision Detection (Against permanent lines)
+    // Check against permanent lines
     for(let cp of committedPoints) {
       let dist = Math.hypot(pos.x - cp.x, pos.y - cp.y);
       if(dist < (currentThickness/2 + cp.r)) {
-        gameOver("You crossed a line!");
+        gameOver("You hit a drawn line!");
         return;
       }
     }
     
-    // Self Collision (Checking path older than 20 frames)
+    // Check against itself (looping)
     if(currentPath.length > 20) {
       for(let i=0; i < currentPath.length - 20; i++) {
         let p = currentPath[i];
@@ -697,19 +688,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     let lastPos = currentPath[currentPath.length-1];
     const tNode = nodes.find(n => n.id === targetNodeId);
     
-    // Did they reach the target node?
+    // Check if they successfully dragged to the target
     if(Math.hypot(lastPos.x - tNode.x, lastPos.y - tNode.y) < 60) {
       commitLine();
     } else {
-      // Failed to reach target, wipe temporary line
+      // Failed to reach target, wipe temporary line and let them try again
       ctxDraw.clearRect(0,0, drawCanvas.width, drawCanvas.height);
       currentPath = [];
-      statusSub.innerText = "Line must end at the glowing target! Try again.";
+      statusSub.innerText = "You missed! Drag your finger all the way to Emoji " + targetNodeId + " to connect it.";
+    }
+  }
+  
+  function checkInstantCollision(x1, y1, x2, y2) {
+    // Basic check for the initial jump to the finger to stop cheating
+    for(let cp of committedPoints) {
+      let dist = Math.hypot(x2 - cp.x, y2 - cp.y);
+      if(dist < (currentThickness/2 + cp.r)) {
+        gameOver("Your starting touch landed on an existing line!");
+      }
     }
   }
 
   function commitLine() {
-    // Save to permanent canvas
     ctxMain.lineWidth = currentThickness;
     ctxMain.lineCap = 'round';
     ctxMain.lineJoin = 'round';
@@ -719,14 +719,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     ctxMain.moveTo(currentPath[0].x, currentPath[0].y);
     for(let i=1; i<currentPath.length; i++) {
       ctxMain.lineTo(currentPath[i].x, currentPath[i].y);
-      // Save point for future collision checks
       committedPoints.push({ x: currentPath[i].x, y: currentPath[i].y, r: currentThickness/2 });
     }
     ctxMain.stroke();
     
     ctxDraw.clearRect(0,0, drawCanvas.width, drawCanvas.height);
     
-    // Update Node UI
     document.getElementById('node-' + currentNodeId).className = 'node visited';
     document.getElementById('node-' + targetNodeId).className = 'node current';
     
@@ -734,14 +732,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     unvisited = unvisited.filter(id => id !== targetNodeId);
     targetNodeId = null;
     
-    // Increase Difficulty (Pen gets thicker)
-    currentThickness += 1.5;
+    currentThickness += 1.5; // Make it harder!
     
-    // Check Win
     if(unvisited.length === 0) {
       winGame();
     } else {
-      // Next Turn
       if(mode === 1) {
         assignRandomTarget();
       } else {
@@ -758,7 +753,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     
     let loserName = "You";
     if(mode === 2) {
-      // In 2-player mode, the person currently drawing is the loser
       loserName = currentPlayerTurn === 1 ? p2Name : p1Name; 
     }
     
@@ -775,7 +769,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.getElementById('modal-desc').innerText = winnerText;
     modal.style.display = 'flex';
     
-    // Trigger Confetti Celebration
     confetti({
       particleCount: 150,
       spread: 80,
