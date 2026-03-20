@@ -44,17 +44,50 @@
       border-radius: 16px;
       padding: 40px;
       box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-      text-align: center;
       border-top: 5px solid #2575fc;
     }
     #setup-screen h1 {
       margin-top: 0;
       color: #333;
+      text-align: center;
     }
+    .setup-desc {
+      text-align: center;
+      color: #555;
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+    
+    /* Rules Section */
+    .rules-section {
+      background: #f8f9fa;
+      border-left: 5px solid #ff0080;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: left;
+      margin-bottom: 25px;
+      font-size: 0.95rem;
+      color: #444;
+      line-height: 1.6;
+    }
+    .rules-section h3 {
+      margin-top: 0;
+      color: #333;
+      font-size: 1.3rem;
+    }
+    .rules-section ul {
+      padding-left: 20px;
+      margin-bottom: 0;
+    }
+    .rules-section li {
+      margin-bottom: 10px;
+    }
+
     .setup-group {
       margin: 25px 0;
       text-align: left;
-      background: #f8f9fa;
+      background: #fff;
+      border: 1px solid #eee;
       padding: 20px;
       border-radius: 12px;
     }
@@ -79,6 +112,9 @@
     }
     .player-names input {
       flex: 1;
+    }
+    .start-btn-container {
+      text-align: center;
     }
     .start-btn {
       background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
@@ -126,7 +162,7 @@
       background: #fff;
     }
     .ios-fullscreen #game-board {
-      height: calc(100vh - 75px) !important;
+      height: calc(100vh - 85px) !important;
     }
     
     .game-header {
@@ -140,6 +176,9 @@
     .status-panel {
       flex: 1;
     }
+    .badge-container {
+      margin-bottom: 5px;
+    }
     .level-badge {
       display: inline-block;
       background: #ff0080;
@@ -147,7 +186,16 @@
       border-radius: 20px;
       font-size: 0.85rem;
       font-weight: bold;
-      margin-bottom: 5px;
+    }
+    .score-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      margin-left: 10px;
     }
     .status-text {
       font-size: 1.2rem;
@@ -286,7 +334,7 @@
       display: none;
       position: absolute;
       top: 0; left: 0; width: 100%; height: 100%;
-      background: rgba(255,255,255,0.9);
+      background: rgba(255,255,255,0.95);
       z-index: 100;
       flex-direction: column;
       align-items: center;
@@ -297,21 +345,26 @@
     #modal-title {
       font-size: 2.5rem;
       margin-bottom: 10px;
+      color: #333;
     }
     #modal-desc {
       font-size: 1.2rem;
       color: #555;
       margin-bottom: 25px;
+      max-width: 500px;
+      line-height: 1.5;
     }
 
     /* Native Fullscreen adjustments */
-    :fullscreen #game-board { height: calc(100vh - 70px); }
-    :-webkit-full-screen #game-board { height: calc(100vh - 70px); }
+    :fullscreen #game-board { height: calc(100vh - 85px); }
+    :-webkit-full-screen #game-board { height: calc(100vh - 85px); }
     
     @media (max-width: 600px) {
       .player-names { flex-direction: column; }
-      .game-header { flex-direction: column; text-align: center; gap: 15px; }
+      .game-header { flex-direction: column; text-align: center; gap: 10px; }
       #game-board { height: 60vh; }
+      .badge-container { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+      .score-badge { margin-left: 0; }
     }
   </style>
 </head>
@@ -342,13 +395,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <div id="setup-screen">
     <h1>Emoji Tangle-Free Connect 🕹️</h1>
-    <p>A digital twist on the classic childhood paper game! Connect the numbered emojis without ever crossing a drawn line or touching another emoji.</p>
+    <p class="setup-desc">A digital twist on the classic childhood paper game!</p>
+    
+    <div class="rules-section">
+      <h3>📖 How to Play</h3>
+      <p><strong>Goal:</strong> Connect all the numbered emojis in order without crossing your own line or touching another emoji!</p>
+      <ul>
+        <li><strong>1-Player Mode:</strong> The computer picks the next target for you. Try to survive all 10 levels as the pen gets thicker!</li>
+        <li><strong>2-Player Mode:</strong> A head-to-head battle! Every level is played twice.
+          <ul>
+            <li><strong>Player 1's Turn:</strong> P1 draws the line, while <strong>P2 taps the emojis</strong> to set the targets (try to trap them!). If P1 wins, they get 1 point.</li>
+            <li><strong>Player 2's Turn:</strong> Roles swap! P2 plays the exact same difficulty level to try and match the score, while P1 sets the targets.</li>
+            <li>The player with the most points after Level 10 wins the game!</li>
+          </ul>
+        </li>
+      </ul>
+    </div>
     
     <div class="setup-group">
       <label for="mode-select">Select Game Mode:</label>
       <select id="mode-select" onchange="togglePlayerInputs()">
         <option value="1">1 Player (Computer picks next emoji)</option>
-        <option value="2">2 Players (Challenge a friend)</option>
+        <option value="2">2 Players (Head-to-head battle)</option>
       </select>
       
       <div id="player-names" class="player-names" style="display:none;">
@@ -362,13 +430,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <input type="number" id="node-count" min="10" max="20" value="10">
     </div>
 
-    <button class="start-btn" onclick="startNewGame()">Start Game 🚀</button>
+    <div class="start-btn-container">
+      <button class="start-btn" onclick="startNewGame()">Start Game 🚀</button>
+    </div>
   </div>
 
   <div id="game-screen">
     <div class="game-header">
       <div class="status-panel">
-        <span class="level-badge" id="level-display">Level 1 / 10</span>
+        <div class="badge-container">
+          <span class="level-badge" id="level-display">Level 1 / 10</span>
+          <span class="score-badge" id="score-display" style="display:none;">P1: 0 | P2: 0</span>
+        </div>
         <h2 class="status-text" id="status-main">Get Ready!</h2>
         <p class="status-subtext" id="status-sub">Game is loading...</p>
       </div>
@@ -415,6 +488,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   let mode = 1;
   let p1Name = "Player 1";
   let p2Name = "Player 2";
+  let p1Score = 0;
+  let p2Score = 0;
   let totalNodes = 10;
   
   // Levels System
@@ -429,7 +504,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   let targetNodeId = null;
   
   let phase = "pick"; 
-  let currentPlayerTurn = 1; 
+  let currentSubTurn = 1; // 1 = P1 plays, 2 = P2 plays
   
   let committedPoints = []; 
   let currentPath = []; 
@@ -447,6 +522,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   const statusMain = document.getElementById('status-main');
   const statusSub = document.getElementById('status-sub');
   const levelDisplay = document.getElementById('level-display');
+  const scoreDisplay = document.getElementById('score-display');
   const modal = document.getElementById('game-modal');
   const modalButtons = document.getElementById('modal-buttons');
 
@@ -491,19 +567,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if(totalNodes > 20) totalNodes = 20;
 
     currentLevel = 1;
+    currentSubTurn = 1;
+    p1Score = 0;
+    p2Score = 0;
+    
     setupScreen.style.display = 'none';
     gameScreen.style.display = 'block';
     
+    updateScoreUI();
     startLevel();
     setupInputListeners();
   }
   
-  // Starts or Proceeds to the next level
+  function updateScoreUI() {
+    if (mode === 2) {
+      scoreDisplay.style.display = 'inline-block';
+      scoreDisplay.innerText = `${p1Name}: ${p1Score} | ${p2Name}: ${p2Score}`;
+    } else {
+      scoreDisplay.style.display = 'none';
+    }
+  }
+
+  // Starts or Proceeds to the next level/turn
   function startLevel() {
     modal.style.display = 'none';
     levelDisplay.innerText = `Level ${currentLevel} / ${maxLevels}`;
     
-    // Thickness increases per level
+    // Thickness increases per level (stays same for both sub-turns)
     currentThickness = baseThickness + ((currentLevel - 1) * 2);
 
     nodes = [];
@@ -512,7 +602,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     currentPath = [];
     currentNodeId = 1;
     targetNodeId = null;
-    currentPlayerTurn = 1;
     phase = mode === 1 ? 'draw' : 'pick';
 
     const rect = board.getBoundingClientRect();
@@ -577,7 +666,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   }
   
   function assignRandomTarget() {
-    if(unvisited.length === 0) { checkLevelWin(); return; }
+    if(unvisited.length === 0) { endRound(true); return; }
     
     const rIndex = Math.floor(Math.random() * unvisited.length);
     targetNodeId = unvisited[rIndex];
@@ -608,16 +697,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     if(mode === 1) {
       statusMain.innerText = `Connect Emoji ${currentNodeId} to ${targetNodeId}`;
-      statusSub.innerText = "Touch/Click anywhere to auto-start the line from Emoji " + currentNodeId + "!";
+      statusSub.innerText = `Touch anywhere to auto-start from Emoji ${currentNodeId}!`;
     } else {
-      let activeName = currentPlayerTurn === 1 ? p1Name : p2Name;
-      let otherName = currentPlayerTurn === 1 ? p2Name : p1Name;
+      let activeDrawer = currentSubTurn === 1 ? p1Name : p2Name;
+      let activePicker = currentSubTurn === 1 ? p2Name : p1Name;
       
       if(phase === 'pick') {
-        statusMain.innerText = `${activeName}, tap an emoji!`;
-        statusSub.innerText = "Pick the next target for the other player to connect to.";
+        statusMain.innerText = `${activePicker}, tap an emoji!`;
+        statusSub.innerText = `Pick a hard target to trap ${activeDrawer}.`;
       } else {
-        statusMain.innerText = `${otherName}, draw the line!`;
+        statusMain.innerText = `${activeDrawer}, draw the line!`;
         statusSub.innerText = `Touch anywhere to connect Emoji ${currentNodeId} to ${targetNodeId}.`;
       }
     }
@@ -625,6 +714,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   // --- DRAWING & COLLISION ENGINE ---
   function setupInputListeners() {
+    // We only attach these once, so we don't duplicate events on reset
+    if (window.gameListenersAttached) return;
+    window.gameListenersAttached = true;
+
     drawCanvas.addEventListener('touchstart', handleStart, {passive: false});
     window.addEventListener('touchmove', handleMove, {passive: false});
     window.addEventListener('touchend', handleEnd);
@@ -650,11 +743,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const scaleX = drawCanvas.width / rect.width;
     const scaleY = drawCanvas.height / rect.height;
     
-    // Calculate raw X and Y
     let x = (clientX - rect.left) * scaleX;
     let y = (clientY - rect.top) * scaleY;
     
-    // CLAMPING: Prevent line from leaving the canvas edges
+    // Clamp to boundaries so line doesn't go overboard
     let halfThick = currentThickness / 2;
     x = Math.max(halfThick, Math.min(x, drawCanvas.width - halfThick));
     y = Math.max(halfThick, Math.min(y, drawCanvas.height - halfThick));
@@ -669,7 +761,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const pos = getCoords(e);
     const cNode = nodes.find(n => n.id === currentNodeId);
     
-    // Automatically anchor to the center of the current node
     currentPath = [{x: cNode.x, y: cNode.y}, pos];
     
     ctxDraw.lineWidth = currentThickness;
@@ -694,34 +785,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     ctxDraw.lineTo(pos.x, pos.y);
     ctxDraw.stroke();
     
-    // 1. Collision Check against permanent lines
+    // 1. Collision: Permanent Lines
     for(let cp of committedPoints) {
       let dist = Math.hypot(pos.x - cp.x, pos.y - cp.y);
       if(dist < (currentThickness/2 + cp.r)) {
-        gameOver("You hit a drawn line!");
+        endRound(false, "You hit a drawn line!");
         return;
       }
     }
     
-    // 2. Collision Check against its own looping path
+    // 2. Collision: Own Line
     if(currentPath.length > 20) {
       for(let i=0; i < currentPath.length - 20; i++) {
         let p = currentPath[i];
         let dist = Math.hypot(pos.x - p.x, pos.y - p.y);
         if(dist < currentThickness) {
-          gameOver("You crossed your own line!");
+          endRound(false, "You crossed your own line!");
           return;
         }
       }
     }
     
-    // 3. Collision Check against OTHER Emojis (Nodes)
-    // Node visual radius is ~23px
+    // 3. Collision: Other Emojis
     for(let n of nodes) {
       if(n.id !== currentNodeId && n.id !== targetNodeId) {
         let dist = Math.hypot(pos.x - n.x, pos.y - n.y);
         if(dist < (23 + currentThickness/2)) {
-          gameOver(`You accidentally hit Emoji ${n.id}!`);
+          endRound(false, `You crashed into Emoji ${n.id}!`);
           return;
         }
       }
@@ -737,14 +827,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     let lastPos = currentPath[currentPath.length-1];
     const tNode = nodes.find(n => n.id === targetNodeId);
     
-    // Did they reach the target node? (Node radius 23px + forgiveness)
     if(Math.hypot(lastPos.x - tNode.x, lastPos.y - tNode.y) < 45) {
       commitLine();
     } else {
-      // Failed to reach target, wipe temporary line
       ctxDraw.clearRect(0,0, drawCanvas.width, drawCanvas.height);
       currentPath = [];
-      statusSub.innerText = "You missed! Drag your finger all the way to Emoji " + targetNodeId + " to connect it.";
+      statusSub.innerText = `You missed! Drag all the way to Emoji ${targetNodeId}.`;
     }
   }
   
@@ -752,7 +840,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     for(let cp of committedPoints) {
       let dist = Math.hypot(x2 - cp.x, y2 - cp.y);
       if(dist < (currentThickness/2 + cp.r)) {
-        gameOver("Your starting touch landed on an existing line!");
+        endRound(false, "Your starting touch landed on an existing line!");
       }
     }
   }
@@ -781,63 +869,106 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     targetNodeId = null;
     
     if(unvisited.length === 0) {
-      checkLevelWin();
+      endRound(true);
     } else {
       if(mode === 1) {
         assignRandomTarget();
       } else {
         phase = 'pick';
-        currentPlayerTurn = currentPlayerTurn === 1 ? 2 : 1; 
         updateStatusUI();
       }
     }
   }
   
-  function checkLevelWin() {
-    if(currentLevel < maxLevels) {
-      // Advance to next level
-      document.getElementById('modal-title').innerText = `Level ${currentLevel} Complete! 🌟`;
-      document.getElementById('modal-desc').innerText = "Get ready... the pen is getting thicker.";
+  // --- ROUND / GAME END LOGIC ---
+  function endRound(won, reason = "") {
+    isDrawing = false;
+    let activeDrawer = (mode === 2 && currentSubTurn === 2) ? p2Name : p1Name;
+
+    if (mode === 1) {
+      // 1-PLAYER LOGIC
+      if (won) {
+        if (currentLevel >= maxLevels) {
+          showFinalVictory();
+        } else {
+          showModal(`Level ${currentLevel} Complete! 🌟`, "Get ready... the pen is getting thicker.", "Next Level", () => { currentLevel++; startLevel(); });
+          fireConfetti();
+        }
+      } else {
+        showModal("Game Over! 💥", `You hit a line! ${reason}`, "Retry Level", () => { startLevel(); }, true);
+      }
+    } else if (mode === 2) {
+      // 2-PLAYER LOGIC
+      if (won) {
+        if (currentSubTurn === 1) p1Score++;
+        else p2Score++;
+        updateScoreUI();
+      }
       
-      modalButtons.innerHTML = `<button class="start-btn" onclick="nextLevel()">Start Level ${currentLevel + 1}</button>`;
-      modal.style.display = 'flex';
+      let title = won ? `${activeDrawer} Wins the Round! 🎉` : `${activeDrawer} Crashed! 💥`;
+      let desc = won ? `${activeDrawer} successfully connected all emojis!` : `${activeDrawer} hit something! ${reason}`;
       
-      confetti({ particleCount: 50, spread: 60, origin: { y: 0.8 }});
-    } else {
-      // Total Victory
-      document.getElementById('modal-title').innerText = "Total Victory! 🎉";
-      let winnerText = mode === 1 ? "You beat all 10 levels!" : `What a team! ${p1Name} & ${p2Name} beat the game!`;
-      document.getElementById('modal-desc').innerText = winnerText;
-      
-      modalButtons.innerHTML = `<button class="start-btn btn-secondary" onclick="quitGame()">Return to Menu</button>`;
-      modal.style.display = 'flex';
-      
-      confetti({ particleCount: 200, spread: 100, origin: { y: 0.6 }});
+      if (currentSubTurn === 1) {
+        // Halfway through the level. Move to P2's turn.
+        showModal(title, `${desc}<br><br>Now it's <b>${p2Name}'s</b> turn to try Level ${currentLevel}!`, `Start ${p2Name}'s Turn`, () => { currentSubTurn = 2; startLevel(); });
+        if(won) fireConfetti();
+      } else {
+        // Level is fully complete. P2 finished.
+        if (currentLevel >= maxLevels) {
+          showFinalVictory();
+        } else {
+          showModal(title, `${desc}<br><br>End of Level ${currentLevel}. Prepare for Level ${currentLevel + 1}!`, `Start Level ${currentLevel + 1}`, () => { currentLevel++; currentSubTurn = 1; startLevel(); });
+          if(won) fireConfetti();
+        }
+      }
     }
-  }
-  
-  function nextLevel() {
-    currentLevel++;
-    startLevel();
   }
 
-  function gameOver(reason) {
-    isDrawing = false;
-    document.getElementById('modal-title').innerText = "Game Over! 💥";
+  function showFinalVictory() {
+    if (mode === 1) {
+      showModal("Total Victory! 🎉", "You beat all 10 levels!", "Return to Menu", quitGame);
+      fireConfetti(200);
+    } else {
+      let winnerText = "";
+      if (p1Score > p2Score) winnerText = `🏆 ${p1Name} Wins! (${p1Score} to ${p2Score})`;
+      else if (p2Score > p1Score) winnerText = `🏆 ${p2Name} Wins! (${p2Score} to ${p1Score})`;
+      else winnerText = `🤝 It's a Tie! (${p1Score} to ${p2Score})`;
+      
+      showModal("Game Over! 🏁", winnerText, "Return to Menu", quitGame);
+      fireConfetti(200);
+    }
+  }
+
+  function showModal(title, desc, btnText, callback, showQuitBtn = false) {
+    document.getElementById('modal-title').innerHTML = title;
+    document.getElementById('modal-desc').innerHTML = desc;
     
-    let loserName = "You";
-    if(mode === 2) {
-      loserName = currentPlayerTurn === 1 ? p2Name : p1Name; 
+    modalButtons.innerHTML = "";
+    
+    const btn = document.createElement('button');
+    btn.className = 'start-btn';
+    btn.innerText = btnText;
+    btn.onclick = callback;
+    modalButtons.appendChild(btn);
+    
+    if (showQuitBtn) {
+       const quitBtn = document.createElement('button');
+       quitBtn.className = 'start-btn btn-secondary';
+       quitBtn.innerText = 'Quit';
+       quitBtn.onclick = quitGame;
+       modalButtons.appendChild(quitBtn);
     }
     
-    document.getElementById('modal-desc').innerText = `${loserName} hit something! ${reason}`;
-    
-    modalButtons.innerHTML = `
-      <button class="start-btn" onclick="startLevel()">Retry Level ${currentLevel}</button>
-      <button class="start-btn btn-secondary" onclick="quitGame()">Quit</button>
-    `;
-    
     modal.style.display = 'flex';
+  }
+
+  function fireConfetti(count = 50) {
+    confetti({
+      particleCount: count,
+      spread: count === 50 ? 60 : 100,
+      origin: { y: count === 50 ? 0.8 : 0.6 },
+      colors: ['#2575fc', '#ff0080', '#2ecc71', '#FFD700']
+    });
   }
 
   function getRandomColor() {
