@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0" />
+
+  <title>Emoji Tangle-Free Connect Game 🕹️ | SmileyMeaning</title>
+  <meta name="description" content="Play the classic childhood line-drawing game with emojis! Connect the numbers without crossing the lines. Play Solo or 2-Player mode." />
+
+  <link rel="canonical" href="https://smileymeaning.com/game/emoji-connect/" />
+
+  <meta property="og:title" content="Emoji Tangle-Free Connect Game" />
+  <meta property="og:description" content="Connect the numbered emojis without crossing your lines! Can you beat the maze as the pen gets thicker?" />
+  <meta property="og:url" content="https://smileymeaning.com/game/emoji-connect/" />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+
+  <link rel="stylesheet" href="/static/style.css" />
+
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-NJ2WQ8LH');</script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <style>
+    /* --- GAME SPECIFIC STYLES --- */
+    body {
+      overflow-x: hidden;
+    }
+
+    .game-page-wrapper {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* SETUP SCREEN */
+    #setup-screen {
+      background: #fff;
+      border-radius: 16px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      text-align: center;
+      border-top: 5px solid #2575fc;
+    }
+    #setup-screen h1 {
+      margin-top: 0;
+      color: #333;
+    }
+    .setup-group {
+      margin: 25px 0;
+      text-align: left;
+      background: #f8f9fa;
+      padding: 20px;
+      border-radius: 12px;
+    }
+    .setup-group label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #555;
+    }
+    .setup-group select, .setup-group input[type="text"], .setup-group input[type="number"] {
+      width: 100%;
+      padding: 12px;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+    }
+    .player-names {
+      display: flex;
+      gap: 15px;
+      margin-top: 15px;
+    }
+    .player-names input {
+      flex: 1;
+    }
+    .start-btn {
+      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+      color: #fff;
+      border: none;
+      padding: 15px 40px;
+      font-size: 1.2rem;
+      border-radius: 50px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .start-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 117, 252, 0.4);
+    }
+
+    /* GAME SCREEN */
+    #game-screen {
+      display: none;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+    
+    .game-header {
+      background: #2575fc;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .status-panel {
+      flex: 1;
+    }
+    .status-text {
+      font-size: 1.2rem;
+      font-weight: bold;
+      margin: 0;
+    }
+    .status-subtext {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      margin: 5px 0 0 0;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+    }
+    .control-btn {
+      background: rgba(255,255,255,0.2);
+      border: 1px solid rgba(255,255,255,0.4);
+      color: white;
+      padding: 8px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+    .control-btn:hover {
+      background: rgba(255,255,255,0.3);
+    }
+
+    /* GAME BOARD (The Paper) */
+    #game-board {
+      position: relative;
+      width: 100%;
+      height: 70vh; /* Responsive height */
+      min-height: 500px;
+      background-color: #fdfdfd;
+      /* Graph Paper Pattern */
+      background-image: 
+        linear-gradient(rgba(37, 117, 252, 0.1) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 117, 252, 0.1) 1px, transparent 1px);
+      background-size: 20px 20px;
+      touch-action: none; /* Crucial for mobile drawing */
+      cursor: crosshair;
+    }
+    
+    canvas {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 10;
+      pointer-events: none; /* Let clicks pass through to nodes if needed */
+    }
+    #draw-canvas {
+      z-index: 11;
+    }
+
+    /* NODES (Emojis) */
+    .node {
+      position: absolute;
+      width: 46px;
+      height: 46px;
+      transform: translate(-50%, -50%);
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: all 0.2s;
+      user-select: none;
+    }
+    .node .emoji {
+      font-size: 1.8rem;
+      line-height: 1;
+    }
+    .node .emoji img {
+      width: 1.8rem !important;
+      height: 1.8rem !important;
+      margin: 0 !important;
+      pointer-events: none;
+    }
+    .node .number-badge {
+      position: absolute;
+      top: -5px;
+      right: -5px;
+      background: #ff0080;
+      color: white;
+      font-size: 0.75rem;
+      font-weight: bold;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid #fff;
+      pointer-events: none;
+    }
+    
+    /* Node States */
+    .node.current {
+      box-shadow: 0 0 0 4px #2ecc71;
+      transform: translate(-50%, -50%) scale(1.1);
+      z-index: 25;
+    }
+    .node.target {
+      box-shadow: 0 0 0 4px #FFD700;
+      animation: pulse 1.5s infinite;
+      z-index: 25;
+      cursor: pointer;
+    }
+    .node.unvisited {
+      cursor: pointer;
+    }
+    .node.unvisited:hover {
+      transform: translate(-50%, -50%) scale(1.1);
+    }
+    .node.visited {
+      opacity: 0.6;
+      filter: grayscale(0.5);
+    }
+
+    @keyframes pulse {
+      0% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.7); }
+      70% { box-shadow: 0 0 0 15px rgba(255, 215, 0, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(255, 215, 0, 0); }
+    }
+
+    /* Modal Overlay for Win/Loss */
+    #game-modal {
+      display: none;
+      position: absolute;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(255,255,255,0.9);
+      z-index: 100;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    #modal-title {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+    #modal-desc {
+      font-size: 1.2rem;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    /* Fullscreen specific adjustments */
+    :fullscreen #game-board {
+      height: calc(100vh - 70px);
+    }
+    :-webkit-full-screen #game-board {
+      height: calc(100vh - 70px);
+    }
+    
+    @media (max-width: 600px) {
+      .player-names { flex-direction: column; }
+      .game-header { flex-direction: column; text-align: center; gap: 15px; }
+      #game-board { height: 60vh; }
+    }
+  </style>
+</head>
+
+<body>
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ2WQ8LH"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<header class="site-header">
+  <div class="container">
+    <div class="header-inner">
+      <div class="logo">
+        <a href="/">😊 SmileyMeaning</a>
+      </div>
+      <nav class="top-nav">
+        <a href="/all-emojis/">📋 All Emojis</a>
+        <a href="/quiz/">🧩 Quiz</a>
+        <a href="/emoji-mixer/">🎛️ Emoji Mixer</a>
+        <a href="/emoji-combo/">➕ Emoji Combo</a>
+        <a href="/emoji-history/">📖 History</a>
+        <a href="/trending-emojis/">🔥 Trending Emojis</a>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main class="game-page-wrapper">
+
+  <div id="setup-screen">
+    <h1>Emoji Tangle-Free Connect 🕹️</h1>
+    <p>A digital twist on the classic childhood paper game! Connect the numbered emojis without ever crossing a drawn line. Warning: the pen gets thicker as you go!</p>
+    
+    <div class="setup-group">
+      <label for="mode-select">Select Game Mode:</label>
+      <select id="mode-select" onchange="togglePlayerInputs()">
+        <option value="1">1 Player (Computer picks next emoji)</option>
+        <option value="2">2 Players (Challenge a friend)</option>
+      </select>
+      
+      <div id="player-names" class="player-names" style="display:none;">
+        <input type="text" id="p1-name" placeholder="Player 1 Name" value="Player 1">
+        <input type="text" id="p2-name" placeholder="Player 2 Name" value="Player 2">
+      </div>
+    </div>
+
+    <div class="setup-group">
+      <label for="node-count">Number of Emojis (10 to 20):</label>
+      <input type="number" id="node-count" min="10" max="20" value="10">
+    </div>
+
+    <button class="start-btn" onclick="startGame()">Start Game 🚀</button>
+  </div>
+
+  <div id="game-screen">
+    <div class="game-header">
+      <div class="status-panel">
+        <h2 class="status-text" id="status-main">Get Ready!</h2>
+        <p class="status-subtext" id="status-sub">Game is loading...</p>
+      </div>
+      <div class="controls">
+        <button class="control-btn" onclick="toggleFullScreen()">📱 Full Screen</button>
+        <button class="control-btn" onclick="quitGame()">Quit</button>
+      </div>
+    </div>
+
+    <div id="game-board">
+      <canvas id="main-canvas"></canvas>
+      <canvas id="draw-canvas"></canvas>
+      <div id="game-modal">
+        <h2 id="modal-title">You Win!</h2>
+        <p id="modal-desc">Great job connecting all emojis.</p>
+        <button class="start-btn" onclick="quitGame()">Play Again</button>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© 2026 SmileyMeaning.com</p>
+    <nav class="footer-links">
+      <a href="/privacy/">Privacy Policy</a>
+      <a href="/about/">About Us</a>
+      <a href="/contact/">Contact Us</a>
+      <a href="/terms/">Terms</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
+
+<script>
+  /* --- GAME LOGIC --- */
+  
+  // Emoji Pool
+  const emojiPool = ["🎃","👽","👻","🤖","💩","🤡","🐶","🐱","🦊","🐼","🐨","🐯","🦁","🐮","🐷","🐸","🐵","🐔","🦄","🦖","🐙","🦈"];
+  
+  // Game State
+  let mode = 1;
+  let p1Name = "Player 1";
+  let p2Name = "Player 2";
+  let totalNodes = 10;
+  
+  let nodes = [];
+  let unvisited = [];
+  let currentNodeId = 1;
+  let targetNodeId = null;
+  
+  let phase = "pick"; // 'pick' or 'draw'
+  let currentPlayerTurn = 1; // 1 or 2
+  
+  let committedPoints = []; // Array of {x, y, r}
+  let currentPath = []; 
+  let isDrawing = false;
+  let baseThickness = 3;
+  let currentThickness = 3;
+  
+  // DOM Elements
+  const setupScreen = document.getElementById('setup-screen');
+  const gameScreen = document.getElementById('game-screen');
+  const board = document.getElementById('game-board');
+  const mainCanvas = document.getElementById('main-canvas');
+  const drawCanvas = document.getElementById('draw-canvas');
+  const ctxMain = mainCanvas.getContext('2d');
+  const ctxDraw = drawCanvas.getContext('2d');
+  const statusMain = document.getElementById('status-main');
+  const statusSub = document.getElementById('status-sub');
+  const modal = document.getElementById('game-modal');
+
+  // UI Toggles
+  function togglePlayerInputs() {
+    mode = parseInt(document.getElementById('mode-select').value);
+    document.getElementById('player-names').style.display = mode === 2 ? 'flex' : 'none';
+  }
+
+  function toggleFullScreen() {
+    if (!document.fullscreenElement) {
+      gameScreen.requestFullscreen().catch(err => console.log(err));
+    } else {
+      document.exitFullscreen();
+    }
+  }
+
+  function quitGame() {
+    if(document.fullscreenElement) document.exitFullscreen();
+    gameScreen.style.display = 'none';
+    setupScreen.style.display = 'block';
+    modal.style.display = 'none';
+  }
+
+  // Initialization
+  function startGame() {
+    // Read Settings
+    mode = parseInt(document.getElementById('mode-select').value);
+    p1Name = document.getElementById('p1-name').value || "Player 1";
+    p2Name = document.getElementById('p2-name').value || "Player 2";
+    totalNodes = parseInt(document.getElementById('node-count').value);
+    if(totalNodes < 10) totalNodes = 10;
+    if(totalNodes > 20) totalNodes = 20;
+
+    // Reset State
+    nodes = [];
+    unvisited = [];
+    committedPoints = [];
+    currentPath = [];
+    currentNodeId = 1;
+    targetNodeId = null;
+    currentThickness = baseThickness;
+    currentPlayerTurn = 1;
+    phase = mode === 1 ? 'draw' : 'pick';
+
+    setupScreen.style.display = 'none';
+    gameScreen.style.display = 'block';
+    modal.style.display = 'none';
+
+    // Set Canvas Internal Resolution
+    const rect = board.getBoundingClientRect();
+    mainCanvas.width = rect.width;
+    mainCanvas.height = rect.height;
+    drawCanvas.width = rect.width;
+    drawCanvas.height = rect.height;
+
+    // Remove old nodes
+    document.querySelectorAll('.node').forEach(n => n.remove());
+
+    generateNodes(rect.width, rect.height);
+    
+    // Parse Twemoji
+    twemoji.parse(board, { folder: 'svg', ext: '.svg' });
+
+    if(mode === 1) {
+      assignRandomTarget();
+    } else {
+      updateStatusUI();
+    }
+    
+    setupInputListeners();
+  }
+
+  function generateNodes(w, h) {
+    const padding = 40;
+    const shuffledEmojis = emojiPool.sort(() => 0.5 - Math.random());
+    
+    for(let i = 1; i <= totalNodes; i++) {
+      let placed = false;
+      let x, y;
+      let attempts = 0;
+      
+      // Try to find a non-overlapping spot
+      while(!placed && attempts < 200) {
+        x = padding + Math.random() * (w - padding * 2);
+        y = padding + Math.random() * (h - padding * 2);
+        
+        placed = true;
+        for(let n of nodes) {
+          let dist = Math.hypot(n.x - x, n.y - y);
+          if(dist < 70) { // minimum distance between nodes
+            placed = false; break;
+          }
+        }
+        attempts++;
+      }
+
+      let nodeObj = { id: i, x: x, y: y, emoji: shuffledEmojis[i] };
+      nodes.push(nodeObj);
+      if(i > 1) unvisited.push(i);
+
+      // Create DOM element
+      let div = document.createElement('div');
+      div.className = 'node';
+      if(i === 1) div.classList.add('current');
+      else div.classList.add('unvisited');
+      
+      div.id = 'node-' + i;
+      div.style.left = x + 'px';
+      div.style.top = y + 'px';
+      div.innerHTML = `<span class="emoji">${nodeObj.emoji}</span><span class="number-badge">${i}</span>`;
+      
+      // Click listener for 2-Player mode
+      div.onclick = () => handleNodeClick(i);
+      
+      board.appendChild(div);
+    }
+  }
+
+  // --- GAME FLOW ---
+  
+  function assignRandomTarget() {
+    if(unvisited.length === 0) { winGame(); return; }
+    
+    // Pick random target
+    const rIndex = Math.floor(Math.random() * unvisited.length);
+    targetNodeId = unvisited[rIndex];
+    
+    document.getElementById('node-' + targetNodeId).classList.add('target');
+    updateStatusUI();
+  }
+
+  function handleNodeClick(id) {
+    if(mode !== 2 || phase !== 'pick') return;
+    if(!unvisited.includes(id)) return;
+    
+    targetNodeId = id;
+    document.getElementById('node-' + id).classList.add('target');
+    
+    phase = 'draw';
+    updateStatusUI();
+  }
+
+  function updateStatusUI() {
+    if(mode === 1) {
+      statusMain.innerText = `Connect ${currentNodeId} to ${targetNodeId}`;
+      statusSub.innerText = "Don't cross the lines! Draw carefully.";
+    } else {
+      let activeName = currentPlayerTurn === 1 ? p1Name : p2Name;
+      let otherName = currentPlayerTurn === 1 ? p2Name : p1Name;
+      
+      if(phase === 'pick') {
+        statusMain.innerText = `${activeName}, pick the next emoji!`;
+        statusSub.innerText = "Tap any unvisited emoji to set the target.";
+      } else {
+        statusMain.innerText = `${otherName}, draw the line!`;
+        statusSub.innerText = `Connect ${currentNodeId} to ${targetNodeId} without touching existing lines.`;
+      }
+    }
+  }
+
+  // --- DRAWING & COLLISION ---
+
+  function setupInputListeners() {
+    drawCanvas.onmousedown = handleStart;
+    drawCanvas.ontouchstart = handleStart;
+    
+    window.onmousemove = handleMove;
+    window.ontouchmove = handleMove;
+    
+    window.onmouseup = handleEnd;
+    window.ontouchend = handleEnd;
+  }
+
+  function getCoords(e) {
+    const rect = drawCanvas.getBoundingClientRect();
+    let clientX = e.clientX;
+    let clientY = e.clientY;
+    
+    if (e.touches && e.touches.length > 0) {
+      clientX = e.touches[0].clientX;
+      clientY = e.touches[0].clientY;
+    }
+    
+    // Scale mapping just in case css size differs from internal size
+    const scaleX = drawCanvas.width / rect.width;
+    const scaleY = drawCanvas.height / rect.height;
+    
+    return {
+      x: (clientX - rect.left) * scaleX,
+      y: (clientY - rect.top) * scaleY
+    };
+  }
+
+  function handleStart(e) {
+    if(phase !== 'draw' || !targetNodeId) return;
+    
+    const pos = getCoords(e);
+    const cNode = nodes.find(n => n.id === currentNodeId);
+    
+    // Must start roughly near the current node
+    if(Math.hypot(pos.x - cNode.x, pos.y - cNode.y) < 40) {
+      isDrawing = true;
+      currentPath = [pos];
+      
+      // Setup drawing context
+      ctxDraw.lineWidth = currentThickness;
+      ctxDraw.lineCap = 'round';
+      ctxDraw.lineJoin = 'round';
+      ctxDraw.strokeStyle = getRandomColor();
+      
+      ctxDraw.beginPath();
+      ctxDraw.moveTo(pos.x, pos.y);
+    }
+  }
+
+  function handleMove(e) {
+    if(!isDrawing) return;
+    e.preventDefault(); // Prevent scrolling on mobile
+    
+    const pos = getCoords(e);
+    
+    // Draw temp line
+    ctxDraw.lineTo(pos.x, pos.y);
+    ctxDraw.stroke();
+    
+    // Collision Detection (Against permanent lines)
+    for(let cp of committedPoints) {
+      let dist = Math.hypot(pos.x - cp.x, pos.y - cp.y);
+      if(dist < (currentThickness/2 + cp.r)) {
+        gameOver("You crossed a line!");
+        return;
+      }
+    }
+    
+    // Self Collision (Checking path older than 20 frames)
+    if(currentPath.length > 20) {
+      for(let i=0; i < currentPath.length - 20; i++) {
+        let p = currentPath[i];
+        let dist = Math.hypot(pos.x - p.x, pos.y - p.y);
+        if(dist < currentThickness) {
+          gameOver("You crossed your own line!");
+          return;
+        }
+      }
+    }
+
+    currentPath.push(pos);
+  }
+
+  function handleEnd(e) {
+    if(!isDrawing) return;
+    isDrawing = false;
+    
+    let lastPos = currentPath[currentPath.length-1];
+    const tNode = nodes.find(n => n.id === targetNodeId);
+    
+    // Did they reach the target?
+    if(Math.hypot(lastPos.x - tNode.x, lastPos.y - tNode.y) < 40) {
+      // Success!
+      commitLine();
+    } else {
+      // Failed to reach target, wipe temp canvas
+      ctxDraw.clearRect(0,0, drawCanvas.width, drawCanvas.height);
+      currentPath = [];
+      statusSub.innerText = "Line must end at the glowing target! Try again.";
+    }
+  }
+
+  function commitLine() {
+    // Save to permanent canvas
+    ctxMain.lineWidth = currentThickness;
+    ctxMain.lineCap = 'round';
+    ctxMain.lineJoin = 'round';
+    ctxMain.strokeStyle = ctxDraw.strokeStyle;
+    
+    ctxMain.beginPath();
+    ctxMain.moveTo(currentPath[0].x, currentPath[0].y);
+    for(let i=1; i<currentPath.length; i++) {
+      ctxMain.lineTo(currentPath[i].x, currentPath[i].y);
+      // Save point for future collision
+      committedPoints.push({ x: currentPath[i].x, y: currentPath[i].y, r: currentThickness/2 });
+    }
+    ctxMain.stroke();
+    
+    ctxDraw.clearRect(0,0, drawCanvas.width, drawCanvas.height);
+    
+    // Update Node UI
+    document.getElementById('node-' + currentNodeId).className = 'node visited';
+    document.getElementById('node-' + targetNodeId).className = 'node current';
+    
+    currentNodeId = targetNodeId;
+    unvisited = unvisited.filter(id => id !== targetNodeId);
+    targetNodeId = null;
+    
+    // Increase Difficulty
+    currentThickness += 1.5;
+    
+    // Check Win
+    if(unvisited.length === 0) {
+      winGame();
+    } else {
+      // Next Turn
+      if(mode === 1) {
+        assignRandomTarget();
+      } else {
+        phase = 'pick';
+        currentPlayerTurn = currentPlayerTurn === 1 ? 2 : 1; // Swap Roles
+        updateStatusUI();
+      }
+    }
+  }
+
+  function gameOver(reason) {
+    isDrawing = false;
+    document.getElementById('modal-title').innerText = "Game Over! 💥";
+    
+    let loserName = "You";
+    if(mode === 2) {
+      loserName = currentPlayerTurn === 1 ? p2Name : p1Name; // The drawer loses
+    }
+    
+    document.getElementById('modal-desc').innerText = `${loserName} hit a line! ${reason}`;
+    modal.style.display = 'flex';
+  }
+
+  function winGame() {
+    statusMain.innerText = "Amazing! You completed the maze!";
+    statusSub.innerText = "";
+    
+    document.getElementById('modal-title').innerText = "Victory! 🎉";
+    let winnerText = mode === 1 ? "You beat the computer's maze!" : `What a team! ${p1Name} & ${p2Name} won!`;
+    document.getElementById('modal-desc').innerText = winnerText;
+    modal.style.display = 'flex';
+    
+    // Trigger Confetti
+    confetti({
+      particleCount: 150,
+      spread: 80,
+      origin: { y: 0.6 },
+      colors: ['#2575fc', '#ff0080', '#2ecc71', '#FFD700']
+    });
+  }
+
+  function getRandomColor() {
+    const colors = ['#ff0080', '#2575fc', '#2ecc71', '#FFD700', '#8A2BE2', '#FF4500'];
+    return colors[Math.floor(Math.random() * colors.length)];
+  }
+
+</script>
+
+</body>
+</html>
