@@ -105,6 +105,22 @@
       overflow: hidden;
     }
     
+    /* iOS Fallback Fullscreen Class */
+    #game-screen.ios-fullscreen {
+      position: fixed !important;
+      top: 0; left: 0; right: 0; bottom: 0;
+      width: 100vw !important;
+      height: 100vh !important;
+      z-index: 99999;
+      border-radius: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: #fff;
+    }
+    .ios-fullscreen #game-board {
+      height: calc(100vh - 75px) !important;
+    }
+    
     .game-header {
       background: #2575fc;
       color: white;
@@ -148,7 +164,7 @@
     #game-board {
       position: relative;
       width: 100%;
-      height: 70vh; /* Responsive height */
+      height: 70vh; 
       min-height: 500px;
       background-color: #fdfdfd;
       /* Graph Paper Pattern */
@@ -156,7 +172,7 @@
         linear-gradient(rgba(37, 117, 252, 0.1) 1px, transparent 1px),
         linear-gradient(90deg, rgba(37, 117, 252, 0.1) 1px, transparent 1px);
       background-size: 20px 20px;
-      touch-action: none; /* Crucial for mobile drawing */
+      touch-action: none; 
       cursor: crosshair;
     }
     
@@ -167,10 +183,13 @@
       width: 100%;
       height: 100%;
       z-index: 10;
-      pointer-events: none; /* Let clicks pass through to nodes if needed */
+      pointer-events: none; 
     }
+    
     #draw-canvas {
       z-index: 11;
+      /* This is toggled via JS so you can click emojis when needed */
+      pointer-events: auto; 
     }
 
     /* NODES (Emojis) */
@@ -269,13 +288,9 @@
       margin-bottom: 25px;
     }
 
-    /* Fullscreen specific adjustments */
-    :fullscreen #game-board {
-      height: calc(100vh - 70px);
-    }
-    :-webkit-full-screen #game-board {
-      height: calc(100vh - 70px);
-    }
+    /* Native Fullscreen adjustments */
+    :fullscreen #game-board { height: calc(100vh - 70px); }
+    :-webkit-full-screen #game-board { height: calc(100vh - 70px); }
     
     @media (max-width: 600px) {
       .player-names { flex-direction: column; }
@@ -367,6 +382,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="/about/">About Us</a>
       <a href="/contact/">Contact Us</a>
       <a href="/terms/">Terms</a>
+      <a href="/cookie-policy/">Cookie Policy</a>
     </nav>
   </div>
 </footer>
@@ -417,16 +433,28 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.getElementById('player-names').style.display = mode === 2 ? 'flex' : 'none';
   }
 
+  // Cross-Platform Full Screen (Including iOS Fallback)
   function toggleFullScreen() {
-    if (!document.fullscreenElement) {
-      gameScreen.requestFullscreen().catch(err => console.log(err));
+    if (document.fullscreenEnabled || document.webkitFullscreenEnabled) {
+      if (!document.fullscreenElement && !document.webkitFullscreenElement) {
+        if(gameScreen.requestFullscreen) {
+          gameScreen.requestFullscreen().catch(err => console.log(err));
+        } else if(gameScreen.webkitRequestFullscreen) {
+          gameScreen.webkitRequestFullscreen();
+        }
+      } else {
+        if(document.exitFullscreen) document.exitFullscreen();
+        else if(document.webkitExitFullscreen) document.webkitExitFullscreen();
+      }
     } else {
-      document.exitFullscreen();
+      // Fallback for iOS Safari which doesn't support requestFullscreen
+      gameScreen.classList.toggle('ios-fullscreen');
     }
   }
 
   function quitGame() {
     if(document.fullscreenElement) document.exitFullscreen();
+    gameScreen.classList.remove('ios-fullscreen');
     gameScreen.style.display = 'none';
     setupScreen.style.display = 'block';
     modal.style.display = 'none';
@@ -490,7 +518,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       let x, y;
       let attempts = 0;
       
-      // Try to find a non-overlapping spot
       while(!placed && attempts < 200) {
         x = padding + Math.random() * (w - padding * 2);
         y = padding + Math.random() * (h - padding * 2);
@@ -498,7 +525,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         placed = true;
         for(let n of nodes) {
           let dist = Math.hypot(n.x - x, n.y - y);
-          if(dist < 70) { // minimum distance between nodes
+          if(dist < 70) { 
             placed = false; break;
           }
         }
@@ -509,7 +536,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       nodes.push(nodeObj);
       if(i > 1) unvisited.push(i);
 
-      // Create DOM element
       let div = document.createElement('div');
       div.className = 'node';
       if(i === 1) div.classList.add('current');
@@ -520,7 +546,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       div.style.top = y + 'px';
       div.innerHTML = `<span class="emoji">${nodeObj.emoji}</span><span class="number-badge">${i}</span>`;
       
-      // Click listener for 2-Player mode
+      // Node click for 2-Player mode
       div.onclick = () => handleNodeClick(i);
       
       board.appendChild(div);
@@ -532,7 +558,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function assignRandomTarget() {
     if(unvisited.length === 0) { winGame(); return; }
     
-    // Pick random target
     const rIndex = Math.floor(Math.random() * unvisited.length);
     targetNodeId = unvisited[rIndex];
     
@@ -552,6 +577,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   }
 
   function updateStatusUI() {
+    // Critical Fix: Toggle pointer-events on the canvas so you can click emojis during "pick" phase
+    if(phase === 'draw') {
+      drawCanvas.style.pointerEvents = 'auto';
+    } else {
+      drawCanvas.style.pointerEvents = 'none';
+    }
+
     if(mode === 1) {
       statusMain.innerText = `Connect ${currentNodeId} to ${targetNodeId}`;
       statusSub.innerText = "Don't cross the lines! Draw carefully.";
@@ -572,14 +604,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   // --- DRAWING & COLLISION ---
 
   function setupInputListeners() {
-    drawCanvas.onmousedown = handleStart;
-    drawCanvas.ontouchstart = handleStart;
+    // Use passive: false to allow e.preventDefault() on touch devices
+    drawCanvas.addEventListener('touchstart', handleStart, {passive: false});
+    window.addEventListener('touchmove', handleMove, {passive: false});
+    window.addEventListener('touchend', handleEnd);
     
-    window.onmousemove = handleMove;
-    window.ontouchmove = handleMove;
-    
-    window.onmouseup = handleEnd;
-    window.ontouchend = handleEnd;
+    drawCanvas.addEventListener('mousedown', handleStart);
+    window.addEventListener('mousemove', handleMove);
+    window.addEventListener('mouseup', handleEnd);
   }
 
   function getCoords(e) {
@@ -590,9 +622,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (e.touches && e.touches.length > 0) {
       clientX = e.touches[0].clientX;
       clientY = e.touches[0].clientY;
+    } else if (e.changedTouches && e.changedTouches.length > 0) {
+      clientX = e.changedTouches[0].clientX;
+      clientY = e.changedTouches[0].clientY;
     }
     
-    // Scale mapping just in case css size differs from internal size
     const scaleX = drawCanvas.width / rect.width;
     const scaleY = drawCanvas.height / rect.height;
     
@@ -608,12 +642,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const pos = getCoords(e);
     const cNode = nodes.find(n => n.id === currentNodeId);
     
-    // Must start roughly near the current node
-    if(Math.hypot(pos.x - cNode.x, pos.y - cNode.y) < 40) {
+    // Check if drawing started near the current active node
+    if(Math.hypot(pos.x - cNode.x, pos.y - cNode.y) < 60) {
       isDrawing = true;
       currentPath = [pos];
       
-      // Setup drawing context
       ctxDraw.lineWidth = currentThickness;
       ctxDraw.lineCap = 'round';
       ctxDraw.lineJoin = 'round';
@@ -626,11 +659,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   function handleMove(e) {
     if(!isDrawing) return;
-    e.preventDefault(); // Prevent scrolling on mobile
+    if(e.cancelable) e.preventDefault(); // Prevent scrolling on mobile while drawing
     
     const pos = getCoords(e);
     
-    // Draw temp line
     ctxDraw.lineTo(pos.x, pos.y);
     ctxDraw.stroke();
     
@@ -665,12 +697,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     let lastPos = currentPath[currentPath.length-1];
     const tNode = nodes.find(n => n.id === targetNodeId);
     
-    // Did they reach the target?
-    if(Math.hypot(lastPos.x - tNode.x, lastPos.y - tNode.y) < 40) {
-      // Success!
+    // Did they reach the target node?
+    if(Math.hypot(lastPos.x - tNode.x, lastPos.y - tNode.y) < 60) {
       commitLine();
     } else {
-      // Failed to reach target, wipe temp canvas
+      // Failed to reach target, wipe temporary line
       ctxDraw.clearRect(0,0, drawCanvas.width, drawCanvas.height);
       currentPath = [];
       statusSub.innerText = "Line must end at the glowing target! Try again.";
@@ -688,7 +719,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     ctxMain.moveTo(currentPath[0].x, currentPath[0].y);
     for(let i=1; i<currentPath.length; i++) {
       ctxMain.lineTo(currentPath[i].x, currentPath[i].y);
-      // Save point for future collision
+      // Save point for future collision checks
       committedPoints.push({ x: currentPath[i].x, y: currentPath[i].y, r: currentThickness/2 });
     }
     ctxMain.stroke();
@@ -703,7 +734,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     unvisited = unvisited.filter(id => id !== targetNodeId);
     targetNodeId = null;
     
-    // Increase Difficulty
+    // Increase Difficulty (Pen gets thicker)
     currentThickness += 1.5;
     
     // Check Win
@@ -715,7 +746,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         assignRandomTarget();
       } else {
         phase = 'pick';
-        currentPlayerTurn = currentPlayerTurn === 1 ? 2 : 1; // Swap Roles
+        currentPlayerTurn = currentPlayerTurn === 1 ? 2 : 1; 
         updateStatusUI();
       }
     }
@@ -727,7 +758,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     
     let loserName = "You";
     if(mode === 2) {
-      loserName = currentPlayerTurn === 1 ? p2Name : p1Name; // The drawer loses
+      // In 2-player mode, the person currently drawing is the loser
+      loserName = currentPlayerTurn === 1 ? p2Name : p1Name; 
     }
     
     document.getElementById('modal-desc').innerText = `${loserName} hit a line! ${reason}`;
@@ -743,7 +775,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.getElementById('modal-desc').innerText = winnerText;
     modal.style.display = 'flex';
     
-    // Trigger Confetti
+    // Trigger Confetti Celebration
     confetti({
       particleCount: 150,
       spread: 80,
