@@ -5,17 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>🪩 Aesthetic Emoji Combos & Bio Ideas (Copy & Paste) | SmileyMeaning</title>
-  <meta name="description" content="Elevate your IG or TikTok with 2026's top aesthetic emoji combos! Copy and paste trending sets for Cool Blue, Poetcore, Glamoratti, and Zodiac signs." />
+  <meta name="description" content="Elevate your IG or TikTok with 2026's top aesthetic emoji combos! Copy and paste trending sets for 20+ aesthetics including Coquette, Old Money, and Zodiac." />
   <link rel="canonical" href="https://smileymeaning.com/aesthetic-emoji-combos/" />
 
   <meta property="og:title" content="🪩 Aesthetic Emoji Combos & Bio Ideas (Copy & Paste)" />
-  <meta property="og:description" content="Elevate your IG or TikTok with 2026's top aesthetic emoji combos! Copy and paste trending sets for Cool Blue, Poetcore, Glamoratti, and Zodiac signs." />
+  <meta property="og:description" content="Copy and paste trending aesthetic emoji sets for your Instagram bio and TikTok captions." />
   <meta property="og:url" content="https://smileymeaning.com/aesthetic-emoji-combos/" />
   <meta property="og:type" content="article" />
-
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="🪩 Aesthetic Emoji Combos & Bio Ideas (Copy & Paste)" />
-  <meta name="twitter:description" content="Find your exact Pinterest vibe, click to copy, and paste straight into your bio." />
 
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -26,63 +22,154 @@
   <link rel="stylesheet" href="/static/style.css" />
 
   <style>
-    .jump-menu {
-      background: #f9f9f9;
-      padding: 20px;
-      border-radius: 12px;
-      margin: 30px 0;
-      border: 1px solid #eee;
+    :root {
+      --bg-color: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #64748b;
+      --accent: #d97706;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.05);
+      --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+      --shadow-hover: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05);
+      --radius: 12px;
     }
+
+    body.emoji-page {
+      background-color: var(--bg-color);
+      color: var(--text-main);
+    }
+
+    /* Hero Section Enhancement */
+    .emoji-hero {
+      text-align: center;
+      padding: 40px 20px 20px;
+      background: linear-gradient(135deg, #ffffff 0%, #f1f5f9 100%);
+      border-radius: var(--radius);
+      margin-bottom: 30px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .emoji-hero h1 {
+      font-size: 2.2rem;
+      background: -webkit-linear-gradient(45deg, #d97706, #f59e0b);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 10px;
+    }
+
+    /* Horizontal Scrollable Jump Menu (The Pill Nav) */
+    .jump-nav-container {
+      margin: 30px 0;
+      position: sticky;
+      top: 70px; /* Adjust based on your header height */
+      z-index: 90;
+      background: rgba(248, 250, 252, 0.9);
+      backdrop-filter: blur(10px);
+      padding: 15px 0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
     .jump-links {
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 10px;
+      overflow-x: auto;
+      gap: 12px;
+      padding-bottom: 10px;
+      scrollbar-width: thin;
+      scrollbar-color: #cbd5e1 transparent;
     }
+
+    .jump-links::-webkit-scrollbar { height: 6px; }
+    .jump-links::-webkit-scrollbar-thumb { background-color: #cbd5e1; border-radius: 10px; }
+
     .jump-links a {
-      background: #fff;
-      padding: 10px 15px;
-      border-radius: 8px;
+      white-space: nowrap;
+      background: var(--card-bg);
+      padding: 10px 18px;
+      border-radius: 30px;
       text-decoration: none;
-      color: #333;
+      color: var(--text-main);
       font-weight: 600;
-      border: 1px solid #ddd;
-      transition: 0.2s;
+      font-size: 0.9rem;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid #e2e8f0;
+      transition: all 0.2s ease;
     }
+
     .jump-links a:hover {
-      border-color: #d97706;
-      background: #fffbeb;
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
     }
+
+    /* Vibe Section & Grid */
+    .vibe-section {
+      background: var(--card-bg);
+      padding: 30px;
+      border-radius: var(--radius);
+      margin-bottom: 30px;
+      box-shadow: var(--shadow-md);
+      border-top: 4px solid #e2e8f0; /* Default color, overridden inline */
+    }
+
+    .vibe-section h2 {
+      margin-top: 0;
+      font-size: 1.8rem;
+    }
+
+    .vibe-section p {
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
     .combo-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
       gap: 15px;
-      margin-top: 20px;
     }
-    /* Adapting your existing copy button class for a grid layout */
-    .copy-emoji-btn.combo-btn {
+
+    /* Premium Copy Buttons */
+    .combo-btn {
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
       width: 100%;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 15px 20px;
+      padding: 16px 20px;
       font-size: 1.2rem;
-      margin: 0;
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: all 0.3s ease;
+      color: var(--text-main);
     }
+
+    .combo-btn:hover {
+      background: #ffffff;
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+      transform: translateY(-3px);
+    }
+
     .combo-label {
-      font-size: 0.85rem;
-      opacity: 0.8;
-      font-weight: normal;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      background: #e2e8f0;
+      padding: 4px 8px;
+      border-radius: 6px;
+      color: #475569;
+      font-weight: bold;
     }
-    .vibe-section {
-      padding: 30px;
-      border-radius: 12px;
-      margin-bottom: 40px;
+
+    /* Toast Notification Upgrade */
+    .copy-toast {
+      background: #10b981; /* Success Green */
+      color: white;
+      border-radius: 30px;
+      padding: 12px 24px;
+      font-weight: bold;
+      box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.3);
     }
-    /* Subtle backgrounds to keep users scrolling */
-    #cool-blue { background-color: #f0f9ff; }
-    #poetcore { background-color: #fdf8f6; }
-    #glamoratti { background-color: #fffbeb; }
   </style>
 
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -117,72 +204,261 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <main class="emoji-container">
 
-  <section class="emoji-hero" style="text-align: left;">
-    <h1>🪩 Aesthetic Emoji Combos & Bio Ideas (Copy & Paste)</h1>
-    <p>Upgrading your IG bio or TikTok caption? Skip the keyboard scrolling. Find your exact Pinterest vibe below, click to copy, and paste.</p>
+  <section class="emoji-hero">
+    <h1>🪩 Aesthetic Emoji Combos</h1>
+    <p>Find your exact vibe, copy your favorite combo, and paste it into your bio or captions.</p>
+  </section>
+
+  <div class="jump-nav-container">
+    <div class="jump-links container">
+      <a href="#cool-blue">🧊 Cool Blue</a>
+      <a href="#poetcore">📜 Poetcore</a>
+      <a href="#glamoratti">🥂 Glamoratti</a>
+      <a href="#coquette">🎀 Coquette</a>
+      <a href="#cottagecore">🍄 Cottagecore</a>
+      <a href="#cyber-y2k">💿 Cyber Y2K</a>
+      <a href="#matcha">🍵 Matcha Girl</a>
+      <a href="#minimalist">🤍 Minimalist</a>
+      <a href="#starboy">🌃 Starboy</a>
+      <a href="#grunge">🕷️ Grunge</a>
+      <a href="#fairycore">🧚‍♀️ Fairycore</a>
+      <a href="#golden-hour">🌅 Golden Hour</a>
+      <a href="#witchy">🔮 Witchy</a>
+      <a href="#gamer">👾 Gamer</a>
+      <a href="#gym">🏋️ Gym</a>
+      <a href="#tropical">🥥 Tropical</a>
+      <a href="#zodiac-fire">🔥 Fire Signs</a>
+      <a href="#zodiac-earth">🌿 Earth Signs</a>
+      <a href="#zodiac-air">💨 Air Signs</a>
+      <a href="#zodiac-water">💧 Water Signs</a>
+    </div>
+  </div>
+
+  <div class="container">
     
-    <div class="jump-menu">
-      <strong>Find Your Vibe:</strong>
-      <div class="jump-links">
-        <a href="#cool-blue">🧊 Cool Blue</a>
-        <a href="#poetcore">📜 Poetcore</a>
-        <a href="#glamoratti">🥂 Glamoratti</a>
+    <section id="cool-blue" class="vibe-section" style="border-top-color: #38bdf8;">
+      <h2>🧊 Cool Blue Aesthetic</h2>
+      <p>Icy, calm, and collected. Perfect for winter aesthetics and clean feeds.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🩵 🧊 🦋 🥶 💎')"><span>🩵 🧊 🦋 🥶 💎</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('ocean eyes 🌊 🪼 🫧')"><span>ocean eyes 🌊 🪼 🫧</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('stay frosty 🌬️ ❄️ 🤍')"><span>stay frosty 🌬️ ❄️ 🤍</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('midnight blue 🌌 🧿 🏙️')"><span>midnight blue 🌌 🧿 🏙️</span><span class="combo-label">Copy</span></button>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section id="cool-blue" class="emoji-section vibe-section">
-    <h2>🧊 The "Cool Blue" Aesthetic</h2>
-    <p>Channel clean, calming, and icy energy. Perfect for minimalist feeds and winter photo dumps.</p>
-    
-    <div class="combo-grid">
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('🩵 🧊 🦋 🥶 💎')">
-        <span>🩵 🧊 🦋 🥶 💎</span> <span class="combo-label">Copy</span>
-      </button>
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('ocean eyes 🌊 🪼 🫧')">
-        <span>ocean eyes 🌊 🪼 🫧</span> <span class="combo-label">Copy</span>
-      </button>
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('stay frosty 🌬️ ❄️ 🤍')">
-        <span>stay frosty 🌬️ ❄️ 🤍</span> <span class="combo-label">Copy</span>
-      </button>
-    </div>
-  </section>
+    <section id="poetcore" class="vibe-section" style="border-top-color: #8b5cf6;">
+      <h2>📜 Poetcore & Dark Academia</h2>
+      <p>Vintage books, rainy days, and romanticizing your studies.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('📜 🕯️ ☕ 🕰️')"><span>📜 🕯️ ☕ 🕰️</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('poetry & prose 🖋️ 🥀 🪞')"><span>poetry & prose 🖋️ 🥀 🪞</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('rainy days 🌧️ 🎻 🍂')"><span>rainy days 🌧️ 🎻 🍂</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('classic art 🏛️ 🖼️ 🕊️')"><span>classic art 🏛️ 🖼️ 🕊️</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
 
-  <section id="poetcore" class="emoji-section vibe-section">
-    <h2>📜 Poetcore & Dark Academia</h2>
-    <p>Vintage, romantic, and bookish vibes. Ideal for slow Sundays, reading nooks, and cozy stories.</p>
-    
-    <div class="combo-grid">
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('📜 🕯️ ☕ 🕰️')">
-        <span>📜 🕯️ ☕ 🕰️</span> <span class="combo-label">Copy</span>
-      </button>
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('romanticize life 🖋️ 🥀 🪞')">
-        <span>romanticize life 🖋️ 🥀 🪞</span> <span class="combo-label">Copy</span>
-      </button>
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('rainy days 🌧️ 🎻 🍂')">
-        <span>rainy days 🌧️ 🎻 🍂</span> <span class="combo-label">Copy</span>
-      </button>
-    </div>
-  </section>
+    <section id="glamoratti" class="vibe-section" style="border-top-color: #eab308;">
+      <h2>🥂 Glamoratti & Old Money</h2>
+      <p>Luxury, flash photography, and weekend trips. The ultimate It-Girl energy.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🥂 ✨ 🚕 🍒 🍾')"><span>🥂 ✨ 🚕 🍒 🍾</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('downtown 🍸 🪩 🖤')"><span>downtown 🍸 🪩 🖤</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('out of office 🕶️ 💳 🛥️')"><span>out of office 🕶️ 💳 🛥️</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('old money 🐎 🕰️ 💸')"><span>old money 🐎 🕰️ 💸</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
 
-  <section id="glamoratti" class="emoji-section vibe-section">
-    <h2>🥂 Glamoratti & Old Money</h2>
-    <p>Flash photography, confidence, and weekend luxury. For the "It Girl" night out captions.</p>
-    
-    <div class="combo-grid">
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('🥂 ✨ 🚕 🍒 🍾')">
-        <span>🥂 ✨ 🚕 🍒 🍾</span> <span class="combo-label">Copy</span>
-      </button>
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('downtown nights 🍸 🪩 🖤')">
-        <span>downtown nights 🍸 🪩 🖤</span> <span class="combo-label">Copy</span>
-      </button>
-      <button class="copy-emoji-btn combo-btn" onclick="copyThisEmoji('out of office 🕶️ 💳 🛥️')">
-        <span>out of office 🕶️ 💳 🛥️</span> <span class="combo-label">Copy</span>
-      </button>
-    </div>
-  </section>
+    <section id="coquette" class="vibe-section" style="border-top-color: #f472b6;">
+      <h2>🎀 Coquette & Soft Girl</h2>
+      <p>Hyper-feminine, delicate, and sweet. Lots of pink and bows.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🎀 🦢 🩰 💌')"><span>🎀 🦢 🩰 💌</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('cherry gloss 🍒 💋 💄')"><span>cherry gloss 🍒 💋 💄</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('angel energy 👼 ☁️ 🤍')"><span>angel energy 👼 ☁️ 🤍</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('strawberry cake 🍓 🍰 🧸')"><span>strawberry cake 🍓 🍰 🧸</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
 
-  <div id="copyToast" class="copy-toast">Copied to clipboard!</div>
+    <section id="cottagecore" class="vibe-section" style="border-top-color: #84cc16;">
+      <h2>🍄 Cottagecore</h2>
+      <p>Wholesome nature, baking bread, and living slowly in the countryside.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🍄 🧺 🐸 🌻')"><span>🍄 🧺 🐸 🌻</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('baking day 🥧 🍓 🍯')"><span>baking day 🥧 🍓 🍯</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('garden fairy 🪴 🦋 🌷')"><span>garden fairy 🪴 🦋 🌷</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('slow living 📖 🍵 🏡')"><span>slow living 📖 🍵 🏡</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="cyber-y2k" class="vibe-section" style="border-top-color: #a855f7;">
+      <h2>💿 Cyber Y2K</h2>
+      <p>Tech meets 2000s nostalgia. Glitchy, shiny, and futuristic.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('💿 🎧 👾 🌐')"><span>💿 🎧 👾 🌐</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('star girl ⭐️ 🪩 🔋')"><span>star girl ⭐️ 🪩 🔋</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('matrix mode 🕶️ 💻 📟')"><span>matrix mode 🕶️ 💻 📟</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('digital heart 🩷 ⛓️ 🚀')"><span>digital heart 🩷 ⛓️ 🚀</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="matcha" class="vibe-section" style="border-top-color: #22c55e;">
+      <h2>🍵 Matcha Girl & Wellness</h2>
+      <p>Pilates, green juice, skincare routines, and early mornings.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🍵 🧘‍♀️ 🥑 🌿')"><span>🍵 🧘‍♀️ 🥑 🌿</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('morning routine 🧴 🫧 🛏️')"><span>morning routine 🧴 🫧 🛏️</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('hot girl walk 🎧 👟 🌳')"><span>hot girl walk 🎧 👟 🌳</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('self care 🧖‍♀️ 🥒 🧊')"><span>self care 🧖‍♀️ 🥒 🧊</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="minimalist" class="vibe-section" style="border-top-color: #94a3b8;">
+      <h2>🤍 Minimalist Clean Girl</h2>
+      <p>Neutral colors, slicked-back hair, and absolute simplicity.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🤍 🕊️ ☁️ 🥛')"><span>🤍 🕊️ ☁️ 🥛</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('less is more 🕯️ 🤎 📜')"><span>less is more 🕯️ 🤎 📜</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('clean aesthetic 🫧 🧼 🐚')"><span>clean aesthetic 🫧 🧼 🐚</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('neutral tones 🥥 ☕ beige')"><span>neutral tones 🥥 ☕ 🧸</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="starboy" class="vibe-section" style="border-top-color: #1e293b;">
+      <h2>🌃 Starboy / Night Drive</h2>
+      <p>Late night drives, neon lights, and city skylines.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🌃 🏎️ 💨 🎧')"><span>🌃 🏎️ 💨 🎧</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('after hours 🌙 🦇 🖤')"><span>after hours 🌙 🦇 🖤</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('city lights 🚦 🏙️ 🚬')"><span>city lights 🚦 🏙️ 🚬</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('street wear 👟 ⛓️ 📱')"><span>street wear 👟 ⛓️ 📱</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="grunge" class="vibe-section" style="border-top-color: #000000;">
+      <h2>🕷️ Grunge & Alt</h2>
+      <p>Dark, moody, vintage bands, and heavy eyeliner.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🕷️ 🕸️ 🖤 ⛓️')"><span>🕷️ 🕸️ 🖤 ⛓️</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('vinyl records 💽 🎸 🚬')"><span>vinyl records 💽 🎸 🚬</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('rebel 🩸 🦇 🔪')"><span>rebel 🩸 🦇 🔪</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('alt fashion 🧷 🏴‍☠️ 🎱')"><span>alt fashion 🧷 🏴‍☠️ 🎱</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="fairycore" class="vibe-section" style="border-top-color: #bef264;">
+      <h2>🧚‍♀️ Fairycore</h2>
+      <p>Magical forests, glittering wings, and enchanted objects.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🧚‍♀️ ✨ 🌿 🍄')"><span>🧚‍♀️ ✨ 🌿 🍄</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('enchanted 🦋 🌸 🪄')"><span>enchanted 🦋 🌸 🪄</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('woodland 🦌 🌳 🌰')"><span>woodland 🦌 🌳 🌰</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('pixie dust 🧚‍♂️ 💫 🍃')"><span>pixie dust 🧚‍♂️ 💫 🍃</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="golden-hour" class="vibe-section" style="border-top-color: #fb923c;">
+      <h2>🌅 Golden Hour</h2>
+      <p>Sun-kissed skin, sunset drives, and endless summer.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🌅 🍯 🌻 ✨')"><span>🌅 🍯 🌻 ✨</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('sun kissed 🌞 🍹 💛')"><span>sun kissed 🌞 🍹 💛</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('summer nights 🌇 🚗 🌴')"><span>summer nights 🌇 🚗 🌴</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('beach glow 🐚 🏖️ ☀️')"><span>beach glow 🐚 🏖️ ☀️</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="witchy" class="vibe-section" style="border-top-color: #6b21a8;">
+      <h2>🔮 Witchy & Mystical</h2>
+      <p>Crystals, tarot cards, moon phases, and spiritual energy.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🔮 🌙 ✨ 🧿')"><span>🔮 🌙 ✨ 🧿</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('tarot reading 🎴 🕯️ 🦇')"><span>tarot reading 🎴 🕯️ 🦇</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('crystal child 💎 🪐 🌿')"><span>crystal child 💎 🪐 🌿</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('moon child 🌔 🦉 🖤')"><span>moon child 🌔 🦉 🖤</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="gamer" class="vibe-section" style="border-top-color: #ec4899;">
+      <h2>👾 Gamer / E-Girl</h2>
+      <p>RGB lights, cozy gaming setups, and pixel art.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('👾 🎮 🎧 🩷')"><span>👾 🎮 🎧 🩷</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('level up 🆙 ⭐ 🕹️')"><span>level up 🆙 ⭐ 🕹️</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('pc setup 💻 🖱️ 🌸')"><span>pc setup 💻 🖱️ 🌸</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('energy drink 🥫 🔋 💥')"><span>energy drink 🥫 🔋 💥</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="gym" class="vibe-section" style="border-top-color: #ef4444;">
+      <h2>🏋️ Gym & Fitness</h2>
+      <p>Protein shakes, heavy lifting, and hitting PRs.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🏋️ 💦 🔥 🦍')"><span>🏋️ 💦 🔥 🦍</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('gains season 💪 🥩 😤')"><span>gains season 💪 🥩 😤</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('gym rat 🐀 🎧 🏃‍♂️')"><span>gym rat 🐀 🎧 🏃‍♂️</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('pre workout ⚡ 💊 🥵')"><span>pre workout ⚡ 💊 🥵</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="tropical" class="vibe-section" style="border-top-color: #14b8a6;">
+      <h2>🥥 Tropical Vacation</h2>
+      <p>Island hopping, coconuts, and out-of-office automated emails.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🥥 🌴 🌺 🌊')"><span>🥥 🌴 🌺 🌊</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('island time 🏝️ 🥭 ⛵')"><span>island time 🏝️ 🥭 ⛵</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('boarding pass ✈️ 🛂 🧳')"><span>boarding pass ✈️ 🛂 🧳</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('poolside 🦩 👙 🍹')"><span>poolside 🦩 👙 🍹</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="zodiac-fire" class="vibe-section" style="border-top-color: #f97316;">
+      <h2>🔥 Fire Signs (Aries, Leo, Sag)</h2>
+      <p>Bold, passionate, dramatic, and unstoppable.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🔥 🌶️ 🐆 👑')"><span>🔥 🌶️ 🐆 👑</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Aries ♈ 💥 🥊')"><span>Aries ♈ 💥 🥊</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Leo ♌ ✨ 🦁')"><span>Leo ♌ ✨ 🦁</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Sagittarius ♐ 🏹 ✈️')"><span>Sagittarius ♐ 🏹 ✈️</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="zodiac-earth" class="vibe-section" style="border-top-color: #15803d;">
+      <h2>🌿 Earth Signs (Taurus, Virgo, Cap)</h2>
+      <p>Grounded, luxurious, organized, and ambitious.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('🌿 💰 ⛰️ 🤎')"><span>🌿 💰 ⛰️ 🤎</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Taurus ♉ 🥐 🛋️')"><span>Taurus ♉ 🥐 🛋️</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Virgo ♍ 📋 🫧')"><span>Virgo ♍ 📋 🫧</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Capricorn ♑ 💼 📈')"><span>Capricorn ♑ 💼 📈</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="zodiac-air" class="vibe-section" style="border-top-color: #60a5fa;">
+      <h2>💨 Air Signs (Gemini, Libra, Aqua)</h2>
+      <p>Social, intellectual, artistic, and unpredictable.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('💨 🦋 💭 🪩')"><span>💨 🦋 💭 🪩</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Gemini ♊ 🎭 📱')"><span>Gemini ♊ 🎭 📱</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Libra ♎ ⚖️ 🩰')"><span>Libra ♎ ⚖️ 🩰</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Aquarius ♒ 👽 🌌')"><span>Aquarius ♒ 👽 🌌</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+    <section id="zodiac-water" class="vibe-section" style="border-top-color: #0ea5e9;">
+      <h2>💧 Water Signs (Cancer, Scorpio, Pisces)</h2>
+      <p>Emotional, intuitive, deep, and creative.</p>
+      <div class="combo-grid">
+        <button class="combo-btn" onclick="copyThisEmoji('💧 🌊 🔮 🧿')"><span>💧 🌊 🔮 🧿</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Cancer ♋ 🦀 🏡')"><span>Cancer ♋ 🦀 🏡</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Scorpio ♏ 🦂 🖤')"><span>Scorpio ♏ 🦂 🖤</span><span class="combo-label">Copy</span></button>
+        <button class="combo-btn" onclick="copyThisEmoji('Pisces ♓ 🧜‍♀️ 🎨')"><span>Pisces ♓ 🧜‍♀️ 🎨</span><span class="combo-label">Copy</span></button>
+      </div>
+    </section>
+
+  </div>
+
+  <div id="copyToast" class="copy-toast" style="display: none; position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); z-index: 9999;">Copied to clipboard!</div>
 
 </main>
 
@@ -204,7 +480,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Aesthetic Emoji Combos & Bio Ideas (Copy & Paste)",
-  "description": "Elevate your IG or TikTok with 2026's top aesthetic emoji combos! Copy and paste trending sets for Cool Blue, Poetcore, Glamoratti, and more.",
+  "description": "Elevate your IG or TikTok with 2026's top aesthetic emoji combos! Copy and paste trending sets for Coquette, Old Money, Zodiac, and more.",
   "url": "https://smileymeaning.com/aesthetic-emoji-combos/",
   "author": {
     "@type": "Organization",
@@ -216,27 +492,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
 
 <script>
-  // 1. Initialize Twemoji with Lazy Loading
   document.addEventListener('DOMContentLoaded', function() {
     twemoji.parse(document.body, {
       base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
       folder: 'svg',
       ext: '.svg',
-      attributes: function(icon, variant) {
-        return { loading: 'lazy' }; 
-      }
+      attributes: function() { return { loading: 'lazy' }; }
     });
   });
 
-  // 2. Copy Emoji Function (Hooked exactly into your existing toast CSS)
   function copyThisEmoji(emojiChar) {
     navigator.clipboard.writeText(emojiChar).then(() => {
       const toast = document.getElementById('copyToast');
       toast.innerText = `Copied ${emojiChar} to clipboard!`;
-      toast.classList.add('show');
+      toast.style.display = 'block';
+      toast.style.opacity = '1';
       
       setTimeout(() => {
-        toast.classList.remove('show');
+        toast.style.display = 'none';
       }, 2000);
     }).catch(err => {
       console.error('Failed to copy emoji: ', err);
