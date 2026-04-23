@@ -36,55 +36,27 @@
     
     /* 1. Master Search Bar in Hero */
     .hero-search {
-      background: #fff;
-      padding: 8px;
-      border-radius: 50px;
-      box-shadow: 0 15px 35px rgba(0,0,0,0.1);
-      display: flex;
-      border: 2px solid transparent;
-      transition: all 0.3s ease;
+      background: #fff; padding: 8px; border-radius: 50px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.1); display: flex;
+      border: 2px solid transparent; transition: all 0.3s ease;
     }
-    .hero-search:focus-within {
-      border-color: var(--primary);
-      box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
-    }
+    .hero-search:focus-within { border-color: var(--primary); box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2); }
     .hero-search input {
-      border: none;
-      flex-grow: 1;
-      padding: 15px 25px;
-      font-size: 1.1rem;
-      outline: none;
-      border-radius: 50px;
-      color: var(--text-dark);
+      border: none; flex-grow: 1; padding: 15px 25px; font-size: 1.1rem;
+      outline: none; border-radius: 50px; color: var(--text-dark);
     }
     .hero-search button {
       background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-      color: #fff;
-      border: none;
-      padding: 12px 35px;
-      border-radius: 40px;
-      font-size: 1.05rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: transform 0.2s, box-shadow 0.2s;
+      color: #fff; border: none; padding: 12px 35px; border-radius: 40px;
+      font-size: 1.05rem; font-weight: 700; cursor: pointer; transition: transform 0.2s, box-shadow 0.2s;
     }
-    .hero-search button:hover { 
-      transform: scale(1.05); 
-      box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
-    }
+    .hero-search button:hover { transform: scale(1.05); box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4); }
     
-    .hero-links {
-      font-size: 0.95rem;
-      color: #666;
-    }
-    .hero-links a {
-      color: var(--primary);
-      text-decoration: none;
-      font-weight: 600;
-    }
+    .hero-links { font-size: 0.95rem; color: #666; }
+    .hero-links a { color: var(--primary); text-decoration: none; font-weight: 600; }
     .hero-links a:hover { text-decoration: underline; }
 
-    /* --- LIVE SEARCH HYBRID STYLES --- */
+    /* Live Search Dropdown */
     .search-suggestions {
       position: absolute; top: 100%; left: 0; right: 0;
       background: #fff; border-radius: 12px; box-shadow: 0 15px 35px rgba(0,0,0,0.15);
@@ -95,157 +67,101 @@
       padding: 14px 20px; display: flex; align-items: center; justify-content: space-between;
       border-bottom: 1px solid #f1f2f6; font-weight: 600;
     }
-    .suggestion-item:last-child { border-bottom: none; }
-    
-    .suggestion-item.active-link {
-      cursor: pointer; color: var(--text-dark); transition: background 0.2s;
-    }
-    .suggestion-item.active-link:hover {
-      background: #f8f9fa; color: var(--primary);
-    }
-    .suggestion-item.locked-link {
-      cursor: not-allowed; color: #a4b0be; background: #fafbfc;
-    }
-    .locked-badge {
-      font-size: 0.75rem; background: #dfe4ea; color: #747d8c; 
-      padding: 4px 10px; border-radius: 50px; font-weight: bold; letter-spacing: 0.5px;
-    }
-    .active-badge {
-      font-size: 0.75rem; background: #e3f2fd; color: #0984e3; 
-      padding: 4px 10px; border-radius: 50px; font-weight: bold; letter-spacing: 0.5px;
-    }
-    .sugg-emoji-icon { font-size: 1.2rem; margin-right: 8px; vertical-align: middle; }
+    .suggestion-item.active-link { cursor: pointer; color: var(--text-dark); transition: background 0.2s; }
+    .suggestion-item.active-link:hover { background: #f8f9fa; color: var(--primary); }
+    .suggestion-item.locked-link { cursor: not-allowed; color: #a4b0be; background: #fafbfc; }
+    .locked-badge { font-size: 0.75rem; background: #dfe4ea; color: #747d8c; padding: 4px 10px; border-radius: 50px; font-weight: bold; }
+    .active-badge { font-size: 0.75rem; background: #e3f2fd; color: #0984e3; padding: 4px 10px; border-radius: 50px; font-weight: bold; }
 
     /* 2. Trending Ticker */
-    .ticker-wrap {
-      background: #fff;
-      border-bottom: 1px solid rgba(0,0,0,0.05);
-      overflow: hidden;
-      white-space: nowrap;
-      padding: 12px 0;
-    }
-    .ticker-content {
-      display: inline-block;
-      animation: ticker 30s linear infinite;
-    }
-    .ticker-item {
-      display: inline-block;
-      padding: 0 2rem;
-      font-size: 0.95rem;
-      color: #666;
-      font-weight: 500;
-    }
+    .ticker-wrap { background: #fff; border-bottom: 1px solid rgba(0,0,0,0.05); overflow: hidden; white-space: nowrap; padding: 12px 0; }
+    .ticker-content { display: inline-block; animation: ticker 30s linear infinite; }
+    .ticker-item { display: inline-block; padding: 0 2rem; font-size: 0.95rem; color: #666; font-weight: 500; }
     .ticker-item span { color: #ff4757; font-weight: 700; }
-    @keyframes ticker {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-50%); }
-    }
+    @keyframes ticker { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
 
-    /* 3. Category Grid & View All Button */
-    .category-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
-      gap: 20px;
-      margin-top: 20px;
-    }
+    /* 3. Category Grid */
+    .category-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 20px; margin-top: 20px; }
     .view-all-cats {
-      display: block; width: 100%; text-align: center;
-      background: #f1f2f6; color: var(--text-dark); padding: 18px;
-      border-radius: 12px; margin-top: 25px; font-size: 1.1rem;
-      font-weight: 700; text-decoration: none; transition: all 0.3s;
-      border: 1px solid #dfe4ea;
+      display: block; width: 100%; text-align: center; background: #f1f2f6; color: var(--text-dark);
+      padding: 18px; border-radius: 12px; margin-top: 25px; font-size: 1.1rem; font-weight: 700;
+      text-decoration: none; transition: all 0.3s; border: 1px solid #dfe4ea;
     }
-    .view-all-cats:hover {
-      background: #fff; border-color: var(--primary); color: var(--primary);
-      transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-    }
+    .view-all-cats:hover { background: #fff; border-color: var(--primary); color: var(--primary); transform: translateY(-2px); box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
 
     /* 4. Spotlight Banner */
     .spotlight-banner {
-      background: linear-gradient(135deg, #1a1b41 0%, #0b0f19 100%);
-      border-radius: 20px; padding: 40px; margin: 60px 0; text-align: center;
-      position: relative; overflow: hidden; border: 1px solid rgba(0, 243, 255, 0.2);
-      box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+      background: linear-gradient(135deg, #1a1b41 0%, #0b0f19 100%); border-radius: 20px; padding: 40px; margin: 60px 0; text-align: center;
+      position: relative; overflow: hidden; border: 1px solid rgba(0, 243, 255, 0.2); box-shadow: 0 15px 35px rgba(0,0,0,0.15);
     }
-    .spotlight-banner::before {
-      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px;
-      background: linear-gradient(90deg, #00f3ff, #bf00ff);
-    }
-    .spotlight-tag {
-      background: rgba(191, 0, 255, 0.2); color: #00f3ff; padding: 6px 15px; 
-      border-radius: 50px; font-size: 0.85rem; font-weight: 700; 
-      text-transform: uppercase; letter-spacing: 1px; display: inline-block; margin-bottom: 15px;
-    }
+    .spotlight-banner::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, #00f3ff, #bf00ff); }
+    .spotlight-tag { background: rgba(191, 0, 255, 0.2); color: #00f3ff; padding: 6px 15px; border-radius: 50px; font-size: 0.85rem; font-weight: 700; text-transform: uppercase; margin-bottom: 15px; display: inline-block; }
     .spotlight-banner h2 { color: #fff; font-size: 2.2rem; margin: 0 0 15px 0; }
     .spotlight-banner p { color: #94a3b8; font-size: 1.1rem; max-width: 600px; margin: 0 auto 25px; }
-    .spotlight-btn {
-      display: inline-block; background: linear-gradient(45deg, #00f3ff, #bf00ff);
-      color: #fff; font-weight: 700; padding: 12px 30px; border-radius: 50px;
-      text-decoration: none; transition: transform 0.2s;
-    }
+    .spotlight-btn { display: inline-block; background: linear-gradient(45deg, #00f3ff, #bf00ff); color: #fff; font-weight: 700; padding: 12px 30px; border-radius: 50px; text-decoration: none; transition: transform 0.2s; }
     .spotlight-btn:hover { transform: scale(1.05); }
     .spotlight-emoji { font-size: 60px; margin-top: 15px; filter: drop-shadow(0 5px 15px rgba(0,243,255,0.4)); display: inline-block; }
 
-    /* 5. Trending & New Grid */
-    .popular-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
-      gap: 15px;
-      margin-top: 20px;
-    }
-    .pop-card {
-      background: #fff; border: 1px solid #eee; border-radius: 12px;
-      padding: 20px; text-align: center; transition: 0.2s;
-      display: flex; flex-direction: column; align-items: center; color: var(--text-dark);
-    }
-    .pop-card:hover {
-      transform: translateY(-4px); border-color: var(--primary); text-decoration: none; box-shadow: var(--shadow);
-    }
+    /* 5. Trending Grid */
+    .popular-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 15px; margin-top: 20px; }
+    .pop-card { background: #fff; border: 1px solid #eee; border-radius: 12px; padding: 20px; text-align: center; transition: 0.2s; display: flex; flex-direction: column; align-items: center; color: var(--text-dark); }
+    .pop-card:hover { transform: translateY(-4px); border-color: var(--primary); text-decoration: none; box-shadow: var(--shadow); }
     .pop-emoji { font-size: 36px; margin-bottom: 8px; transition: transform 0.3s; }
     .pop-card:hover .pop-emoji { transform: scale(1.15) rotate(5deg); }
     .pop-name { font-size: 0.85rem; font-weight: 600; }
-    .new-badge {
-      background: #ff4757; color: white; font-size: 0.65rem; padding: 2px 6px;
-      border-radius: 4px; font-weight: bold; margin-bottom: 5px; letter-spacing: 0.5px;
+    .new-badge { background: #ff4757; color: white; font-size: 0.65rem; padding: 2px 6px; border-radius: 4px; font-weight: bold; margin-bottom: 5px; }
+
+    /* 6. Dynamic Games Block Styles (Restored) */
+    .games-section { margin: 60px auto; }
+    .random-games-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .game-teaser-card {
+      background: #fff; border: 1px solid #eee; border-radius: 15px; padding: 25px; text-align: center;
+      text-decoration: none; color: var(--text-dark); transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .game-teaser-card:hover {
+      transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.08); border-color: #ffde00;
+    }
+    .game-teaser-card .icon { font-size: 3.5rem; margin-bottom: 10px; }
+    .game-teaser-card h3 { margin: 0 0 10px 0; font-size: 1.3rem; }
+    .game-teaser-card p { margin: 0; color: #666; font-size: 0.95rem; }
+    
+    .all-games-block {
+      background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%); color: #2d3436; border-radius: 16px;
+      padding: 25px; text-align: center; display: block; margin-top: 20px; text-decoration: none;
+      font-weight: bold; box-shadow: 0 5px 15px rgba(255, 154, 158, 0.3); transition: transform 0.2s;
+    }
+    .all-games-block:hover { transform: scale(1.02); }
+    .all-games-block h2 { margin: 0 0 5px 0; font-size: 1.8rem; }
+    .all-games-block p { margin: 0; color: #555; }
+
+    @media(max-width: 600px) {
+      .random-games-grid { grid-template-columns: 1fr; }
     }
 
-    /* 6. Daily Challenge */
-    .daily-challenge {
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-      border-radius: 16px; padding: 30px; color: white; text-align: center;
-      margin: 40px 0; box-shadow: 0 10px 25px rgba(118, 75, 162, 0.3);
-    }
-    .challenge-emoji { font-size: 60px; margin-bottom: 10px; display: inline-block; }
-    .challenge-options { display: flex; gap: 10px; justify-content: center; margin-top: 20px; }
-    .challenge-btn {
-      background: rgba(255,255,255,0.2); border: 2px solid rgba(255,255,255,0.4);
-      color: white; padding: 10px 20px; border-radius: 30px; cursor: pointer;
-      font-weight: 600; transition: 0.2s; text-decoration: none;
-    }
-    .challenge-btn:hover { background: #fff; color: #764ba2; }
-
-    /* Custom scale for Twemoji inside elements */
     img.emoji { height: 1em; width: 1em; margin: 0 .05em 0 .1em; vertical-align: -0.1em; }
   </style>
 </head>
 
 <body>
 
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ2WQ8LH"
-height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NJ2WQ8LH" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
 <header class="site-header">
   <div class="container">
     <div class="header-inner">
-      <div class="logo">
-        <a href="/">😊 SmileyMeaning</a>
-      </div>
+      <div class="logo"><a href="/">😊 SmileyMeaning</a></div>
       <nav class="top-nav">
         <a href="/all-emojis/">📋 All Emojis</a>
         <a href="/quiz/">🧩 Quiz</a>
         <a href="/emoji-mixer/">🎛️ Emoji Mixer</a>
         <a href="/emoji-combo/">➕ Emoji Combo</a>
         <a href="/emoji-history/">📖 History</a>
-        <a href="/trending-emojis/">🔥 Trending Emojis</a>
       </nav>
     </div>
   </div>
@@ -257,12 +173,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container" style="text-align: center;">
       <h1 style="font-size: 3rem; margin-bottom: 15px;">Emoji Dictionary & Translator</h1>
       <p class="hero-sub" style="max-width: 700px; margin: 0 auto;">
-        Unlock the hidden internet slang. Search our massive database to understand the real meaning, tone, and context of emojis used in group chats and social media.
+        Unlock the hidden internet slang. Search our massive database to understand the real meaning, tone, and context of emojis used in group chats.
       </p>
 
       <div style="position: relative; max-width: 650px; margin: 30px auto 15px;">
-        <form class="hero-search" id="emojiSearchForm" onsubmit="handleSearch(event)">
-          <input type="text" id="emojiSearchInput" placeholder="Search any emoji (e.g. skull, cap, alien)..." autocomplete="off" required>
+        <form class="hero-search" action="/search/" method="get" id="emojiSearchForm">
+          <input type="text" name="q" id="emojiSearchInput" placeholder="Search any emoji (e.g. skull, cap, alien)..." autocomplete="off" required>
           <button type="submit">🔍 Search</button>
         </form>
         <div id="searchSuggestions" class="search-suggestions"></div>
@@ -283,42 +199,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <section class="categories">
     <div class="container">
       <h2>Explore Top Categories</h2>
-
       <div class="category-grid">
-        <a class="category-card" href="/category/joy/">
-          <span>😂</span>
-          <h3>Joy & Humor</h3>
-        </a>
-        <a class="category-card" href="/category/love/">
-          <span>❤️</span>
-          <h3>Love & Romance</h3>
-        </a>
-        <a class="category-card" href="/category/attitude/">
-          <span>💅</span>
-          <h3>Attitude & Sass</h3>
-        </a>
-        <a class="category-card" href="/category/hand-gestures/">
-          <span>✌️</span>
-          <h3>Hand Gestures</h3>
-        </a>
-        <a class="category-card" href="/category/technology-and-objects/">
-          <span>💻</span>
-          <h3>Tech & Objects</h3>
-        </a>
-        <a class="category-card" href="/category/travel-and-places/">
-          <span>✈️</span>
-          <h3>Travel & Places</h3>
-        </a>
-        <a class="category-card" href="/category/nature-and-animals/">
-          <span>🌿</span>
-          <h3>Nature & Animals</h3>
-        </a>
-        <a class="category-card" href="/category/flags/">
-          <span>🚩</span>
-          <h3>Flags & Symbols</h3>
-        </a>
+        <a class="category-card" href="/category/joy/"><span>😂</span><h3>Joy & Humor</h3></a>
+        <a class="category-card" href="/category/love/"><span>❤️</span><h3>Love & Romance</h3></a>
+        <a class="category-card" href="/category/attitude/"><span>💅</span><h3>Attitude & Sass</h3></a>
+        <a class="category-card" href="/category/hand-gestures/"><span>✌️</span><h3>Hand Gestures</h3></a>
+        <a class="category-card" href="/category/technology-and-objects/"><span>💻</span><h3>Tech & Objects</h3></a>
+        <a class="category-card" href="/category/travel-and-places/"><span>✈️</span><h3>Travel & Places</h3></a>
+        <a class="category-card" href="/category/nature-and-animals/"><span>🌿</span><h3>Nature & Animals</h3></a>
+        <a class="category-card" href="/category/flags/"><span>🚩</span><h3>Flags & Symbols</h3></a>
       </div>
-
       <a href="/category/" class="view-all-cats">📂 Browse All 21 Categories</a>
     </div>
   </section>
@@ -337,92 +227,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="container">
       <h2>Trending & New Additions</h2>
       <p style="color: #666; margin-top:-10px; margin-bottom: 20px;">The most searched emojis and our newest slang breakdowns.</p>
-
       <div class="popular-grid">
-        <a href="/emoji/skull/" class="pop-card">
-          <span class="pop-emoji">💀</span>
-          <span class="pop-name">Skull</span>
-        </a>
-        <a href="/emoji/ninja/" class="pop-card">
-          <span class="new-badge">NEW</span>
-          <span class="pop-emoji">🥷</span>
-          <span class="pop-name">Ninja</span>
-        </a>
-        <a href="/emoji/red-heart/" class="pop-card">
-          <span class="pop-emoji">❤️</span>
-          <span class="pop-name">Red Heart</span>
-        </a>
-        <a href="/emoji/flying-saucer/" class="pop-card">
-          <span class="new-badge">NEW</span>
-          <span class="pop-emoji">🛸</span>
-          <span class="pop-name">Flying Saucer</span>
-        </a>
-        <a href="/emoji/nail-polish/" class="pop-card">
-          <span class="pop-emoji">💅</span>
-          <span class="pop-name">Nail Polish</span>
-        </a>
-        <a href="/emoji/magic-wand/" class="pop-card">
-          <span class="new-badge">NEW</span>
-          <span class="pop-emoji">🪄</span>
-          <span class="pop-name">Magic Wand</span>
-        </a>
-        <a href="/emoji/loudly-crying-face/" class="pop-card">
-          <span class="pop-emoji">😭</span>
-          <span class="pop-name">Loudly Crying</span>
-        </a>
-        <a href="/emoji/triangular-flag/" class="pop-card">
-          <span class="new-badge">NEW</span>
-          <span class="pop-emoji">🚩</span>
-          <span class="pop-name">Red Flag</span>
-        </a>
-        <a href="/emoji/camera-with-flash/" class="pop-card">
-          <span class="new-badge">NEW</span>
-          <span class="pop-emoji">📸</span>
-          <span class="pop-name">Camera Flash</span>
-        </a>
-        <a href="/emoji/billed-cap/" class="pop-card">
-          <span class="pop-emoji">🧢</span>
-          <span class="pop-name">Billed Cap</span>
-        </a>
-        <a href="/emoji/magnet/" class="pop-card">
-          <span class="new-badge">NEW</span>
-          <span class="pop-emoji">🧲</span>
-          <span class="pop-name">Magnet</span>
-        </a>
-        <a href="/emoji/melting-face/" class="pop-card">
-          <span class="pop-emoji">🫠</span>
-          <span class="pop-name">Melting Face</span>
-        </a>
+        <a href="/emoji/skull/" class="pop-card"><span class="pop-emoji">💀</span><span class="pop-name">Skull</span></a>
+        <a href="/emoji/ninja/" class="pop-card"><span class="new-badge">NEW</span><span class="pop-emoji">🥷</span><span class="pop-name">Ninja</span></a>
+        <a href="/emoji/red-heart/" class="pop-card"><span class="pop-emoji">❤️</span><span class="pop-name">Red Heart</span></a>
+        <a href="/emoji/flying-saucer/" class="pop-card"><span class="new-badge">NEW</span><span class="pop-emoji">🛸</span><span class="pop-name">Flying Saucer</span></a>
+        <a href="/emoji/nail-polish/" class="pop-card"><span class="pop-emoji">💅</span><span class="pop-name">Nail Polish</span></a>
+        <a href="/emoji/magic-wand/" class="pop-card"><span class="new-badge">NEW</span><span class="pop-emoji">🪄</span><span class="pop-name">Magic Wand</span></a>
+        <a href="/emoji/loudly-crying-face/" class="pop-card"><span class="pop-emoji">😭</span><span class="pop-name">Loudly Crying</span></a>
+        <a href="/emoji/triangular-flag/" class="pop-card"><span class="new-badge">NEW</span><span class="pop-emoji">🚩</span><span class="pop-name">Red Flag</span></a>
+        <a href="/emoji/camera-with-flash/" class="pop-card"><span class="new-badge">NEW</span><span class="pop-emoji">📸</span><span class="pop-name">Camera Flash</span></a>
+        <a href="/emoji/billed-cap/" class="pop-card"><span class="pop-emoji">🧢</span><span class="pop-name">Billed Cap</span></a>
+        <a href="/emoji/magnet/" class="pop-card"><span class="new-badge">NEW</span><span class="pop-emoji">🧲</span><span class="pop-name">Magnet</span></a>
+        <a href="/emoji/melting-face/" class="pop-card"><span class="pop-emoji">🫠</span><span class="pop-name">Melting Face</span></a>
       </div>
     </div>
   </section>
 
-  <section class="container">
-    <div class="daily-challenge">
-      <span class="challenge-emoji">🙃</span>
-      <h3>Daily Challenge</h3>
-      <p>What does the <strong>Upside-Down Face</strong> really mean?</p>
-      <div class="challenge-options">
-        <a href="/quiz/" class="challenge-btn">Simply Happy?</a>
-        <a href="/quiz/" class="challenge-btn">Sarcasm & Chaos?</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="education" style="margin-bottom: 60px;">
-    <div class="container" style="text-align: center; max-width: 800px;">
-      <h2>Emoji Etiquette & Hidden Meanings</h2>
-      <p>
-        Emojis are a universal language, but they can be incredibly tricky. Did you know the 
-        <strong>💀 Skull Emoji</strong> is used by Gen Z to mean "I'm dying of laughter," 
-        not actual death? Or that the <strong>🙂 Slightly Smiling Face</strong> is frequently viewed as passive-aggressive in a work environment?
-      </p>
-      <p>
-        SmileyMeaning is your dictionary for the digital age. We help you decode 
-        mixed messages, understand cross-cultural context, and find the perfect 
-        symbol for every emotion.
-      </p>
-    </div>
+  <section class="container games-section">
+    <h2>Play Emoji Games 🎮</h2>
+    <p style="color: #666; margin-top:-10px;">Test your decoding skills with our interactive puzzles!</p>
+    <div class="random-games-grid" id="random-games-container"></div>
+    <a href="/games/" class="all-games-block">
+      <h2>🚀 Explore the Full Games Hub</h2>
+      <p>Click here to see all our emoji puzzles and challenge your friends!</p>
+    </a>
   </section>
 
 </main>
@@ -434,8 +263,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <a href="/privacy/">Privacy Policy</a>
       <a href="/about/">About Us</a>
       <a href="/contact/">Contact Us</a>
-      <a href="/terms/">Terms</a>
-      <a href="/cookie-policy/">Cookie Policy</a>
     </nav>
   </div>
 </footer>
@@ -443,66 +270,52 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
 <script>
   document.addEventListener('DOMContentLoaded', function() {
-    twemoji.parse(document.body, {
-      base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
-      folder: 'svg',
-      ext: '.svg',
-      attributes: function(icon, variant) {
-        return { loading: 'lazy' }; 
-      }
-    });
+    twemoji.parse(document.body, { base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/', folder: 'svg', ext: '.svg' });
   });
-</script>
 
-<script>
-  // 1. Ticker Script
+  // Ticker and Games Logic
   document.addEventListener("DOMContentLoaded", function() {
-    fetch('/daily-emoji-trends.json')
-      .then(res => res.ok ? res.json() : [])
-      .then(data => {
-        const ticker = document.getElementById('ticker-data');
-        if (!data || data.length === 0) return;
+    fetch('/daily-emoji-trends.json').then(res => res.ok ? res.json() : []).then(data => {
+      const ticker = document.getElementById('ticker-data');
+      if (!data || data.length === 0) return;
+      let itemsHtml = ''; const top5 = data.slice(0, 5);
+      for(let i=0; i<4; i++) {
+        top5.forEach(item => { itemsHtml += `<div class="ticker-item">🔥 ${item.query} <span>Trending</span></div>`; });
+      }
+      ticker.innerHTML = itemsHtml;
+    }).catch(err => console.log("Ticker info unavailable"));
 
-        let itemsHtml = '';
-        const top5 = data.slice(0, 5);
-        
-        for(let i=0; i<4; i++) {
-          top5.forEach(item => {
-            itemsHtml += `
-              <div class="ticker-item">
-                🔥 ${item.query} <span style="color:#ff4757;">Trending</span>
-              </div>
-            `;
-          });
-        }
-        ticker.innerHTML = itemsHtml;
-      })
-      .catch(err => console.log("Ticker info unavailable"));
+    // Games Injection
+    const allGames = [
+      { title: "Guess the Emoji Game", desc: "Decode chocolates, movies, and countries. 90% of people fail the last level!", icon: "🤔💡", link: "/games/guess-the-emoji-game/" },
+      { title: "Bollywood Emoji Game", desc: "Are you a Desi movie buff? Decode blockbusters from Sholay to 3 Idiots!", icon: "🎬🇮🇳", link: "/games/bollywood-movie-game/" },
+      { title: "Hollywood Emoji Game", desc: "Lights, camera, action! Guess famous classics like Titanic and The Matrix!", icon: "🍿🎥", link: "/games/hollywood-movie-game/" }
+    ];
+    const randomGames = allGames.sort(() => 0.5 - Math.random()).slice(0, 2);
+    const gamesContainer = document.getElementById('random-games-container');
+    let gamesHtml = '';
+    randomGames.forEach(game => {
+      gamesHtml += `<a href="${game.link}" class="game-teaser-card"><div class="icon">${game.icon}</div><h3>${game.title}</h3><p>${game.desc}</p></a>`;
+    });
+    gamesContainer.innerHTML = gamesHtml;
   });
 
-  // 2. Hybrid Live Search Logic
+  // Hybrid Search Logic
   let masterEmojiList = [];
   let publishedEmojiSlugs = [];
 
-  // Fetch BOTH JSON files immediately when the page loads
   Promise.all([
     fetch('/data/unicode17-emojis.json').then(res => res.json()),
     fetch('/published-emojis.json').then(res => res.json())
   ]).then(([masterData, publishedData]) => {
-    masterEmojiList = masterData; 
-    publishedEmojiSlugs = publishedData; 
+    masterEmojiList = masterData; publishedEmojiSlugs = publishedData; 
   }).catch(err => console.error("Error loading search data:", err));
 
-  // Helper function: Turn "red-heart" into "Red Heart"
   function formatName(slug) {
-    if(!slug) return "";
-    return slug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
+    if(!slug) return ""; return slug.split('-').map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(' ');
   }
-
-  // Generate a reliable slug from name if the JSON lacks it
   function generateSlug(name) {
-    if(!name) return "";
-    return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+    if(!name) return ""; return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
   }
 
   const searchInput = document.getElementById('emojiSearchInput');
@@ -510,98 +323,46 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   searchInput.addEventListener('input', function() {
     const query = this.value.toLowerCase().trim();
+    if (query.length < 2 || masterEmojiList.length === 0) { suggestionsBox.style.display = 'none'; return; }
 
-    if (query.length < 2 || masterEmojiList.length === 0) {
-      suggestionsBox.style.display = 'none';
-      return;
-    }
-
-    // Filter master list based on query (Checking both Name and generated Slug)
     const allMatches = masterEmojiList.filter(item => {
       const nameMatch = item.name ? item.name.toLowerCase().includes(query) : false;
       const slugMatch = (item.slug || generateSlug(item.name)).toLowerCase().includes(query.replace(/\s+/g, '-'));
       return nameMatch || slugMatch;
-    }).slice(0, 10); // Show top 10 results to make it robust
+    }).slice(0, 10);
 
-    if (allMatches.length === 0) {
-      suggestionsBox.style.display = 'none';
-      return;
-    }
+    if (allMatches.length === 0) { suggestionsBox.style.display = 'none'; return; }
 
-    const publishedMatches = [];
-    const lockedMatches = [];
-
-    // Sort into Published vs Locked
+    const publishedMatches = []; const lockedMatches = [];
     allMatches.forEach(match => {
       const currentSlug = match.slug || generateSlug(match.name);
-      if (publishedEmojiSlugs.includes(currentSlug)) {
-        // Attach the validated slug for safe routing
-        match.validatedSlug = currentSlug;
-        publishedMatches.push(match);
-      } else {
-        lockedMatches.push(match);
-      }
+      if (publishedEmojiSlugs.includes(currentSlug)) { match.validatedSlug = currentSlug; publishedMatches.push(match); } 
+      else { lockedMatches.push(match); }
     });
 
     let htmlContent = '';
-
-    // Render Clickable Published Links FIRST
     publishedMatches.forEach(match => {
       const displayName = match.name || formatName(match.validatedSlug);
-      const emojiChar = match.emoji || "🔎"; 
-      htmlContent += `
-        <div class="suggestion-item active-link" onclick="window.location.href='/emoji/${match.validatedSlug}/'">
-          <span><span class="sugg-emoji-icon">${emojiChar}</span> ${displayName}</span>
-          <span class="active-badge">Read Meaning</span>
-        </div>
-      `;
+      htmlContent += `<div class="suggestion-item active-link" onclick="window.location.href='/emoji/${match.validatedSlug}/'">
+        <span><span style="font-size:1.2rem;margin-right:8px;">${match.emoji || '🔎'}</span> ${displayName}</span>
+        <span class="active-badge">Read</span></div>`;
     });
-
-    // Render Greyed out Locked Links SECOND
     lockedMatches.forEach(match => {
       const currentSlug = match.slug || generateSlug(match.name);
       const displayName = match.name || formatName(currentSlug);
-      const emojiChar = match.emoji || "🚧";
-      htmlContent += `
-        <div class="suggestion-item locked-link">
-          <span><span class="sugg-emoji-icon">${emojiChar}</span> ${displayName}</span>
-          <span class="locked-badge">Coming Soon</span>
-        </div>
-      `;
+      htmlContent += `<div class="suggestion-item locked-link">
+        <span><span style="font-size:1.2rem;margin-right:8px;">${match.emoji || '🚧'}</span> ${displayName}</span>
+        <span class="locked-badge">Soon</span></div>`;
     });
 
     suggestionsBox.innerHTML = htmlContent;
     suggestionsBox.style.display = 'block';
-
-    // Ensure Twemoji parses the dynamically loaded emojis in the dropdown
-    twemoji.parse(suggestionsBox, {
-      base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/',
-      folder: 'svg',
-      ext: '.svg'
-    });
+    twemoji.parse(suggestionsBox, { base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/', folder: 'svg', ext: '.svg' });
   });
 
-  // Hide suggestions if clicking outside the form
   document.addEventListener('click', function(e) {
-    if (!document.getElementById('emojiSearchForm').contains(e.target)) {
-      suggestionsBox.style.display = 'none';
-    }
+    if (!document.getElementById('emojiSearchForm').contains(e.target)) { suggestionsBox.style.display = 'none'; }
   });
-
-  // Handle Enter key
-  function handleSearch(event) {
-    event.preventDefault(); 
-    const query = searchInput.value.toLowerCase().trim();
-    const formattedQuerySlug = query.replace(/\s+/g, '-');
-
-    if (publishedEmojiSlugs.includes(formattedQuerySlug)) {
-      window.location.href = `/emoji/${formattedQuerySlug}/`;
-    } else {
-      // Re-trigger the input event to show the dropdown so they see what's locked vs available
-      searchInput.dispatchEvent(new Event('input'));
-    }
-  }
 </script>
-
 </body>
 </html>
