@@ -17,9 +17,7 @@
   })(window,document,'script','dataLayer','GTM-NJ2WQ8LH');</script>
   <style>
     /* Search Page Specific Styles */
-    .search-header {
-      padding: 60px 20px 40px; text-align: center; background: #f8f9fa; border-bottom: 1px solid #eee;
-    }
+    .search-header { padding: 60px 20px 40px; text-align: center; background: #f8f9fa; border-bottom: 1px solid #eee; }
     .search-header h1 { font-size: 2.5rem; color: var(--text-dark); margin-bottom: 15px; }
     .search-header .query-text { color: var(--primary); }
     
@@ -28,13 +26,8 @@
       box-shadow: 0 10px 25px rgba(0,0,0,0.08); border: 2px solid transparent; transition: 0.3s;
     }
     .search-bar-large:focus-within { border-color: var(--primary); }
-    .search-bar-large input {
-      flex-grow: 1; border: none; padding: 15px 25px; font-size: 1.1rem; border-radius: 50px; outline: none;
-    }
-    .search-bar-large button {
-      background: var(--primary); color: #fff; border: none; padding: 0 30px;
-      border-radius: 50px; font-weight: bold; cursor: pointer;
-    }
+    .search-bar-large input { flex-grow: 1; border: none; padding: 15px 25px; font-size: 1.1rem; border-radius: 50px; outline: none; }
+    .search-bar-large button { background: var(--primary); color: #fff; border: none; padding: 0 30px; border-radius: 50px; font-weight: bold; cursor: pointer; }
 
     .results-container { padding: 50px 20px; max-width: 1200px; margin: 0 auto; min-height: 50vh; }
     .emoji-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 20px; }
@@ -55,10 +48,7 @@
     .badge.active { background: #e3f2fd; color: #0984e3; }
     .badge.locked { background: #dfe4ea; color: #747d8c; }
 
-    .no-results-msg {
-      text-align: center; background: #fff0f3; padding: 40px; border-radius: 16px;
-      border: 1px solid #ff4757; color: #2d3436; margin-bottom: 40px;
-    }
+    .no-results-msg { text-align: center; background: #fff0f3; padding: 40px; border-radius: 16px; border: 1px solid #ff4757; color: #2d3436; margin-bottom: 40px; }
     .no-results-msg h2 { color: #ff4757; margin-top: 0; }
   </style>
 </head>
@@ -111,24 +101,46 @@
 <script src="https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js" crossorigin="anonymous"></script>
 
 <script>
-  function generateSlug(name) {
-    if(!name) return "unknown";
-    return name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+  function formatName(slug) {
+    if(!slug) return "Unknown";
+    return slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
   }
 
-  // BULLETPROOF NORMALIZER: Fixes weird JSON structures automatically
-  function normalizeEmojiData(data) {
-    let arr = Array.isArray(data) ? data : Object.values(data);
-    return arr.map(item => {
-      const name = item.name || item.description || item.title || item.slug || "Unknown";
-      const slug = item.slug || generateSlug(name);
+  // DEEP-SCAN NORMALIZER: Drills through ANY nested JSON structure to find emojis
+  function normalizeEmojiData(data, pubSlugs) {
+    let flatArray = [];
+    
+    function extractObjects(node) {
+      if (Array.isArray(node)) {
+        node.forEach(extractObjects);
+      } else if (node && typeof node === 'object') {
+        if (node.emoji || node.character || node.char || node.description || node.name || node.slug) {
+          flatArray.push(node);
+        } else {
+          Object.values(node).forEach(extractObjects);
+        }
+      }
+    }
+    extractObjects(data);
+
+    let processed = flatArray.map(item => {
+      const name = item.name || item.description || item.title || (item.aliases ? item.aliases[0] : null) || item.slug || "Unknown";
+      const slug = item.slug || name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
       const emoji = item.emoji || item.character || item.char || "🔎";
       return { name, slug, emoji };
     });
-  }
 
-  function formatName(slug) {
-    return slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ');
+    // FAILSAFE: If the unicode file completely failed to load, build an array from published list
+    if (processed.length === 0 && pubSlugs.length > 0) {
+      processed = pubSlugs.map(slug => ({ name: formatName(slug), slug: slug, emoji: "🔎" }));
+    }
+
+    // Deduplicate array
+    const unique = []; const seen = new Set();
+    processed.forEach(item => {
+      if(!seen.has(item.slug)) { seen.add(item.slug); unique.push(item); }
+    });
+    return unique;
   }
 
   const urlParams = new URLSearchParams(window.location.search);
@@ -145,11 +157,13 @@
     titleEl.innerHTML = `Results for <span class="query-text">"${query}"</span>`;
 
     Promise.all([
-      fetch('/data/unicode17-emojis.json').then(res => res.json()),
-      fetch('/published-emojis.json').then(res => res.json())
-    ]).then(([rawMasterData, publishedData]) => {
+      fetch('/data/unicode17-emojis.json').then(res => res.ok ? res.json() : {}).catch(() => ({})),
+      fetch('/published-emojis.json').then(res => res.ok ? res.json() : []).catch(() => ([]))
+    ]).then(([rawMasterData, publishedDataRaw]) => {
       
-      const masterData = normalizeEmojiData(rawMasterData);
+      // Ensure publishedData is safely an array
+      const publishedData = Array.isArray(publishedDataRaw) ? publishedDataRaw : [];
+      const masterData = normalizeEmojiData(rawMasterData, publishedData);
 
       const allMatches = masterData.filter(item => {
         return item.name.toLowerCase().includes(query) || item.slug.includes(query.replace(/\s+/g, '-'));
@@ -158,15 +172,10 @@
       let html = "";
 
       if (allMatches.length > 0) {
-        const publishedMatches = [];
-        const lockedMatches = [];
-
+        const publishedMatches = []; const lockedMatches = [];
         allMatches.forEach(match => {
-          if (publishedData.includes(match.slug)) {
-            publishedMatches.push(match);
-          } else {
-            lockedMatches.push(match);
-          }
+          if (publishedData.includes(match.slug)) { publishedMatches.push(match); } 
+          else { lockedMatches.push(match); }
         });
 
         html += `<div class="emoji-grid">`;
@@ -198,7 +207,7 @@
             <h2>🚧 Emoji Not Found</h2>
             <p>We couldn't find an exact match for "<b>${query}</b>". It either doesn't exist, or we are still writing the definition for it. It's coming soon!</p>
           </div>
-          <h3 style="text-align:center; margin-bottom: 20px;">While you wait, explore these random picks:</h3>
+          <h3 style="text-align:center; margin-bottom: 20px;">While you wait, explore these published picks:</h3>
           <div class="emoji-grid">
         `;
 
