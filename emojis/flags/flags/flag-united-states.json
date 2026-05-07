@@ -1,0 +1,101 @@
+{
+  "slug": "flag-united-states",
+  "emoji": "🇺🇸",
+  "name": "Flag: United States",
+  "category": "Flags",
+  "meaning": "The Flag: United States emoji depicts the national flag of the USA, featuring 50 white stars on a blue canton with 13 alternating red and white stripes. It represents the United States, patriotism, the 4th of July, American culture, or domestic politics.",
+  "usage_examples": [
+    "Happy 4th of July everyone! 🇺🇸🎆",
+    "Cheering on Team USA at the Olympics! 🇺🇸🥇",
+    "Just voted in the election today 🇺🇸🗳️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Patriotism / Holidays",
+      "person_a": "Are you going to the barbecue tomorrow?",
+      "person_b": "Yes! Bringing the hot dogs and fireworks 🇺🇸🍔"
+    },
+    {
+      "context": "Sports / Olympics",
+      "person_a": "Did you see the final score of the basketball game?",
+      "person_b": "Absolute domination. We are taking home the gold! 🇺🇸🏆"
+    },
+    {
+      "context": "Travel / Identity",
+      "person_a": "Where are you flying in from?",
+      "person_b": "Just landed from the States! 🇺🇸✈️"
+    }
+  ],
+  "fun_fact": "The 13 stripes represent the original 13 colonies, and the 50 stars represent the 50 states! Like all flags, it is created using two regional indicator letters: 'U' and 'S'.",
+  "faqs": [
+    {
+      "q": "What does the 🇺🇸 American flag emoji mean?",
+      "a": "It represents the country of the United States, its citizens, American culture, holidays, and politics."
+    },
+    {
+      "q": "When does the 🇺🇸 emoji trend the most?",
+      "a": "It sees a massive, global spike in usage every year on July 4th (Independence Day), Memorial Day, and during major election cycles."
+    },
+    {
+      "q": "Is the 🇺🇸 emoji used for sports?",
+      "a": "Heavily! It is the primary symbol for fans cheering on Team USA during the Olympics, the World Cup, or international gaming tournaments."
+    },
+    {
+      "q": "What does 🇺🇸 mean in a political context?",
+      "a": "Politicians and voters use it constantly on social media to signify patriotism, political campaigns, and urging people to go vote."
+    },
+    {
+      "q": "Can it be used for the 'American Dream' aesthetic?",
+      "a": "Yes, it is often paired with eagles, apple pie, or baseball to represent traditional American culture."
+    },
+    {
+      "q": "Is there a specific military meaning?",
+      "a": "Veterans and military families frequently use it alongside the Military Medal 🎖️ to honor service members."
+    },
+    {
+      "q": "When was the US flag emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🇺🇸 for the 4th of July?",
+      "a": "Fireworks 🎆 (for celebrations), Eagle 🦅 (for the national bird), and Hamburger 🍔 (for barbecues)."
+    }
+  ],
+  "when_to_use": "Use this to celebrate American holidays like the 4th of July, to cheer for US athletes in international sports, or to encourage people to vote.",
+  "when_not_to_use": "Avoid using it aggressively in international arguments online, as it can be perceived as arrogant or overly nationalistic.",
+  "unicode_name": "FLAG: UNITED STATES",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F1FA U+1F1F8",
+  "shortcodes": [
+    ":flag_us:",
+    ":us:"
+  ],
+  "related_emojis": [
+    "fireworks",
+    "hamburger",
+    "sports-medal"
+  ],
+  "detailed_meaning": [
+    "The Flag: United States emoji 🇺🇸 displays the official 'Stars and Stripes' flag, featuring alternating red and white stripes and a blue rectangle with 50 white stars.",
+    "It is the digital icon for American identity. Whether it is unifying the country during the Summer Olympics, waving proudly on the 4th of July, or serving as a fierce political marker during an election year, it is one of the most highly trafficked and culturally impactful flag emojis in the entire Unicode library."
+  ],
+  "real_life_usage": [
+    "Used in the display names of US politicians and government officials on X (Twitter).",
+    "Used heavily in the captions of July 4th barbecue and fireworks photos on Instagram.",
+    "Used by athletes proudly announcing they made the Olympic roster."
+  ],
+  "tone_impact": [
+    "It adds a patriotic, political, proud, and geographically specific tone.",
+    "It heavily roots a conversation or post in American culture."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for holidays, sports, and civic pride.",
+    "In professional settings, it is standard for indicating US-based offices, market hours, or national news."
+  ],
+  "platform_appearance": [
+    "Universally shown as the red, white, and blue US flag. Some platforms render it as a flat rectangle, while others show it waving slightly."
+  ]
+}

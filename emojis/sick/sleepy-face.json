@@ -1,0 +1,100 @@
+{
+  "slug": "sleepy-face",
+  "emoji": "😪",
+  "name": "Sleepy Face",
+  "category": "Sick",
+  "meaning": "The Sleepy Face emoji depicts a yellow face with closed eyes, a slight frown, and a blue bubble coming from its nose. In Japanese anime culture, the snot bubble means the character is dozing off. However, in western internet culture, it is heavily misused to represent crying, sadness, exhaustion, or having a cold.",
+  "usage_examples": [
+    "I am so incredibly drained after that exam 😪📝",
+    "I really don't feel like going to work today 😪☕",
+    "This cold is absolutely kicking my butt 😪🤧"
+  ],
+  "chat_examples": [
+    {
+      "context": "Exhaustion",
+      "person_a": "Did you end up finishing the essay last night?",
+      "person_b": "Yes, but I was up until 3 AM. I am functioning on zero sleep 😪"
+    },
+    {
+      "context": "Sickness (Misuse)",
+      "person_a": "Are you coming to the dinner party?",
+      "person_b": "I can't, my allergies are acting up so badly today 😪"
+    },
+    {
+      "context": "Sadness / Whining (Misuse)",
+      "person_a": "The concert tickets sold out before I could buy them.",
+      "person_b": "No way! That is so unfair 😪"
+    }
+  ],
+  "fun_fact": "This is one of the most misunderstood emojis in the world! Because the 'snot bubble' looks exactly like a teardrop placed too high on the face, millions of people use it as a crying or sad face instead of a sleepy face!",
+  "faqs": [
+    {
+      "q": "What does the 😪 Sleepy Face emoji mean?",
+      "a": "Officially, it means being sleepy or dozing off. Unofficially, people use it to mean they are exhausted, sick, or crying."
+    },
+    {
+      "q": "Is the blue drop a tear or snot?",
+      "a": "It is officially a snot bubble! In manga and anime, a snot bubble expanding and contracting from a character's nose is the classic visual shorthand for sleeping."
+    },
+    {
+      "q": "How is 😪 different from 😴?",
+      "a": "The Sleeping Face 😴 (with Zzz's) means deep, peaceful sleep. The Sleepy Face 😪 implies you are exhausted, fighting sleep, or feeling drained."
+    },
+    {
+      "q": "Why do people use 😪 for sadness?",
+      "a": "Because the snot bubble is blue and looks like a teardrop, users often mistake it for a 'crying' face and use it to express mild sadness or whining."
+    },
+    {
+      "q": "Can it mean you are sick?",
+      "a": "Yes! Because the bubble comes from the nose, many people use it to say they have a runny nose, a cold, or allergies."
+    },
+    {
+      "q": "When was the sleepy face emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 😪?",
+      "a": "Hot Beverage ☕ (for needing caffeine), Sneezing Face 🤧 (for a cold), and Yawning Face 🥱 (for exhaustion)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes, it is commonly used to express how exhausting a long workday or massive project has been."
+    }
+  ],
+  "when_to_use": "Use this when you are completely drained of energy, to complain about having a stuffy nose, or to whine playfully about something unfair.",
+  "when_not_to_use": "Avoid using it to express genuine grief or tragedy, as the 'snot bubble' design makes it inherently slightly comical.",
+  "unicode_name": "SLEEPY FACE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F62A",
+  "shortcodes": [
+    ":sleepy:"
+  ],
+  "related_emojis": [
+    "sleeping-face",
+    "sneezing-face",
+    "crying-face"
+  ],
+  "detailed_meaning": [
+    "The Sleepy Face emoji 😪 displays a yellow face with closed, downturned eyes, a slightly sad or neutral mouth, and a distinctive blue bubble expanding from one side of its nose.",
+    "It is the digital icon for feeling drained. While its official origin is rooted in anime sleeping tropes, its global adoption has transformed it into a versatile symbol of depletion. Whether you are physically depleted from a cold, mentally depleted from studying, or emotionally depleted from bad news, this face perfectly captures the feeling of having no energy left to give."
+  ],
+  "real_life_usage": [
+    "Used by college students complaining about staying up all night studying.",
+    "Used to playfully whine about having to wake up for work on a Monday.",
+    "Used to signify being 'sick in bed' with a cold or the flu."
+  ],
+  "tone_impact": [
+    "It adds an exhausted, drained, slightly sad, or whiny tone.",
+    "It physically represents a lack of energy."
+  ],
+  "misuse": [
+    "Using it to mean 'crying' is technically a misuse of its original design, but is so globally common that it is now widely accepted."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a daily essential for complaining about fatigue.",
+    "In professional settings, it is acceptable to use when admitting you are exhausted after completing a massive project."
+  ],
+  "platform_appearance": [
+    "Universally shown with a blue bubble on the nose. Apple's version has a distinctly sadder eyebrow shape compared to Google's."
+  ]
+}

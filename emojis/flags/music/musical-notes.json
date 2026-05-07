@@ -1,0 +1,112 @@
+{
+  "slug": "musical-notes",
+  "emoji": "🎶",
+  "name": "Musical Notes",
+  "category": "Music & Instruments",
+
+  "meaning": "The Musical Notes emoji depicts three floating eighth notes. It represents music in general, singing, good vibes, a catchy melody, or quoting song lyrics in a text message.",
+
+  "usage_examples": [
+    "🎶 I can buy myself flowers 🎶",
+    "This new playlist is such a vibe 🎶",
+    "Singing in the shower like 🎶🚿"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Quoting Lyrics",
+      "person_a": "What are you doing today?",
+      "person_b": "🎶 Just sitting here watching the wheels go round and round 🎶"
+    },
+    {
+      "context": "Good Mood / Whistling",
+      "person_a": "You seem really happy today!",
+      "person_b": "Just having a great morning 🎶😊"
+    },
+    {
+      "context": "Dancing",
+      "person_a": "Are you coming out tonight?",
+      "person_b": "Oh definitely, ready to hit the dance floor 🎶💃"
+    }
+  ],
+
+  "fun_fact": "When people quote song lyrics in a text or tweet, placing the 🎶 emoji at the beginning and end of the sentence is the universally understood formatting rule to indicate that the words are meant to be sung!",
+
+  "faqs": [
+    {
+      "q": "What does the 🎶 Musical Notes emoji mean?",
+      "a": "It means music, singing, dancing, or being in a cheerful, melodic mood. It is the most generic and versatile music emoji."
+    },
+    {
+      "q": "What is the difference between 🎶 and 🎵?",
+      "a": "The 🎵 (Single Musical Note) represents a single beat or sound. The 🎶 (Multiple Musical Notes) implies a continuous melody, singing, or a full song."
+    },
+    {
+      "q": "Why do people put 🎶 around words?",
+      "a": "Wrapping text in 🎶 emojis (e.g., 🎶 Hello from the other side 🎶) signals to the reader that those words are song lyrics and should be read with a melody in mind."
+    },
+    {
+      "q": "Can 🎶 mean 'good vibes'?",
+      "a": "Yes! Sending floating musical notes often implies you are whistling, humming, or just feeling lighthearted and happy."
+    },
+    {
+      "q": "Is 🎶 used for all genres of music?",
+      "a": "Absolutely. It applies to everything from classical to heavy metal, making it the ultimate universal music symbol."
+    },
+    {
+      "q": "Does 🎶 mean dancing?",
+      "a": "It is heavily associated with dancing. When paired with the Woman Dancing 💃 or Man Dancing 🕺 emojis, it means party time."
+    },
+    {
+      "q": "When were the musical notes added?",
+      "a": "They were added very early on, in Unicode 6.0 (2010), making them a core part of the emoji keyboard."
+    },
+    {
+      "q": "What emojis pair well with 🎶?",
+      "a": "Headphones 🎧, Microphone 🎤, and the Party Popper 🎉."
+    }
+  ],
+
+  "when_to_use": "Use this when sharing song lyrics, talking about a great concert, expressing a cheerful mood, or highlighting that a video has great audio.",
+  "when_not_to_use": "There is virtually no wrong time to use this, unless you are discussing a solemn or quiet event where loud music would be inappropriate.",
+
+  "unicode_name": "MULTIPLE MUSICAL NOTES",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F3B6",
+  "shortcodes": [":notes:"],
+
+  "related_emojis": [
+    "musical-note",
+    "microphone",
+    "headphones"
+  ],
+
+  "detailed_meaning": [
+    "The Musical Notes emoji 🎶 shows multiple eighth notes (quavers) connected by beams, floating dynamically as if drifting through the air.",
+    "It acts as a visual representation of sound. Because text messages lack audio, this emoji bridges the gap, allowing users to inject rhythm, melody, and musical context into their written words."
+  ],
+
+  "real_life_usage": [
+    "Used to bracket song lyrics in social media captions.",
+    "Used heavily on TikTok to indicate that a video is driven by a trending sound or dance track.",
+    "Used to express a carefree, 'whistling-while-I-work' attitude."
+  ],
+
+  "tone_impact": [
+    "It adds an instantly cheerful, rhythmic, and upbeat tone.",
+    "It makes messages feel dynamic and artistic."
+  ],
+
+  "misuse": [
+    "None. It is one of the most widely understood and harmless emojis in existence."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for sharing vibes and lyrics.",
+    "In professional settings, it is a friendly way to wish someone a good weekend or celebrate a team win with 'good vibes'."
+  ],
+
+  "platform_appearance": [
+    "Most platforms color the notes black or dark gray, though Apple, Samsung, and Microsoft sometimes add colorful red, blue, or purple accents to make them pop."
+  ]
+}

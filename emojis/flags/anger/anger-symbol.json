@@ -1,0 +1,100 @@
+{
+  "slug": "anger-symbol",
+  "emoji": "💢",
+  "name": "Anger Symbol",
+  "category": "Anger",
+  "meaning": "The Anger Symbol emoji depicts a red, four-pointed shape with sharp, bursting lines. It represents a popping vein, extreme frustration, annoyance, losing your temper, or reacting to a highly irritating situation.",
+  "usage_examples": [
+    "I have had to repeat myself three times today 💢😤",
+    "My patience is completely gone at this point 💢",
+    "If one more person interrupts my work... 💢💻"
+  ],
+  "chat_examples": [
+    {
+      "context": "Losing Patience",
+      "person_a": "Did you finish the group project for us?",
+      "person_b": "No, I am not doing all the work for you again. Do it yourself 💢"
+    },
+    {
+      "context": "Anime Humor",
+      "person_a": "Haha, I accidentally ate the rest of your fries.",
+      "person_b": "You did WHAT?! 💢🍟"
+    },
+    {
+      "context": "Work Frustration",
+      "person_a": "The client just asked for another massive revision.",
+      "person_b": "I am about to snap. I can't deal with this right now 💢"
+    }
+  ],
+  "fun_fact": "This symbol is directly pulled from Japanese manga and anime, where it is drawn on a character's forehead to visually show a blood vessel bulging when they get incredibly angry!",
+  "faqs": [
+    {
+      "q": "What does the 💢 anger symbol mean in texting?",
+      "a": "It means someone's patience is running out, their 'vein is popping,' and they are on the verge of snapping out of frustration."
+    },
+    {
+      "q": "Why is the 💢 emoji associated with anime?",
+      "a": "Because it originated as a visual shorthand in Japanese comics (manga) to show a character aggressively clenching their jaw or getting highly annoyed."
+    },
+    {
+      "q": "How is 💢 different from the 🤬 Cursing Face?",
+      "a": "The Cursing Face 🤬 is loud, explosive, and vocal anger. The Anger Symbol 💢 represents silent, boiling frustration right before someone loses their temper."
+    },
+    {
+      "q": "Can 💢 mean a headache?",
+      "a": "Yes! Because it looks like a bursting blood vessel, some people use it alongside head-bandaged or sick emojis to describe a severe migraine."
+    },
+    {
+      "q": "What does it mean to 'pop a vein'?",
+      "a": "It is an idiom for getting so unbelievably angry that your blood pressure spikes, perfectly visualized by this specific red symbol."
+    },
+    {
+      "q": "Is the 💢 emoji used in gaming?",
+      "a": "Gamers use it in chat to express 'rage quitting'—getting so frustrated at a difficult level or bad teammate that they forcefully close the game."
+    },
+    {
+      "q": "When was the anger symbol added?",
+      "a": "It was approved in Unicode 6.0 in 2010, pulling heavily from the original Japanese mobile carrier emoji sets."
+    },
+    {
+      "q": "What emojis pair well with 💢 for a frustrated text?",
+      "a": "Face with Steam From Nose 😤 (for huffing in anger), Angry Face 😠 (for pure annoyance), and Drop of Blood 🩸 (for boiling blood pressure)."
+    }
+  ],
+  "when_to_use": "Use this to warn friends that you are about to lose your temper, to vent about a deeply annoying coworker, or to lean into dramatic anime aesthetics.",
+  "when_not_to_use": "Avoid using it when someone is offering a genuine apology, as it comes across as highly dismissive and stubbornly angry.",
+  "unicode_name": "ANGER SYMBOL",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F4A2",
+  "shortcodes": [
+    ":anger:"
+  ],
+  "related_emojis": [
+    "face-with-steam-from-nose",
+    "angry-face",
+    "drop-of-blood"
+  ],
+  "detailed_meaning": [
+    "The Anger Symbol emoji 💢 displays a bright red, irregularly shaped four-point burst, mimicking the visual style of a bulging, pulsating blood vessel.",
+    "Capturing the exact moment someone's patience snaps, this emoji is a brilliant piece of visual shorthand imported straight from Japanese comic culture. It doesn't represent screaming or throwing a tantrum; instead, it embodies the silent, high-pressure boiling point of extreme annoyance. It is the perfect visual companion for dealing with micromanaging bosses, impossible internet trolls, or the sheer frustration of having to repeat yourself for the fourth time."
+  ],
+  "real_life_usage": [
+    "Used heavily in the captions of anime fan-art and manga edits.",
+    "Used in Slack messages to vent to a work best-friend about a terrible client.",
+    "Used dramatically when a gamer threatens to uninstall a game after losing a match."
+  ],
+  "tone_impact": [
+    "It adds an irritated, high-pressure, annoyed, and 'about to snap' tone.",
+    "It serves as a warning that the user has zero patience left."
+  ],
+  "misuse": [
+    "Often mistaken for a generic explosion or spark by users unfamiliar with anime tropes."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a fun, slightly dramatic way to complain about minor inconveniences.",
+    "In professional settings, it should be entirely avoided, as expressing 'vein-popping' anger toward colleagues is highly unprofessional."
+  ],
+  "platform_appearance": [
+    "Universally shown as a red, four-pointed burst. Apple and Google's designs feature stylized rounded corners to make it look slightly organic."
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "folded-hands",
+  "emoji": "🙏",
+  "name": "Folded Hands",
+  "category": "Hand Gestures",
+
+  "meaning": "The Folded Hands emoji represents a gesture of prayer, gratitude, reverence, or pleading. In internet culture, it is the center of a massive debate: many people also use it as a 'high five' between two people.",
+
+  "usage_examples": [
+    "Thank you so much for your help 🙏",
+    "Praying for a safe flight tomorrow 🙏",
+    "Please tell me you saved me a slice of pizza 🙏"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Expressing gratitude",
+      "person_a": "I just emailed you the notes for the meeting.",
+      "person_b": "You are a lifesaver 🙏"
+    },
+    {
+      "context": "Pleading or begging",
+      "person_a": "Can we please push the deadline to tomorrow?",
+      "person_b": "I am begging you 🙏"
+    },
+    {
+      "context": "Spiritual or hopeful",
+      "person_a": "My mom is going into surgery now.",
+      "person_b": "Sending good thoughts and prayers 🙏"
+    }
+  ],
+
+  "fun_fact": "Is it a prayer or a high five? Officially, its Unicode name is 'Person With Folded Hands,' inspired by the Japanese gesture for 'please' and 'thank you.' However, because it looks like two hands slapping together, thousands of people use it as a high five!",
+
+  "faqs": [
+    {
+      "q": "Is the 🙏 emoji a prayer or a high five?",
+      "a": "It is officially meant to be folded hands for prayer, gratitude, or greeting (like Namaste). However, a large part of the internet uses it as a high five."
+    },
+    {
+      "q": "What does 🙏 mean in Indian culture?",
+      "a": "In India, it is heavily used as a digital 'Namaste' or 'Pranam,' showing deep respect, greeting, or farewell."
+    },
+    {
+      "q": "Can 🙏 be used to say please?",
+      "a": "Yes! In Japanese culture (where emojis originated), pressing the hands together is a standard way to say 'please' or to apologize."
+    },
+    {
+      "q": "Does 🙏 mean thank you?",
+      "a": "Absolutely. It is one of the most common ways to express sincere gratitude and appreciation in a text message."
+    },
+    {
+      "q": "Why do some people use 🙏 sarcastically?",
+      "a": "People sometimes use it to playfully 'beg' for something trivial, like 'Please don't embarrass me today 🙏'."
+    },
+    {
+      "q": "How is 🙏 different from 🤲?",
+      "a": "🤲 shows two palms held up together, which is specifically tied to the Islamic gesture of prayer (Dua) or receiving something, whereas 🙏 is pressed flat together."
+    },
+    {
+      "q": "Is it okay to use 🙏 for condolences?",
+      "a": "Yes, it is very commonly used to show respect, sympathy, and send prayers to someone who is grieving."
+    },
+    {
+      "q": "What does 🙏 mean in yoga or meditation?",
+      "a": "It represents 'Anjali Mudra' or the 'Namaste' gesture, symbolizing peace, mindfulness, and the divine in oneself acknowledging the divine in another."
+    }
+  ],
+
+  "when_to_use": "Use this emoji to say thank you, to ask for a favor politely, to express spiritual thoughts, or to send well wishes.",
+  "when_not_to_use": "Avoid using it as a high five if the context could easily be mistaken for a serious prayer, as this can cause awkward misunderstandings.",
+
+  "unicode_name": "PERSON WITH FOLDED HANDS",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F64F",
+  "shortcodes": [":pray:", ":folded_hands:"],
+
+  "related_emojis": [
+    "red-heart",
+    "face-holding-back-tears",
+    "sparkles"
+  ],
+
+  "detailed_meaning": [
+    "The Folded Hands emoji 🙏 shows two hands pressed firmly together, with fingers pointing upward. Depending on the platform, sometimes a subtle aura or light is shown around the hands.",
+    "Because it lacks a face or a body, it relies entirely on the context of the sentence. It can act as a deep expression of grief and prayer, or simply as a casual 'thanks bro.'",
+    "This dual-meaning makes it one of the most culturally versatile emojis on the keyboard."
+  ],
+
+  "real_life_usage": [
+    "Used in almost every message conveying sympathy or condolences on social media platforms.",
+    "A staple in professional emails and texts to soften a request (e.g., 'Could you check this document? 🙏').",
+    "Frequently used by yoga and wellness communities to symbolize mindfulness and peace."
+  ],
+
+  "tone_impact": [
+    "This emoji softens requests, making the sender appear humble rather than demanding.",
+    "When used for gratitude, it elevates a simple 'thanks' to feeling much more sincere and heartfelt."
+  ],
+
+  "misuse": [
+    "Using it as a 'high five' in response to a tragic event because you misunderstood the symbol can lead to highly insensitive situations.",
+    "Overusing it in business settings to beg for extensions can make a professional look unprofessional."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for showing gratitude or dramatically pleading with friends.",
+    "In professional settings, it is widely accepted to use as a polite 'thank you' to a helpful colleague, but should be avoided in formal legal documents."
+  ],
+
+  "platform_appearance": [
+    "Apple and Google depict realistic yellow hands pressed together. Older versions of Apple's emoji used to include a person's head and shoulders with rays of light.",
+    "The slight variations in sleeve color across platforms do not change the core meaning."
+  ]
+}

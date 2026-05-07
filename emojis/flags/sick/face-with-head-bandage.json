@@ -1,0 +1,112 @@
+{
+  "slug": "face-with-head-bandage",
+  "emoji": "🤕",
+  "name": "Face with Head-Bandage",
+  "category": "Sick & Unwell",
+
+  "meaning": "The Face with Head-Bandage emoji depicts a sad face with a white bandage wrapped around its forehead. It represents a physical injury, a headache, a concussion, or simply being clumsy.",
+
+  "usage_examples": [
+    "I walked right into a glass door 🤕",
+    "Migraine level 100 today 🤕",
+    "Just got out of surgery, everything went well 🤕"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Injury report",
+      "person_a": "What happened to you?",
+      "person_b": "Fell off my bike. Nothing broken, just bruised 🤕"
+    },
+    {
+      "context": "Headache",
+      "person_a": "Are you okay?",
+      "person_b": "This noise is giving me a massive headache 🤕"
+    },
+    {
+      "context": "Clumsiness",
+      "person_a": "I dropped my phone on my face in bed.",
+      "person_b": "You are so clumsy 🤕😂"
+    }
+  ],
+
+  "fun_fact": "While meant for head injuries, this emoji is the go-to symbol for 'severe hangover headache' on Sunday mornings.",
+
+ "faqs": [
+    {
+      "q": "What does the 🤕 Head-Bandage emoji mean?",
+      "a": "It means a physical head injury, a severe headache, a concussion, or recovering from surgery. It is also used to laugh at your own clumsiness."
+    },
+    {
+      "q": "Is the 🤕 emoji used for migraines?",
+      "a": "Yes! While the thermometer is for fevers, the bandage is the universal emoji for a pounding headache or a severe migraine."
+    },
+    {
+      "q": "Can 🤕 mean you are clumsy?",
+      "a": "Absolutely. It is frequently used in a self-deprecating way after bumping your head, tripping over nothing, or doing something silly."
+    },
+    {
+      "q": "Is 🤕 used for emotional pain?",
+      "a": "Generally no. If you are heartbroken or emotionally hurt, the Broken Heart 💔 or Crying Face 😢 is better. 🤕 is for physical pain or mental exhaustion."
+    },
+    {
+      "q": "Is the 🤕 emoji used for hangovers?",
+      "a": "It is incredibly popular on Sunday mornings as a visual representation of a 'pounding headache' after staying up too late."
+    },
+    {
+      "q": "Can 🤕 mean 'brain freeze'?",
+      "a": "Yes! If you eat ice cream or drink a slushie too fast, this emoji perfectly captures that sudden, sharp forehead pain."
+    },
+    {
+      "q": "When was the bandage emoji added?",
+      "a": "It was added in Unicode 8.0 in 2015 to give users more specific medical and injury-related expressions."
+    },
+    {
+      "q": "What emojis pair well with 🤕?",
+      "a": "It pairs well with the Pill 💊 (taking pain medicine), the Hospital 🏥 (getting checked out), or the Facepalm 🤦 (for doing something clumsy)."
+    }
+  ],
+
+  "when_to_use": "Use this when you have hurt yourself, have a migraine, or are recovering from a medical procedure.",
+  "when_not_to_use": "Avoid using it for sicknesses like the flu (use 🤒) or stomach bugs (use 🤢).",
+
+  "unicode_name": "FACE WITH HEAD-BANDAGE",
+  "unicode_version": "Unicode 8.0",
+  "codepoint": "U+1F915",
+  "shortcodes": [":face_with_head_bandage:"],
+
+  "related_emojis": [
+    "syringe",
+    "face-with-thermometer",
+    "dizzy-face"
+  ],
+
+  "detailed_meaning": [
+    "The Face with Head-Bandage emoji 🤕 shows a yellow face with a frown and a white bandage wrapped around the forehead.",
+    "It is the universal symbol for head trauma, but in digital communication, it is frequently used to represent migraines, hangovers, or mental exhaustion."
+  ],
+
+  "real_life_usage": [
+    "Used on Sunday mornings to signify a hangover.",
+    "Used by students after a difficult exam ('my brain hurts').",
+    "Used to update friends after an accident or surgery."
+  ],
+
+  "tone_impact": [
+    "This emoji solicits sympathy and care.",
+    "When used with a laughing emoji, it shows resilience and humor about an injury."
+  ],
+
+  "misuse": [
+    "Using it to represent a generic 'feeling bad' can be confusing if you aren't actually injured."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is very common for minor injuries.",
+    "In professional settings, it is acceptable if you need to explain a medical absence."
+  ],
+
+  "platform_appearance": [
+    "The bandage is consistently white and wrapped around the forehead across all major platforms."
+  ]
+}

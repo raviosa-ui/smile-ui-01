@@ -1,0 +1,101 @@
+{
+  "slug": "mobile-phone",
+  "emoji": "📱",
+  "name": "Mobile Phone",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Mobile Phone emoji depicts a modern smartphone. It represents texting, calling, social media, screen time, being constantly connected, or telling someone to check their messages.",
+  "usage_examples": [
+    "Just text me when you get here! 📱💬",
+    "I need to put my phone down and go to sleep 📱😴",
+    "Have you seen the new update? 📱✨"
+  ],
+  "chat_examples": [
+    {
+      "context": "Communication",
+      "person_a": "How should I send you the address?",
+      "person_b": "Just shoot it to my 📱!"
+    },
+    {
+      "context": "Screen Time / Distraction",
+      "person_a": "Are you paying attention to the movie?",
+      "person_b": "Sorry, I got distracted scrolling on my 📱."
+    },
+    {
+      "context": "Tech Upgrades",
+      "person_a": "Why is your camera quality so good suddenly?",
+      "person_b": "I just bought a brand new 📱 yesterday!"
+    }
+  ],
+  "fun_fact": "Apple updates this emoji relatively often to match the design of their newest iPhone releases, meaning the emoji has slowly lost its home button and gained thinner bezels over the years!",
+  "faqs": [
+    {
+      "q": "What does the 📱 Mobile Phone emoji mean?",
+      "a": "It means texting, scrolling social media, staying connected, or referring to a smartphone."
+    },
+    {
+      "q": "How is 📱 different from 📲?",
+      "a": "The Mobile Phone 📱 is the physical device. The Mobile Phone with Arrow 📲 specifically means receiving a phone call or an incoming text message."
+    },
+    {
+      "q": "What does it mean in an Instagram bio?",
+      "a": "When placed next to an email or a business number, it is used as an icon to tell customers 'Contact me here.'"
+    },
+    {
+      "q": "Is the 📱 emoji used for social media?",
+      "a": "Yes, it is the universal symbol for 'scrolling,' browsing TikTok/Instagram, or being 'extremely online.'"
+    },
+    {
+      "q": "Why does the emoji look like an iPhone?",
+      "a": "Tech companies design emojis to look like their own products. On Apple devices, it looks like an iPhone. On Android devices, it looks like a generic Android phone!"
+    },
+    {
+      "q": "When was the mobile phone emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 📱?",
+      "a": "Speech Balloon 💬 (for texting), Headphone 🎧 (for listening to music/podcasts), and Battery 🔋 (when your phone is dying)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Absolutely, it is widely used to share contact information or schedule calls."
+    }
+  ],
+  "when_to_use": "Use this to tell a friend to text you, to share your contact information, or to complain about your excessive daily screen time.",
+  "when_not_to_use": "It is a highly literal, safe, and universally understood emoji.",
+  "unicode_name": "MOBILE PHONE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F4F1",
+  "shortcodes": [
+    ":iphone:",
+    ":smartphone:"
+  ],
+  "related_emojis": [
+    "laptop",
+    "eyes",
+    "face-with-rolling-eyes"
+  ],
+  "detailed_meaning": [
+    "The Mobile Phone emoji 📱 displays a modern, rectangular smartphone with a dark screen, often adorned with a grid of colorful app icons.",
+    "It is the digital icon for connectivity. As the device that literally allows us to use emojis in the first place, it represents the hub of modern life—from endless scrolling and urgent text messages to capturing photos and staying in touch with the world."
+  ],
+  "real_life_usage": [
+    "Used in business bios as a bullet point for a phone number.",
+    "Used to complain about 'doom-scrolling' at 3 AM.",
+    "Used to ask a friend to FaceTime or call."
+  ],
+  "tone_impact": [
+    "It adds a connected, modern, and communicative tone.",
+    "It emphasizes the digital nature of a conversation."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a daily staple for coordinating communication.",
+    "In professional settings, it is essential for email signatures and sharing direct contact lines."
+  ],
+  "platform_appearance": [
+    "Apple designs it to look exactly like an iPhone. Google and Microsoft design it to look like generic Android devices."
+  ]
+}

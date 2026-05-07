@@ -1,0 +1,112 @@
+{
+  "slug": "violin",
+  "emoji": "🎻",
+  "name": "Violin",
+  "category": "Music & Instruments",
+
+  "meaning": "The Violin emoji depicts a wooden acoustic violin with a bow. Literally, it represents classical music, orchestras, and playing string instruments. In internet slang, it is famously used to mock someone who is complaining by playing the 'world's smallest violin' (meaning: 'I have no sympathy for you').",
+
+  "usage_examples": [
+    "Going to the symphony tonight! 🎻✨",
+    "Oh, your coffee was slightly too cold? 🎻",
+    "Practicing for my recital 🎻🎼"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Classical Music",
+      "person_a": "What are you listening to right now?",
+      "person_b": "Just some Vivaldi to help me study 🎻"
+    },
+    {
+      "context": "Sarcastic Sympathy",
+      "person_a": "I can't believe I have to wake up at 9 AM tomorrow. It's so unfair.",
+      "person_b": "Let me play you a sad song on the world's smallest violin 🎻🙄"
+    },
+    {
+      "context": "Drama/Sadness",
+      "person_a": "The main character in this movie just died.",
+      "person_b": "*Sad violin music playing in the background* 🎻😢"
+    }
+  ],
+
+  "fun_fact": "The 'World's Smallest Violin' is a pop culture trope originating from the 1970s TV show M*A*S*H, and later popularized by a hit song from the band AJR. This emoji is the visual embodiment of that meme.",
+
+  "faqs": [
+    {
+      "q": "What does the 🎻 Violin emoji mean?",
+      "a": "It means classical music, elegance, or sadness. Slang-wise, it means 'I don't care about your complaints' (the world's smallest violin)."
+    },
+    {
+      "q": "Is 🎻 used for sadness?",
+      "a": "Yes! Because the violin is famous for playing sorrowful, weeping melodies, it is often used to jokingly express sadness or tragedy."
+    },
+    {
+      "q": "Does 🎻 mean a fiddle?",
+      "a": "Yes, physically a violin and a fiddle are the same instrument, so it can be used for folk and country music as well."
+    },
+    {
+      "q": "What does 'world's smallest violin' mean?",
+      "a": "It is a sarcastic phrase and gesture meaning 'I have zero sympathy for your minor complaints.' The emoji perfectly captures this."
+    },
+    {
+      "q": "Can 🎻 be used for romance?",
+      "a": "Yes, string quartets and violins are often associated with romantic dinners, elegant dates, and 'Bridgerton' style aesthetics."
+    },
+    {
+      "q": "What is the difference between 🎻 and 🎸?",
+      "a": "🎻 is a bowed acoustic instrument (classical/folk), while 🎸 is a plucked electric instrument (rock/pop)."
+    },
+    {
+      "q": "Is 🎻 used in country music?",
+      "a": "Yes! In country, Americana, and bluegrass music, the violin is colloquially referred to as a 'fiddle.'"
+    },
+    {
+      "q": "What emojis pair well with 🎻?",
+      "a": "Musical Score 🎼, Crying Face 😢 (for sarcastic sadness), and Cheese Wedge 🧀 (to pair with 'whine/wine')."
+    }
+  ],
+
+  "when_to_use": "Use this to discuss classical music, to add a dramatic flair to a sad story, or to sarcastically mock a friend who is whining about a minor inconvenience.",
+  "when_not_to_use": "Avoid using it when someone is sharing a genuine tragedy, as the 'smallest violin' trope is extremely dismissive.",
+
+  "unicode_name": "VIOLIN",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F3BB",
+  "shortcodes": [":violin:"],
+
+  "related_emojis": [
+    "musical-score",
+    "crying-face",
+    "face-with-rolling-eyes"
+  ],
+
+  "detailed_meaning": [
+    "The Violin emoji 🎻 features a classic wooden string instrument complete with a bow crossing the strings. It brings a touch of sophistication and classical elegance to any text.",
+    "Because of its association with melodramatic movie soundtracks, it is perfectly suited for internet humor where users exaggerate their sadness or mock the complaints of others."
+  ],
+
+  "real_life_usage": [
+    "Used to review classical concerts or film scores.",
+    "Used as a sassy reply on Twitter to billionaires complaining about taxes.",
+    "Used in AJR fandoms to reference their hit song."
+  ],
+
+  "tone_impact": [
+    "In music contexts, it is elegant and cultured.",
+    "In reaction contexts, it is highly sarcastic and dismissive."
+  ],
+
+  "misuse": [
+    "Using it to react to a friend's actual bad news will make you look incredibly unsympathetic."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a hilarious tool for sarcasm.",
+    "In professional settings, it is safe to use when discussing hobbies or attending a gala/concert."
+  ],
+
+  "platform_appearance": [
+    "Most platforms show it positioned diagonally with the bow crossing the strings. The wood color ranges from light orange-brown to deep mahogany."
+  ]
+}

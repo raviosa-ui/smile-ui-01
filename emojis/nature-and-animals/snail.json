@@ -1,0 +1,96 @@
+{
+  "slug": "snail",
+  "emoji": "🐌",
+  "name": "Snail",
+  "category": "Nature & Animals",
+  "meaning": "The Snail emoji depicts a brown snail with a spiral shell crawling along. It represents slowness, taking your time, patience, nature, sluggishness, or a lack of motivation.",
+  "usage_examples": [
+    "Traffic is moving at a literal crawl today 🐌🚗",
+    "Taking things slow and just enjoying the weekend 🐌☕",
+    "My internet speed is absolutely terrible right now 🐌💻"
+  ],
+  "chat_examples": [
+    {
+      "context": "Moving Slowly",
+      "person_a": "Are you almost here?",
+      "person_b": "I am so sorry, I'm stuck behind a tractor and moving like a 🐌."
+    },
+    {
+      "context": "Lack of Energy",
+      "person_a": "How is work going?",
+      "person_b": "I have zero motivation today. Getting things done at a 🐌 pace."
+    },
+    {
+      "context": "Patience",
+      "person_a": "I feel like I'm not making progress on my goals.",
+      "person_b": "Slow and steady wins the race! Take your time 🐌🌱"
+    }
+  ],
+  "fun_fact": "Despite being incredibly slow, some snails can sleep for up to three years at a time to survive bad weather. They are the ultimate masters of resting and taking it easy!",
+  "faqs": [
+    {
+      "q": "What does the 🐌 Snail emoji mean?",
+      "a": "It means slowness, being sluggish, patience, taking your time, or relaxing in nature."
+    },
+    {
+      "q": "Is the 🐌 emoji used to complain?",
+      "a": "Yes! It is frequently used to complain about slow internet connections, terrible traffic, or long lines."
+    },
+    {
+      "q": "Can it be a positive emoji?",
+      "a": "Absolutely. It represents the 'slow living' movement, encouraging people to relax, be patient, and take life at their own pace."
+    },
+    {
+      "q": "How is 🐌 different from 🐢?",
+      "a": "The Turtle 🐢 also means slow, but often implies longevity or cuteness. The Snail 🐌 heavily emphasizes the concept of a 'crawling' or frustratingly slow pace."
+    },
+    {
+      "q": "When was the snail emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🐌?",
+      "a": "Mushroom 🍄 (for forest aesthetics), Leaf Fluttering in Wind 🍃 (for nature), and Yawning Face 🥱 (for sluggishness)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes, it is often used playfully to describe a slow Monday morning."
+    }
+  ],
+  "when_to_use": "Use this to complain about horrible traffic, to apologize for being slow to reply to a text, or to remind yourself to be patient.",
+  "when_not_to_use": "Avoid calling a coworker or employee a snail, as it is insulting to their work ethic.",
+  "unicode_name": "SNAIL",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F40C",
+  "shortcodes": [
+    ":snail:"
+  ],
+  "related_emojis": [
+    "mushroom",
+    "turtle",
+    "leaf-fluttering-in-wind"
+  ],
+  "detailed_meaning": [
+    "The Snail emoji 🐌 displays a small, brown land snail with a coiled shell facing left, featuring two small tentacles on its head.",
+    "It is the digital icon for moving slowly. While it serves as a cute nature symbol alongside frogs and mushrooms, its primary function in digital communication is describing speed. It is the perfect visual metaphor for sluggish internet, bumper-to-bumper traffic, or a day where you simply have zero energy to move fast."
+  ],
+  "real_life_usage": [
+    "Used to complain about lagging video games or slow Wi-Fi.",
+    "Used in the 'slow living' community to promote a relaxed lifestyle.",
+    "Used playfully when apologizing for a late email response."
+  ],
+  "tone_impact": [
+    "It adds a sluggish, patient, frustrating (if waiting), or relaxed tone.",
+    "It emphasizes a lack of speed or urgency."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a fun way to complain about delays or express a lazy mood.",
+    "In professional settings, it is a lighthearted way to acknowledge a slow progress day."
+  ],
+  "platform_appearance": [
+    "Universally shown as a brown snail. Most platforms show it moving left."
+  ]
+}

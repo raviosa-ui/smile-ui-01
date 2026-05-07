@@ -1,0 +1,100 @@
+{
+  "slug": "grinning-face-with-sweat",
+  "emoji": "😅",
+  "name": "Grinning Face with Sweat",
+  "category": "Joy",
+  "meaning": "The Grinning Face with Sweat emoji depicts a yellow face with a wide smile, closed eyes, and a single drop of sweat on its forehead. It represents nervous laughter, relief (a 'close call'), awkwardness, feeling embarrassed, or exercising.",
+  "usage_examples": [
+    "I completely forgot to set my alarm this morning 😅⏰",
+    "Just barely passed that exam by one point 😅📚",
+    "That workout absolutely destroyed me 😅💦"
+  ],
+  "chat_examples": [
+    {
+      "context": "Awkwardness / Nervous Laughter",
+      "person_a": "Did you accidentally reply all to that company email?",
+      "person_b": "Yes. I want the ground to swallow me whole 😅"
+    },
+    {
+      "context": "Relief / Close Calls",
+      "person_a": "Did you make your flight?!",
+      "person_b": "They were closing the doors as I ran up. Made it! 😅✈️"
+    },
+    {
+      "context": "Exercise / Sweating",
+      "person_a": "How was the run?",
+      "person_b": "It is way too hot outside to be jogging today 😅🥵"
+    }
+  ],
+  "fun_fact": "This is one of the most culturally specific emojis! The 'sweat drop on the forehead while smiling' is a massive visual trope in Japanese anime used to show a character feeling incredibly awkward or socially embarrassed.",
+  "faqs": [
+    {
+      "q": "What does the 😅 Grinning Face with Sweat emoji mean?",
+      "a": "It means nervous laughter, feeling awkward, wiping sweat after a 'close call,' or literal exercise."
+    },
+    {
+      "q": "How is 😅 different from 🥲?",
+      "a": "The Smiling Face with Tear 🥲 implies you are trying to hide genuine pain or sadness. The Grinning Face with Sweat 😅 implies you are feeling socially awkward, nervous, or relieved."
+    },
+    {
+      "q": "Is the 😅 emoji used for working out?",
+      "a": "Yes! Because it features a literal drop of sweat, people constantly use it to say 'I just finished a really tough workout.'"
+    },
+    {
+      "q": "What does it mean in an argument?",
+      "a": "If someone sends 😅 during a tense conversation, they are trying to awkwardly defuse the tension or laugh off a mistake."
+    },
+    {
+      "q": "Does it mean relief?",
+      "a": "Absolutely. It perfectly represents the 'phew!' sound you make when you narrowly avoid a disaster."
+    },
+    {
+      "q": "When was this emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 😅?",
+      "a": "Person Running 🏃 (for workouts), Flushed Face 😳 (for extreme embarrassment), and Alarm Clock ⏰ (for running late)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes! It is the most common emoji used to politely apologize for a small mistake or typo in an email."
+    }
+  ],
+  "when_to_use": "Use this to laugh off an awkward situation, to express massive relief after avoiding a disaster, or to apologize for a minor, embarrassing mistake.",
+  "when_not_to_use": "Avoid using it when someone is genuinely angry with you, as 'laughing it off' can make you look dismissive.",
+  "unicode_name": "SMILING FACE WITH OPEN MOUTH AND COLD SWEAT",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F605",
+  "shortcodes": [
+    ":sweat_smile:"
+  ],
+  "related_emojis": [
+    "flushed-face",
+    "smiling-face-with-tear",
+    "anxious-face-with-sweat"
+  ],
+  "detailed_meaning": [
+    "The Grinning Face with Sweat emoji 😅 features a yellow face with a wide, toothy grin, tightly closed eyes, and a prominent blue drop of sweat resting on the upper side of its forehead.",
+    "It is the digital icon for awkward relief. Derived from classic anime expressionism, this emoji perfectly captures the complex human emotion of 'laughing through the stress.' Whether you just sent a text to the wrong person, barely merged into traffic in time, or finished a grueling spin class, this face says 'I survived, but barely.'"
+  ],
+  "real_life_usage": [
+    "Used constantly in work emails to say 'Oops, I forgot the attachment! 😅'.",
+    "Used to caption sweaty gym selfies.",
+    "Used in text messages to nervously apologize for being five minutes late."
+  ],
+  "tone_impact": [
+    "It adds an awkward, relieved, nervous, or apologetic tone.",
+    "It acts as a digital buffer, softening the impact of a mistake by acknowledging the awkwardness."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a daily essential for dodging awkwardness and bragging about gym gains.",
+    "In professional settings, it is the undisputed champion of polite apologies for minor errors."
+  ],
+  "platform_appearance": [
+    "Universally shown with a wide grin and a single sweat drop. The placement of the sweat drop varies slightly (left or right side) depending on the platform."
+  ]
+}

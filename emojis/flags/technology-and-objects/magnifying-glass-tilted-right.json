@@ -1,0 +1,100 @@
+{
+  "slug": "magnifying-glass-tilted-right",
+  "emoji": "🔍",
+  "name": "Magnifying Glass Tilted Right",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Magnifying Glass emoji depicts a classic hand-held lens used to make objects appear larger. It represents searching, investigating, zooming in, looking closely for details, or internet 'sleuthing' (digging up gossip or facts).",
+  "usage_examples": [
+    "Let me look into this and get back to you 🔍💼",
+    "We need to zoom in on that background... 🔍👀",
+    "Searching for my motivation to work today 🔍😩"
+  ],
+  "chat_examples": [
+    {
+      "context": "Investigating / Sleuthing",
+      "person_a": "I think my ex just started dating someone new, but her profile is private.",
+      "person_b": "Don't worry, I will find out who it is. Commencing internet sleuth mode 🔍🕵️‍♀️"
+    },
+    {
+      "context": "Searching",
+      "person_a": "Have you seen my car keys?",
+      "person_b": "No, but I will help you look! 🔍🔑"
+    },
+    {
+      "context": "Professional Research",
+      "person_a": "Can you verify these statistics for the meeting?",
+      "person_b": "Absolutely, I am taking a closer look at the data right now 🔍📊"
+    }
+  ],
+  "fun_fact": "This exact emoji design (a right-tilted magnifying glass) has been used as the universal 'Search' icon on almost every software interface and website since the dawn of the internet!",
+  "faqs": [
+    {
+      "q": "What does the 🔍 Magnifying Glass emoji mean?",
+      "a": "It represents searching for something, investigating a problem, paying close attention to details, or internet sleuthing."
+    },
+    {
+      "q": "What does 'internet sleuthing' mean?",
+      "a": "It is the slang term for doing deep-dive research on social media to find hidden information or gossip. The 🔍 emoji is the official symbol for this activity!"
+    },
+    {
+      "q": "Is the 🔍 emoji used in business?",
+      "a": "Yes! It is constantly used in professional messages to mean 'I am reviewing the document' or 'I am looking for the answer.'"
+    },
+    {
+      "q": "How is 🔍 different from 🔎?",
+      "a": "They mean the exact same thing! The only difference is the angle. 🔍 tilts right, while 🔎 tilts left. The right-tilted one is far more popular because it matches standard UI search icons."
+    },
+    {
+      "q": "Can it be used sarcastically?",
+      "a": "Yes. A popular joke format is to say 'Searching for who asked 🔍,' which is a highly sarcastic way to tell someone their opinion wasn't needed."
+    },
+    {
+      "q": "When was the magnifying glass emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🔍?",
+      "a": "Eyes 👀 (for looking closely), Detective 🕵️ (for investigating), and Chart Increasing 📈 (for data analysis)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes, it is one of the most useful emojis for office communication and research."
+    }
+  ],
+  "when_to_use": "Use this to tell a coworker you are reviewing a file, to playfully investigate social media drama with a friend, or to emphasize looking closely at a photo.",
+  "when_not_to_use": "It is a completely safe, highly functional emoji with no negative contexts.",
+  "unicode_name": "MAGNIFYING GLASS TILTED RIGHT",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F50D",
+  "shortcodes": [
+    ":mag:"
+  ],
+  "related_emojis": [
+    "detective",
+    "eyes",
+    "microscope"
+  ],
+  "detailed_meaning": [
+    "The Magnifying Glass emoji 🔍 displays a classic handheld magnifying lens, angled diagonally pointing toward the bottom right, featuring a glass center and a dark handle.",
+    "It is the digital icon for scrutiny and discovery. Rooted deeply in the world of classic detective fiction, it has perfectly adapted to the modern era, representing everything from a mundane web search to deep-dive social media 'sleuthing' to uncover hidden internet drama."
+  ],
+  "real_life_usage": [
+    "Used by true-crime podcasters to tease a new deep-dive investigation.",
+    "Used on Slack to tell a manager you are actively hunting for a bug in the code.",
+    "Used sarcastically in group chats when someone makes a wildly unprompted statement."
+  ],
+  "tone_impact": [
+    "It adds an analytical, curious, inquisitive, and investigative tone.",
+    "It shows that the sender is paying close attention to the details."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a playful tool for gossip and hyper-analyzing photos.",
+    "In professional settings, it signifies thorough research, review, and problem-solving."
+  ],
+  "platform_appearance": [
+    "Universally shown as a glass lens with a handle pointing down and to the right. Apple's version features highly realistic glass reflections."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "astronaut",
+  "emoji": "🧑‍🚀",
+  "name": "Astronaut",
+  "category": "People & Professions",
+  "meaning": "The Astronaut emoji depicts a person wearing a high-tech white space suit and a reflective helmet. It represents space exploration, dreaming big, being 'out of this world,' cryptocurrency 'moon' phases, or feeling completely disconnected and 'spaced out' from reality.",
+  "usage_examples": [
+    "My brain is completely somewhere else today 🧑‍🚀🌌",
+    "Just bought the dip. We are going to the moon! 🧑‍🚀🚀",
+    "Her new outfit is absolutely out of this world 🧑‍🚀✨"
+  ],
+  "chat_examples": [
+    {
+      "context": "Spacing Out / Disconnected",
+      "person_a": "Did you hear a single word the boss just said in that meeting?",
+      "person_b": "Nope. I was floating in my own orbit the entire time 🧑‍🚀"
+    },
+    {
+      "context": "Finance / Crypto Slang",
+      "person_a": "Have you checked the charts this morning?",
+      "person_b": "Yes! Strap in, we are launching today 🧑‍🚀📈"
+    },
+    {
+      "context": "Praising Something Amazing",
+      "person_a": "What did you think of the new sci-fi movie?",
+      "person_b": "10/10. The visual effects took me to another planet 🧑‍🚀"
+    }
+  ],
+  "fun_fact": "Because the astronaut is a combined emoji (a person joined with a rocket using a Zero Width Joiner), you can actually change the gender and skin tone of the person inside the suit on most platforms!",
+  "faqs": [
+    {
+      "q": "What does the 🧑‍🚀 astronaut emoji mean in finance?",
+      "a": "In the cryptocurrency and day-trading communities, it represents an investor who believes a stock or coin is about to 'go to the moon' (skyrocket in value)."
+    },
+    {
+      "q": "Can 🧑‍🚀 be used to say you are ignoring someone?",
+      "a": "Yes. Telling someone you are 'putting your helmet on' or going full astronaut means you are blocking out the noise, disconnecting from drama, and floating away from the situation."
+    },
+    {
+      "q": "How is 🧑‍🚀 used as a compliment?",
+      "a": "Calling an event, a piece of art, or an outfit 'astronaut-level' means it is incredibly futuristic, cutting-edge, or 'out of this world.'"
+    },
+    {
+      "q": "What does it mean to be 'spaced out'?",
+      "a": "It means your mind is wandering, you have lost focus, or you are daydreaming instead of paying attention to the real world."
+    },
+    {
+      "q": "Why do gamers use the 🧑‍🚀 emoji?",
+      "a": "Gamers use it frequently to denote sci-fi survival games, space exploration titles, or when playing characters that operate in deep space."
+    },
+    {
+      "q": "Does 🧑‍🚀 imply loneliness?",
+      "a": "It can. Because space is vast and silent, some people use the astronaut to describe feeling isolated or completely disconnected from the people around them."
+    },
+    {
+      "q": "When was the astronaut emoji added?",
+      "a": "It was added in Emoji 12.1 in late 2019."
+    },
+    {
+      "q": "What emojis pair best with 🧑‍🚀 for an aesthetic post?",
+      "a": "Rocket 🚀 (for launching ideas), Alien 👽 (for sci-fi vibes), and Night with Stars 🌃 (for capturing the deep space aesthetic)."
+    }
+  ],
+  "when_to_use": "Use this to brag about a successful investment, to admit you are daydreaming instead of working, or to hype up a friend's futuristic new style.",
+  "when_not_to_use": "Avoid using it in highly grounded, serious conversations where someone needs your full, undivided earthly attention.",
+  "unicode_name": "ASTRONAUT",
+  "unicode_version": "Emoji 12.1",
+  "codepoint": "U+1F9D1 U+200D U+1F680",
+  "shortcodes": [
+    ":astronaut:"
+  ],
+  "related_emojis": [
+    "rocket",
+    "alien",
+    "night-with-stars"
+  ],
+  "detailed_meaning": [
+    "The Astronaut emoji 🧑‍🚀 showcases a figure suited up for zero gravity, complete with a bulky white EVA (Extravehicular Activity) suit and a deeply tinted, reflective visor.",
+    "While it obviously represents real-world space agencies and astronomy, the internet has strapped a rocket to its meaning. Today, it is the ultimate symbol for a 'moonshot'—taking a massive risk that could lead to astronomical success, making it a staple in finance and startup culture. On a more personal level, putting on your astronaut helmet is digital slang for tuning out earthly drama, retreating into your own thoughts, or simply 'spacing out' during a boring afternoon."
+  ],
+  "real_life_usage": [
+    "Used in a tweet celebrating Bitcoin breaking an all-time high.",
+    "Used in a text to a friend to admit you completely zoned out during a Zoom call.",
+    "Used in the caption of an Instagram post featuring futuristic, neon-lit fashion."
+  ],
+  "tone_impact": [
+    "It adds an ambitious, detached, futuristic, and highly imaginative tone.",
+    "It shifts the perspective from everyday mundanity to a much larger, grander scale."
+  ],
+  "misuse": [
+    "Rarely misused, though sometimes confused with the diver emoji when viewed quickly on smaller screens."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for joking about daydreaming or getting hyped over a new sci-fi release.",
+    "In professional settings, it is surprisingly acceptable when used to describe an ambitious company goal, a 'moonshot' project, or a massive launch."
+  ],
+  "platform_appearance": [
+    "Consistently depicted as a white-suited space traveler. Apple's version features highly detailed blue and red life-support tubing, while Google's takes a flatter, friendlier vector approach."
+  ]
+}

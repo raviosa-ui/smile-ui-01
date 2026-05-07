@@ -1,0 +1,100 @@
+{
+  "slug": "face-exhaling",
+  "emoji": "😮‍💨",
+  "name": "Face Exhaling",
+  "category": "Sick & Unwell",
+  "meaning": "The Face Exhaling emoji depicts a yellow face with closed eyes and an open mouth exhaling a visible puff of air. It represents relief (a sigh), exhaustion, disappointment, blowing something away, or vaping and smoking.",
+  "usage_examples": [
+    "Finally finished that massive project 😮‍💨💻",
+    "That was a really close call 😮‍💨😅",
+    "Just taking a quick break outside 😮‍💨🚬"
+  ],
+  "chat_examples": [
+    {
+      "context": "Relief / Sighing",
+      "person_a": "Did you find your missing wallet?",
+      "person_b": "Yes! It was in my car the whole time. Thank goodness 😮‍💨"
+    },
+    {
+      "context": "Exhaustion",
+      "person_a": "How was your double shift at work?",
+      "person_b": "I am completely exhausted. I just want my bed 😮‍💨"
+    },
+    {
+      "context": "Disappointment",
+      "person_a": "They canceled the concert due to the weather.",
+      "person_b": "Are you serious? I was looking forward to that for months 😮‍💨"
+    }
+  ],
+  "fun_fact": "Because there is no dedicated 'vaping' emoji in the Unicode standard, this emoji was immediately adopted by the internet as the unofficial symbol for exhaling smoke or vapor!",
+  "faqs": [
+    {
+      "q": "What does the 😮‍💨 Face Exhaling emoji mean?",
+      "a": "It means relief, a heavy sigh, exhaustion, disappointment, or exhaling smoke."
+    },
+    {
+      "q": "Is the 😮‍💨 emoji used for vaping?",
+      "a": "Yes! Alongside the Dash 💨 emoji, it is the most common way to represent vaping or smoking on social media."
+    },
+    {
+      "q": "Does it mean relief or stress?",
+      "a": "It can be both! It represents the physical act of a sigh—which can be a sigh of relief ('phew!') or a heavy sigh of stress and exhaustion."
+    },
+    {
+      "q": "How is 😮‍💨 different from 😴?",
+      "a": "The Sleeping Face 😴 means you are asleep. The Face Exhaling 😮‍💨 means you are awake but mentally or physically depleted."
+    },
+    {
+      "q": "Can it be used to show you are out of breath?",
+      "a": "Absolutely, it perfectly represents panting after a hard workout."
+    },
+    {
+      "q": "When was this emoji added?",
+      "a": "It was approved relatively recently in Unicode 13.1 in 2020."
+    },
+    {
+      "q": "What emojis pair well with 😮‍💨?",
+      "a": "Dash 💨 (for speed/smoking), Relieved Face 😌 (for comfort), and Person Running 🏃 (for workouts)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes, it is excellent for expressing that a busy week is finally over."
+    }
+  ],
+  "when_to_use": "Use this to show massive relief after a stressful event, to complain about being mentally exhausted, or to show you are out of breath.",
+  "when_not_to_use": "It is a highly versatile, safe emoji with no inherently negative meanings.",
+  "unicode_name": "FACE EXHALING",
+  "unicode_version": "Unicode 13.1",
+  "codepoint": "U+1F62E U+200D U+1F4A8",
+  "shortcodes": [
+    ":face_exhaling:"
+  ],
+  "related_emojis": [
+    "dash",
+    "relieved-face",
+    "tired-face"
+  ],
+  "detailed_meaning": [
+    "The Face Exhaling emoji 😮‍💨 displays a yellow face with an open mouth, expelling a prominent, stylized cloud of breath or air to the right.",
+    "It is the digital icon for the human sigh. It captures a moment of physical release—whether that is the relaxing 'phew' of avoiding a disaster, the heavy exhale of pure mental exhaustion after a long day, or the literal expulsion of breath after running a mile."
+  ],
+  "real_life_usage": [
+    "Used to express immense relief after submitting a final college essay.",
+    "Used as a casual slang symbol for taking a smoke or vape break.",
+    "Used to convey quiet frustration or disappointment when plans fall through."
+  ],
+  "tone_impact": [
+    "It adds an exhausted, relieved, disappointed, or physically drained tone.",
+    "It physically mimics the feeling of releasing pent-up air and tension."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is heavily used for stress relief and vaping culture.",
+    "In professional settings, it safely expresses relief that a massive project is complete."
+  ],
+  "platform_appearance": [
+    "Universally shown as a face blowing a cloud of air. Apple's version shows the eyes closed, emphasizing the feeling of relief or exhaustion."
+  ]
+}

@@ -1,0 +1,450 @@
+=========================================
+   COMPLETED EMOJIS (CATEGORY WISE)
+=========================================
+
+[ Activities & Hobbies ]
+  - artist-palette
+  - baseball
+  - bow-and-arrow
+  - camping
+  - cricket-game
+  - crystal-ball
+  - dash
+  - direct-hit
+  - ice-hockey
+  - joystick
+  - magic-wand
+  - soccer-ball
+  - sports-medal
+  - swimmer
+  - teddy-bear
+  - ticket
+  - video-game
+
+[ Anger ]
+  - anger-symbol
+  - angry-face
+  - angry-face-with-horns
+  - face-with-steam-from-nose
+  - face-with-symbols-on-mouth
+  - pouting-cat-face
+  - pouting-face
+
+[ Attitude ]
+  - clown-face
+  - cowboy-hat-face
+  - disguised-face
+  - face-with-monocle
+  - face-with-rolling-eyes
+  - lying-face
+  - moai
+  - nerd-face
+  - shrugging-person
+  - smiling-face-with-horns
+  - unamused-face
+  - upside-down-face
+  - woman-facepalming
+  - woman-shrugging
+  - woman-tipping-hand
+  - yawning-face
+
+[ Celebration ]
+  - balloon
+  - birthday-cake
+  - champagne-bottle
+  - clinking-glasses
+  - confetti-ball
+  - cupcake
+  - drum
+  - firecracker
+  - fireworks
+  - first-place-medal
+  - graduation-cap
+  - military-medal
+  - mirror-ball
+  - party-popper
+  - partying-face
+  - pinata
+  - ribbon
+  - rocket
+  - sparkler
+  - trophy
+  - trumpet
+  - wrapped-gift
+
+[ Clothing & Accessories ]
+  - backpack
+  - bikini
+  - billed-cap
+  - coat
+  - crown
+  - dress
+  - gem-stone
+  - gloves
+  - handbag
+  - high-heeled-shoe
+  - jeans
+  - lipstick
+  - nail-polish
+  - necktie
+  - ring
+  - running-shoe
+  - scarf
+  - shopping-bags
+  - socks
+  - sunglasses
+  - t-shirt
+  - top-hat
+  - womans-boot
+
+[ Fear ]
+  - anguished-face
+  - anxious-face-with-sweat
+  - face-screaming-in-fear
+  - face-with-peeking-eye
+  - fearful-face
+  - ghost
+  - melting-face
+
+[ Flags ]
+  - chequered-flag
+  - flag-canada
+  - flag-india
+  - flag-united-states
+  - pirate-flag
+  - rainbow-flag
+  - triangular-flag
+  - white-flag
+
+[ Food & Drink ]
+  - avocado
+  - banana
+  - beer-mug
+  - bubble-tea
+  - burrito
+  - cheese-wedge
+  - chocolate-bar
+  - clinking-beer-mugs
+  - cookie
+  - croissant
+  - doughnut
+  - ear-of-corn
+  - french-fries
+  - grapes
+  - green-apple
+  - hamburger
+  - hot-beverage
+  - hot-dog
+  - hot-pepper
+  - ice-cream
+  - meat-on-bone
+  - pancakes
+  - pizza
+  - popcorn
+  - red-apple
+  - shortcake
+  - strawberry
+  - taco
+  - tropical-drink
+  - watermelon
+  - wine-glass
+
+[ Hand Gestures ]
+  - backhand-index-pointing-down
+  - backhand-index-pointing-left
+  - backhand-index-pointing-right
+  - backhand-index-pointing-up
+  - call-me-hand
+  - clapping-hands
+  - crossed-fingers
+  - finger-heart
+  - flexed-biceps
+  - folded-hands
+  - hand-with-fingers-splayed
+  - handshake
+  - index-pointing-at-the-viewer
+  - index-pointing-up
+  - left-facing-fist
+  - love-you-gesture
+  - ok-hand
+  - oncoming-fist
+  - open-hands
+  - pinched-fingers
+  - pinching-hand
+  - raised-fist
+  - raised-hand
+  - raising-hands
+  - right-facing-fist
+  - sign-of-the-horns
+  - thumbs-down
+  - thumbs-up
+  - victory-hand
+  - vulcan-salute
+  - waving-hand
+  - writing-hand
+
+[ Hearts ]
+  - anatomical-heart
+  - black-heart
+  - blue-heart
+  - broken-heart
+  - brown-heart
+  - green-heart
+  - grey-heart
+  - heart-decoration
+  - heart-on-fire
+  - heart-suit
+  - light-blue-heart
+  - mending-heart
+  - orange-heart
+  - pink-heart
+  - purple-heart
+  - white-heart
+  - yellow-heart
+
+[ Joy ]
+  - alien-monster
+  - beaming-face-with-smiling-eyes
+  - drooling-face
+  - face-holding-back-tears
+  - face-with-hand-over-mouth
+  - face-with-tears-of-joy
+  - face-with-tongue
+  - fire
+  - grinning-cat-face
+  - grinning-face
+  - grinning-face-with-sweat
+  - hundred-points
+  - pile-of-poo
+  - relieved-face
+  - robot
+  - saluting-face
+  - skull
+  - slightly-smiling-face
+  - smiling-face-with-big-eyes
+  - smiling-face-with-halo
+  - smiling-face-with-smiling-eyes
+  - smiling-face-with-smiling-eyes-soft
+  - smiling-face-with-sunglasses
+  - smiling-face-with-tear
+  - sparkles
+  - squinting-face-with-tongue
+  - star-struck
+  - winking-face
+  - winking-face-with-tongue
+  - zany-face
+
+[ Love ]
+  - beating-heart
+  - couple-with-heart
+  - face-blowing-a-kiss
+  - growing-heart
+  - heart-exclamation
+  - heart-hands
+  - heart-with-arrow
+  - heart-with-ribbon
+  - kiss-mark
+  - love-letter
+  - red-heart
+  - revolving-hearts
+  - smiling-face-with-heart-eyes
+  - smiling-face-with-hearts
+  - sparkling-heart
+  - two-hearts
+
+[ Music & Instruments ]
+  - accordion
+  - banjo
+  - cassette
+  - guitar
+  - headphone
+  - headphones
+  - microphone
+  - musical-keyboard
+  - musical-note
+  - musical-notes
+  - musical-score
+  - radio
+  - saxophone
+  - speaker-high-volume
+  - studio-microphone
+  - video-cassette
+  - violin
+
+[ Nature & Animals ]
+  - beach-with-umbrella
+  - butterfly
+  - cactus
+  - cat-face
+  - cherry-blossom
+  - crescent-moon
+  - dog-face
+  - dragon
+  - evergreen-tree
+  - fallen-leaf
+  - four-leaf-clover
+  - frog
+  - glowing-star
+  - goat
+  - gorilla
+  - horse
+  - horse-face
+  - jellyfish
+  - leaf-fluttering-in-wind
+  - leopard
+  - maple-leaf
+  - monkey-face
+  - mushroom
+  - potted-plant
+  - rose
+  - see-no-evil-monkey
+  - seedling
+  - snail
+  - snake
+  - snowflake
+  - snowman
+  - spider-web
+  - star
+  - sun
+  - sun-with-face
+  - sunflower
+  - tiger
+  - tiger-face
+  - turtle
+  - unicorn
+  - water-wave
+
+[ People & Professions ]
+  - astronaut
+  - boy
+  - family
+  - family-man-boy
+  - man
+  - ninja
+  - older-man
+  - older-woman
+  - woman
+
+[ People, Professions & Fantasy ]
+  - alien
+  - woman-health-worker
+  - zombie
+
+[ Sadness ]
+  - confounded-face
+  - crying-face
+  - disappointed-face
+  - loudly-crying-face
+  - pensive-face
+  - pleading-face
+  - tired-face
+  - weary-face
+  - worried-face
+
+[ Sick ]
+  - drop-of-blood
+  - face-with-spiral-eyes
+  - hospital
+  - sleeping-face
+  - sleepy-face
+  - soap
+  - zzz
+
+[ Sick & Unwell ]
+  - cold-face
+  - dizzy-face
+  - face-exhaling
+  - face-vomiting
+  - face-with-head-bandage
+  - face-with-medical-mask
+  - face-with-thermometer
+  - hot-face
+  - microbe
+  - nauseated-face
+  - pill
+  - sneezing-face
+  - stethoscope
+  - syringe
+
+[ Surprise ]
+  - astonished-face
+  - dizzy
+  - exploding-head
+  - face-with-open-eyes-and-hand-over-mouth
+  - face-with-open-mouth
+  - flushed-face
+  - shaking-face
+
+[ Technology & Everyday Objects ]
+  - alarm-clock
+  - bed
+  - books
+  - briefcase
+  - camera
+  - camera-with-flash
+  - chart-increasing
+  - clapper-board
+  - credit-card
+  - crossed-swords
+  - dagger
+  - fire-extinguisher
+  - framed-picture
+  - green-book
+  - hourglass-done
+  - laptop
+  - light-bulb
+  - magnet
+  - magnifying-glass-tilted-right
+  - microscope
+  - mobile-phone
+  - money-bag
+  - money-with-wings
+  - movie-camera
+  - nazar-amulet
+  - open-book
+  - pushpin
+  - scroll
+  - shield
+  - stopwatch
+  - telescope
+  - test-tube
+  - video-camera
+
+[ Thinking ]
+  - brain
+  - detective
+  - expressionless-face
+  - eyes
+  - face-with-raised-eyebrow
+  - neutral-face
+  - shushing-face
+  - smirking-face
+  - thinking-face
+  - zipper-mouth-face
+
+[ Travel & Places ]
+  - airplane
+  - anchor
+  - automobile
+  - circus-tent
+  - compass
+  - ferris-wheel
+  - flying-saucer
+  - helicopter
+  - house
+  - luggage
+  - motorcycle
+  - night-with-stars
+  - police-car
+  - racing-car
+  - roller-coaster
+  - taxi
+  - train
+  - world-map
+
+=========================================
+   MISSING EMOJIS (TO BE CREATED)
+=========================================
+(These were mentioned in 'related_emojis' but have no JSON file yet)
+
+  🎉 No missing related emojis! Everything is complete.

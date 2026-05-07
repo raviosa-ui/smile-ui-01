@@ -1,0 +1,100 @@
+{
+  "slug": "hot-dog",
+  "emoji": "🌭",
+  "name": "Hot Dog",
+  "category": "Food & Drink",
+  "meaning": "The Hot Dog emoji depicts a cooked sausage in a sliced bun, usually topped with a zig-zag of yellow mustard. It represents baseball games, summer barbecues, American cuisine, and occasionally, playful internet slang.",
+  "usage_examples": [
+    "Nothing beats a day at the ballpark! 🌭⚾",
+    "Firing up the grill for the 4th of July 🌭🎇",
+    "I am so hungry I could eat ten of these 🌭🤤"
+  ],
+  "chat_examples": [
+    {
+      "context": "Barbecue / Summer",
+      "person_a": "What should I bring to the pool party?",
+      "person_b": "Can you grab some buns and a pack of 🌭?"
+    },
+    {
+      "context": "Sports",
+      "person_a": "Are you at the stadium?",
+      "person_b": "Yes! Just grabbed a 🌭 and a beer. Play ball! ⚾"
+    },
+    {
+      "context": "Suggestive / Slang",
+      "person_a": "Did you see his new dating profile picture?",
+      "person_b": "Yes, he's definitely trying to show off 🌭🙄"
+    }
+  ],
+  "fun_fact": "There was a massive internet debate when this emoji was released about whether it should have ketchup or mustard on it! Ultimately, Unicode designers chose mustard as the universal standard.",
+  "faqs": [
+    {
+      "q": "What does the 🌭 Hot Dog emoji mean?",
+      "a": "It represents summer barbecues, sporting events, fast food, and sometimes cheeky internet slang."
+    },
+    {
+      "q": "Does the 🌭 have a hidden meaning?",
+      "a": "Yes. Much like the Banana 🍌 and the Eggplant 🍆, its distinct shape makes it a popular choice for playful, suggestive double entendres in internet culture."
+    },
+    {
+      "q": "Why is there no ketchup on the 🌭 emoji?",
+      "a": "In many cities (especially Chicago and New York), putting ketchup on a hot dog is considered a culinary 'sin.' Designers chose mustard to avoid controversy!"
+    },
+    {
+      "q": "Is the 🌭 emoji used for sports?",
+      "a": "Absolutely. It is heavily associated with baseball games and stadium food."
+    },
+    {
+      "q": "Can it represent a Dachshund (wiener dog)?",
+      "a": "Yes! Dog owners frequently use the 🌭 emoji alongside the Dog 🐕 emoji to talk about the adorable Dachshund breed."
+    },
+    {
+      "q": "When was the hot dog emoji added?",
+      "a": "It was approved in Unicode 8.0 in 2015."
+    },
+    {
+      "q": "What emojis pair well with 🌭?",
+      "a": "Baseball ⚾ (for sports), Fire 🔥 (for a BBQ grill), and Hamburger 🍔 (for summer cookouts)."
+    },
+    {
+      "q": "Is the 🌭 emoji safe for work?",
+      "a": "Yes, if used in the context of food. However, because of its slang potential, context matters!"
+    }
+  ],
+  "when_to_use": "Use this when you are organizing a summer cookout, enjoying a day at the baseball stadium, or making a cheeky, playful joke with friends.",
+  "when_not_to_use": "Avoid using it randomly in professional settings to prevent accidental double meanings.",
+  "unicode_name": "HOT DOG",
+  "unicode_version": "Unicode 8.0",
+  "codepoint": "U+1F32D",
+  "shortcodes": [
+    ":hotdog:"
+  ],
+  "related_emojis": [
+    "hamburger",
+    "baseball",
+    "fire"
+  ],
+  "detailed_meaning": [
+    "The Hot Dog emoji 🌭 features a plump, cooked sausage resting inside a golden-brown split bun, generously topped with a zig-zag line of yellow mustard.",
+    "It is the quintessential symbol of summer leisure. Whether representing a crowded stadium on a sunny afternoon or a backyard grill sizzling on the Fourth of July, the hot dog evokes memories of casual, outdoor fun. In slang, it occasionally steps in as a humorous, suggestive symbol."
+  ],
+  "real_life_usage": [
+    "Used in family group chats to coordinate what food to buy for a barbecue.",
+    "Used by sports fans live-tweeting from the stadium bleachers.",
+    "Used playfully in dating apps as a visual joke."
+  ],
+  "tone_impact": [
+    "It adds a summery, casual, and energetic tone.",
+    "It brings to mind the outdoors, weekends, and relaxation."
+  ],
+  "misuse": [
+    "None, as long as the context is clear!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for summer plans and sports.",
+    "In professional settings, it is only used when planning a company picnic or lunch outing."
+  ],
+  "platform_appearance": [
+    "Universally shown with a zig-zag of mustard. The bun style varies slightly between Apple (toasted) and Google (softer)."
+  ]
+}

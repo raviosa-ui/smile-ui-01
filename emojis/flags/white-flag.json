@@ -1,0 +1,100 @@
+{
+  "slug": "white-flag",
+  "emoji": "🏳️",
+  "name": "White Flag",
+  "category": "Flags",
+  "meaning": "The White Flag emoji depicts a plain, unadorned white banner waving on a pole. Traditionally the universal symbol for surrender, on the internet it represents admitting defeat, giving up on a frustrating task, calling a truce to an argument, or waving the white flag on a toxic situation.",
+  "usage_examples": [
+    "You win. I literally cannot argue with you anymore 🏳️",
+    "I have been trying to fix this code for 5 hours. I give up 🏳️💻",
+    "Can we please just call a truce for tonight? 🏳️🕊️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Admitting Defeat in an Argument",
+      "person_a": "I actually pulled up the group chat receipts from last year to prove you wrong.",
+      "person_b": "Okay, wow. I surrender. You were right 🏳️"
+    },
+    {
+      "context": "Giving Up on a Task",
+      "person_a": "Did you manage to put that IKEA bookshelf together?",
+      "person_b": "No. I am waving the white flag. I'm hiring someone to do it tomorrow 🏳️"
+    },
+    {
+      "context": "Calling a Truce",
+      "person_a": "I'm still really annoyed about what you said earlier.",
+      "person_b": "I know, and I am sorry. Peace treaty? 🏳️"
+    }
+  ],
+  "fun_fact": "The white flag has been recognized internationally as a symbol of surrender and a request for a ceasefire since the Han dynasty in China (around 200 A.D.)!",
+  "faqs": [
+    {
+      "q": "What does the 🏳️ white flag emoji mean in a text?",
+      "a": "It means the sender is throwing in the towel. They are conceding an argument, admitting they are wrong, or giving up on trying to change someone's mind."
+    },
+    {
+      "q": "How is the 🏳️ different from the 🚩 red flag?",
+      "a": "The Red Flag 🚩 is a warning sign that someone is dangerous or toxic. The White Flag 🏳️ means you are actively walking away from a fight or surrendering."
+    },
+    {
+      "q": "Is the 🏳️ emoji used in gaming?",
+      "a": "Yes. Gamers drop the white flag in chat to signal that they know the match is lost, or to playfully beg a higher-level opponent for mercy."
+    },
+    {
+      "q": "Can 🏳️ mean peace?",
+      "a": "Absolutely. It is frequently used alongside peace signs to request a truce, de-escalate a heated conversation, or apologize."
+    },
+    {
+      "q": "Why do people use 🏳️ when talking about work or school?",
+      "a": "It is used to express ultimate burnout. If an assignment is too hard or a shift is too exhausting, waving the white flag means 'I literally cannot do this anymore.'"
+    },
+    {
+      "q": "What does 'waving the white flag' mean in dating?",
+      "a": "In dating, it means you are giving up the 'chase' or stepping away from a complicated 'situationship' because it is causing too much stress."
+    },
+    {
+      "q": "When was the white flag emoji added?",
+      "a": "It was approved in Unicode 7.0 in 2014 and added to Emoji 1.0 in 2015."
+    },
+    {
+      "q": "What emojis pair well with 🏳️ to admit defeat?",
+      "a": "Raising Hands 🙌 (for 'I give up'), Triangular Flag 🚩 (surrendering to a red flag situation), and Victory Hand ✌️ (asking for peace)."
+    }
+  ],
+  "when_to_use": "Use this to playfully admit you lost a debate, to request a timeout during a stressful conversation, or to announce you are abandoning a ridiculously hard DIY project.",
+  "when_not_to_use": "Do not use it if you intend to keep fighting; the white flag is a definitive end to the argument.",
+  "unicode_name": "WAVING WHITE FLAG",
+  "unicode_version": "Unicode 7.0",
+  "codepoint": "U+1F3F3 U+FE0F",
+  "shortcodes": [
+    ":white_flag:"
+  ],
+  "related_emojis": [
+    "triangular-flag",
+    "raising-hands",
+    "victory-hand"
+  ],
+  "detailed_meaning": [
+    "The White Flag emoji 🏳️ displays a blank, pale banner caught in a gentle breeze, securely fastened to a silver or wooden flagpole.",
+    "Steeped in centuries of military history, the internet has adopted this symbol to represent the everyday surrenders of modern life. It is the ultimate digital 'I give up.' Whether you are abandoning a broken piece of code, stepping away from a toxic Twitter thread, or admitting to your partner that they were right about the movie trivia, waving the white flag is a peaceful, self-deprecating way to bow out. It immediately diffuses tension, transforming a heated debate into a conceded truce."
+  ],
+  "real_life_usage": [
+    "Used in a text to a sibling admitting they were right about a childhood memory.",
+    "Used as a Slack status update when overwhelmed with impossible deadlines.",
+    "Used in a group chat to announce that an attempt to bake a complicated cake has ended in total disaster."
+  ],
+  "tone_impact": [
+    "It adds a submissive, exhausted, peaceful, and concessionary tone.",
+    "It instantly lowers the emotional stakes of a conversation."
+  ],
+  "misuse": [
+    "Occasionally used as a blank canvas emoji to represent 'surrender to the weekend' or a blank slate."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a fantastic, humorous way to say 'You win, I lose.'",
+    "In professional settings, it should be used cautiously; waving a white flag to a boss could come across as lacking resilience or refusing to solve a problem."
+  ],
+  "platform_appearance": [
+    "Universally depicted as a plain white banner waving to the right. Apple's version has deep, realistic shading to show the folds of the fabric, while other platforms use a simpler 2D design."
+  ]
+}

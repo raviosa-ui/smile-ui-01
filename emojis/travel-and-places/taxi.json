@@ -1,0 +1,100 @@
+{
+  "slug": "taxi",
+  "emoji": "🚕",
+  "name": "Taxi",
+  "category": "Travel & Places",
+  "meaning": "The Taxi emoji depicts a classic yellow taxicab. It represents rideshares (Uber/Lyft), city aesthetics (like New York), getting a safe ride home after drinking, public transit, or wanting to leave a situation.",
+  "usage_examples": [
+    "Just ordered an Uber, it'll be here in two minutes 🚕📱",
+    "Had way too much to drink, getting a cab home 🚕🍻",
+    "I absolutely love the energy of New York City 🚕🗽"
+  ],
+  "chat_examples": [
+    {
+      "context": "Rideshares / Uber",
+      "person_a": "How are you getting to the airport?",
+      "person_b": "I didn't want to pay for parking, so I just called a 🚕."
+    },
+    {
+      "context": "Safety / Leaving",
+      "person_a": "Are you okay to drive tonight?",
+      "person_b": "Definitely not. Splitting a 🚕 with Sarah instead!"
+    },
+    {
+      "context": "City Aesthetics",
+      "person_a": "What was your favorite part of the NYC trip?",
+      "person_b": "Just walking around Manhattan and taking in the sights 🚕🏙️"
+    }
+  ],
+  "fun_fact": "Even though modern rideshare cars can be any color, the bright yellow taxicab remains the absolute universal symbol for hiring a ride, thanks to the iconic history of New York City cabs!",
+  "faqs": [
+    {
+      "q": "Is the 🚕 emoji used for Uber and rideshares?",
+      "a": "Yes! Because there is no specific 'Uber' emoji, people universally use the yellow Taxi to announce they have ordered a rideshare."
+    },
+    {
+      "q": "What does the 🚕 emoji mean in New York aesthetics?",
+      "a": "It is the visual mascot of NYC. Travel vloggers and tourists use it heavily when posting content from Manhattan."
+    },
+    {
+      "q": "Does 🚕 mean someone is leaving an awkward situation?",
+      "a": "Absolutely. Saying 'get me a 🚕' in a group chat is a funny way to say 'I need to escape this terrible party right now.'"
+    },
+    {
+      "q": "What is the 'Fake Taxi' internet meme association?",
+      "a": "In adult internet meme culture, the yellow taxi is famously associated with a specific series of viral, staged adult videos, often referenced jokingly by users."
+    },
+    {
+      "q": "Can 🚕 mean someone is too drunk to drive?",
+      "a": "Yes, it is widely used as a symbol of responsible drinking, signaling that someone has chosen to hire a ride instead of getting behind the wheel."
+    },
+    {
+      "q": "How is 🚕 different from the Police Car 🚓?",
+      "a": "The Police Car 🚓 represents the law or getting in trouble. The Taxi 🚕 represents paid transportation, safe rides, and city life."
+    },
+    {
+      "q": "What does 'I'll call you a 🚕' mean in an argument?",
+      "a": "It is a highly dismissive insult, meaning 'You need to leave my house right now.'"
+    },
+    {
+      "q": "What emojis pair well with 🚕 for a city night out?",
+      "a": "Night with Stars 🌃 (for city life), Clinking Glasses 🥂 (for drinks), and Mobile Phone 📱 (for ordering the ride)."
+    }
+  ],
+  "when_to_use": "Use this to tell friends you are safely in your Uber, to caption your New York City vacation photos, or to politely announce you are leaving a party.",
+  "when_not_to_use": "It is a highly functional emoji with no negative contexts, aside from sarcastic dismissals.",
+  "unicode_name": "TAXI",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F695",
+  "shortcodes": [
+    ":taxi:"
+  ],
+  "related_emojis": [
+    "automobile",
+    "police-car",
+    "night-with-stars"
+  ],
+  "detailed_meaning": [
+    "The Taxi emoji 🚕 displays the side profile of a classic passenger sedan, painted entirely in bright yellow with black-and-white checkered detailing on some platforms.",
+    "It is the digital icon for hired transit. In modern internet speak, this emoji is synonymous with the words 'Uber' and 'Lyft'. It is the text you send at 2 AM to assure your friends you are safely on your way home, and it is the aesthetic building block for anyone trying to capture the bustling, restless energy of a major metropolis."
+  ],
+  "real_life_usage": [
+    "Used to text friends a quick '🚕 is outside!' when picking them up.",
+    "Used in the Instagram captions of tourists visiting Times Square.",
+    "Used by clubs and bars on social media reminding patrons not to drink and drive."
+  ],
+  "tone_impact": [
+    "It adds an urban, safe, transient, or 'ready to leave' tone.",
+    "It establishes that the user is navigating city life."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a daily essential for nights out and Uber rides.",
+    "In professional settings, it is used to discuss travel expenses or corporate transport."
+  ],
+  "platform_appearance": [
+    "Universally shown as a yellow car. Apple and Twitter feature a distinct 'TAXI' sign on the roof."
+  ]
+}

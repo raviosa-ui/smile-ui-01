@@ -1,0 +1,100 @@
+{
+  "slug": "bed",
+  "emoji": "🛏️",
+  "name": "Bed",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Bed emoji depicts a mattress with a headboard, pillows, and blankets. It represents sleep, exhaustion, hotels, interior design, laziness, or 'hitting the hay' after a long day.",
+  "usage_examples": [
+    "I am so ready to just curl up and sleep 🛏️😴",
+    "Just checked into the nicest hotel room for the weekend 🛏️✨",
+    "Spending my entire Sunday doing absolutely nothing 🛏️🍿"
+  ],
+  "chat_examples": [
+    {
+      "context": "Exhaustion / Sleep",
+      "person_a": "How was your 12-hour shift?",
+      "person_b": "Do not even talk to me right now. I am getting straight into 🛏️."
+    },
+    {
+      "context": "Travel / Hotels",
+      "person_a": "Did you make it to the city safely?",
+      "person_b": "Yes! The Airbnb is gorgeous and the 🛏️ is so comfortable."
+    },
+    {
+      "context": "Laziness",
+      "person_a": "Do you want to go to the club tonight?",
+      "person_b": "Absolutely not. I'm staying in 🛏️ and watching movies."
+    }
+  ],
+  "fun_fact": "This emoji was originally approved to represent hotel accommodations on maps and GPS apps, which is why it looks so much like a perfectly made, generic hotel bed!",
+  "faqs": [
+    {
+      "q": "What does the 🛏️ bed emoji mean?",
+      "a": "It means sleep, rest, exhaustion, lazy weekends, or booking a hotel room."
+    },
+    {
+      "q": "Can the 🛏️ emoji be used to say 'I'm exhausted'?",
+      "a": "Yes! Sending a picture of a bed is the universal visual way to complain that you are desperately tired and just want to sleep."
+    },
+    {
+      "q": "What does it mean when someone says 'time to hit the 🛏️'?",
+      "a": "It is a slang idiom that means 'it is time to go to sleep.'"
+    },
+    {
+      "q": "Does the 🛏️ emoji have a flirtatious meaning?",
+      "a": "It can. If someone invites you to 'cuddle in 🛏️', it is obviously romantic or suggestive, though it is usually just used for sleeping."
+    },
+    {
+      "q": "Is 🛏️ used for booking hotels and travel?",
+      "a": "Yes, travel vloggers and tourists frequently use it to review the accommodations on their trips."
+    },
+    {
+      "q": "How is 🛏️ different from 😴?",
+      "a": "The Sleeping Face 😴 focuses on the action of sleeping. The Bed 🛏️ focuses on the location, representing laziness, comfort, or ending the day."
+    },
+    {
+      "q": "What emojis pair well with 🛏️ for a lazy Sunday post?",
+      "a": "Television 📺 (for binge-watching), Hot Beverage ☕ (for morning coffee in bed), and Zzz 💤 (for sleeping in)."
+    },
+    {
+      "q": "Is the 🛏️ emoji used in interior design posts?",
+      "a": "Absolutely. It is heavily used by home decor accounts to show off a freshly styled bedroom or new pillows."
+    }
+  ],
+  "when_to_use": "Use this to complain about being tired, to brag about a lazy weekend doing nothing, or to show off a beautiful hotel room.",
+  "when_not_to_use": "It is a highly safe, comfortable emoji with no negative contexts.",
+  "unicode_name": "BED",
+  "unicode_version": "Unicode 7.0",
+  "codepoint": "U+1F6CF",
+  "shortcodes": [
+    ":bed:"
+  ],
+  "related_emojis": [
+    "sleeping-face",
+    "zzz",
+    "house"
+  ],
+  "detailed_meaning": [
+    "The Bed emoji 🛏️ displays a stylized wooden or metal bed frame, featuring a headboard, a white pillow, and a neatly folded duvet or blanket (often colored blue or red).",
+    "It is the digital icon for rest and recovery. For weary workers, it represents the ultimate finish line at the end of a brutal day. For home-bodies, it represents a sanctuary of comfort and lazy weekend binge-watching. It is a universally relatable symbol of wanting to disconnect from the busy world."
+  ],
+  "real_life_usage": [
+    "Used in tweets at 3 AM by people struggling with insomnia.",
+    "Used by travel influencers giving a 'room tour' on Instagram.",
+    "Used in group chats to reject plans because you'd rather stay home and sleep."
+  ],
+  "tone_impact": [
+    "It adds a tired, cozy, lazy, or incredibly comfortable tone.",
+    "It establishes that the user is officially 'off the clock.'"
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is the ultimate tool for complaining about fatigue or rejecting social plans.",
+    "In professional settings, it is generally only used by the hospitality and travel industries."
+  ],
+  "platform_appearance": [
+    "Universally shown as a made bed from a side angle. Apple's version has a bright blue blanket, while Google's uses a red blanket."
+  ]
+}

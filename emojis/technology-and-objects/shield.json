@@ -1,0 +1,100 @@
+{
+  "slug": "shield",
+  "emoji": "🛡️",
+  "name": "Shield",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Shield emoji depicts a classic, medieval-style defensive shield. It represents protection, security, defense, cybersecurity, knights, fantasy role-playing games, or blocking out negativity.",
+  "usage_examples": [
+    "I will always be here to protect you 🛡️❤️",
+    "We need to update our cybersecurity software immediately 🛡️💻",
+    "Playing a paladin in our new fantasy campaign 🛡️⚔️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Protection / Loyalty",
+      "person_a": "I'm so worried about what people are saying online.",
+      "person_b": "Don't listen to them! I'll defend you no matter what 🛡️😤"
+    },
+    {
+      "context": "Security / Tech",
+      "person_a": "Did you install the new antivirus program?",
+      "person_b": "Yes, everything is completely secure now 🛡️🔒"
+    },
+    {
+      "context": "Fantasy / Gaming",
+      "person_a": "What role are you playing in the game tonight?",
+      "person_b": "I'm the team 'tank', absorbing all the damage! 🛡️"
+    }
+  ],
+  "fun_fact": "In the tech world, the shape of a shield has become the absolute universal UI symbol for 'security', 'antivirus', and 'privacy settings' across all major operating systems!",
+  "faqs": [
+    {
+      "q": "What does the 🛡️ Shield emoji mean?",
+      "a": "It means protection, security, cybersecurity, defense, or medieval fantasy."
+    },
+    {
+      "q": "Is the 🛡️ emoji used for technology?",
+      "a": "Yes! Because antivirus software often uses a shield as its logo, this emoji is frequently used to discuss digital privacy, firewalls, and cybersecurity."
+    },
+    {
+      "q": "What does it mean in gaming?",
+      "a": "It represents defense stats, armor, or the 'tank' class in role-playing games (the player who takes the damage to protect the team)."
+    },
+    {
+      "q": "How is 🛡️ different from ⚔️?",
+      "a": "Crossed Swords ⚔️ represents attacking, fighting, or going on the offensive. The Shield 🛡️ represents blocking, defending, and protecting."
+    },
+    {
+      "q": "Can it be used to represent emotional boundaries?",
+      "a": "Absolutely. Saying you are 'putting up a 🛡️' means you are protecting your peace and refusing to let negativity affect you."
+    },
+    {
+      "q": "When was the shield emoji added?",
+      "a": "It was approved in Unicode 7.0 in 2014."
+    },
+    {
+      "q": "What emojis pair well with 🛡️?",
+      "a": "Crossed Swords ⚔️ (for battle), Lock 🔒 (for cybersecurity), and Nazar Amulet 🧿 (for spiritual protection)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Absolutely, it is the best emoji for discussing data protection or workplace safety."
+    }
+  ],
+  "when_to_use": "Use this to reassure a friend you are defending them, to discuss cybersecurity and privacy, or to talk about your favorite medieval fantasy games.",
+  "when_not_to_use": "It is a highly safe emoji with absolutely no negative contexts.",
+  "unicode_name": "SHIELD",
+  "unicode_version": "Unicode 7.0",
+  "codepoint": "U+1F6E1",
+  "shortcodes": [
+    ":shield:"
+  ],
+  "related_emojis": [
+    "crossed-swords",
+    "dagger",
+    "dragon"
+  ],
+  "detailed_meaning": [
+    "The Shield emoji 🛡️ displays a traditional kite or heater-shaped shield, usually bordered in metal, with some platforms adding a raised center boss or cross design.",
+    "It is the digital icon for defense. While it naturally fits perfectly alongside swords and dragons in medieval fantasy discussions, its most prominent real-world use is in tech. It visually guarantees safety, making it the perfect shorthand for digital privacy, blocking internet trolls, or promising absolute loyalty to a friend."
+  ],
+  "real_life_usage": [
+    "Used by tech companies when announcing new privacy features.",
+    "Used in World of Warcraft discord servers to organize 'tank' roles.",
+    "Used to tell a best friend 'I've got your back.'"
+  ],
+  "tone_impact": [
+    "It adds a protective, secure, loyal, and defensive tone.",
+    "It creates a feeling of safety and reassurance."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for gamers and expressing loyalty.",
+    "In professional settings, it is the ultimate symbol for cybersecurity, data protection, and risk management."
+  ],
+  "platform_appearance": [
+    "Universally shown as a medieval shield. Apple's version is silver and blue with a cross, while Google's is a plain silver and grey shield."
+  ]
+}

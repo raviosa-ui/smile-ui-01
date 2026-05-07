@@ -1,0 +1,100 @@
+{
+  "slug": "woman",
+  "emoji": "👩",
+  "name": "Woman",
+  "category": "People & Professions",
+  "meaning": "The Woman emoji depicts the face and shoulders of an adult human female. It represents women, mothers, femininity, the female gender, women's empowerment, or serves as a generic avatar for a female user.",
+  "usage_examples": [
+    "Having a girl's night out tonight! 👩🥂",
+    "She is the absolute strongest person I know 👩💪",
+    "As a woman in tech, I am incredibly proud of this project 👩💻"
+  ],
+  "chat_examples": [
+    {
+      "context": "Gender / Identity",
+      "person_a": "Who is running the seminar today?",
+      "person_b": "It is an all-female panel of experts! 👩🎤"
+    },
+    {
+      "context": "Mothers / Family",
+      "person_a": "Are you going home for the weekend?",
+      "person_b": "Yes, treating my mom to a nice dinner 👩🍝"
+    },
+    {
+      "context": "Empowerment",
+      "person_a": "Did you see she got promoted to CEO?",
+      "person_b": "Yes! We love seeing women win 👩👑"
+    }
+  ],
+  "fun_fact": "This base emoji is an incredibly important coding tool! When combined with a zero-width joiner (ZWJ) and another object, it creates over a hundred different professions (like 👩 + 🔬 = 👩‍🔬 Woman Scientist)!",
+  "faqs": [
+    {
+      "q": "What does the 👩 Woman emoji mean?",
+      "a": "It represents an adult female, femininity, a mother figure, women's empowerment, or is used as a standard profile avatar."
+    },
+    {
+      "q": "Can you change the skin tone of the 👩 emoji?",
+      "a": "Yes! You can press and hold the emoji to select from five different skin tone modifiers to represent diversity."
+    },
+    {
+      "q": "How is 👩 used to make other emojis?",
+      "a": "In Unicode programming, combining this female face with a tool or object instantly creates a professional emoji, like a female firefighter, astronaut, or judge."
+    },
+    {
+      "q": "Is the 👩 emoji used for Mother's Day?",
+      "a": "Absolutely, it is one of the most frequently used emojis in May to represent moms, grandmas, and maternal figures."
+    },
+    {
+      "q": "What does 'girlboss' mean with the 👩 emoji?",
+      "a": "It is an internet culture term (often used semi-ironically) referring to a highly ambitious, successful, career-oriented woman."
+    },
+    {
+      "q": "How is 👩 different from 👧 or 👵?",
+      "a": "The Girl 👧 represents a female child. The Older Woman 👵 represents a senior. The Woman 👩 specifically represents an adult female in the prime of life."
+    },
+    {
+      "q": "Can it be used to represent sisterhood?",
+      "a": "Yes, women frequently use it to show solidarity, support for feminism, and strong female friendships."
+    },
+    {
+      "q": "What emojis pair well with 👩 for an empowerment post?",
+      "a": "Flexed Biceps 💪 (for strength), Crown 👑 (for queens/leaders), and Sparkles ✨ (for success)."
+    }
+  ],
+  "when_to_use": "Use this to represent a female friend or mother, to specify female demographics, to support women's empowerment, or to create female-focused combinations.",
+  "when_not_to_use": "It is a highly neutral and safe demographic emoji with no negative contexts.",
+  "unicode_name": "WOMAN",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F469",
+  "shortcodes": [
+    ":woman:"
+  ],
+  "related_emojis": [
+    "man",
+    "older-woman",
+    "crown"
+  ],
+  "detailed_meaning": [
+    "The Woman emoji 👩 displays the portrait of an adult female, traditionally featuring long hair (often brown or blonde) and a neutral or slight smile.",
+    "It is the digital icon for adult femininity. As one of the foundational demographic emojis in the entire library, it serves a massive functional purpose. It is used to quickly identify gender in storytelling, to celebrate maternal figures, to champion women's rights and accomplishments, and acts as the literal building block for every female-identifying profession emoji in existence."
+  ],
+  "real_life_usage": [
+    "Used in social media bios to denote gender identity.",
+    "Used in International Women's Day posts supporting female entrepreneurs.",
+    "Used by daughters to caption heartfelt Mother's Day appreciation posts."
+  ],
+  "tone_impact": [
+    "It adds a straightforward, literal, empowering, and identifying tone.",
+    "It clarifies the demographic subject of a message or story."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for discussing girls' nights, mothers, and friends.",
+    "In professional settings, it is a perfectly standard way to represent a female employee, executive, or demographic group."
+  ],
+  "platform_appearance": [
+    "Universally shown as a woman with long hair. Apple's version features brown hair parted in the middle, while Google's has a slight side-part."
+  ]
+}

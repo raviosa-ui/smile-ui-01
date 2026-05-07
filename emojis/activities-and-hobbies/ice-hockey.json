@@ -1,0 +1,100 @@
+{
+  "slug": "ice-hockey",
+  "emoji": "🏒",
+  "name": "Ice Hockey",
+  "category": "Activities & Hobbies",
+  "meaning": "The Ice Hockey emoji depicts a hockey stick and a black puck. It represents the sport of ice hockey, the NHL, winter sports, Canadian culture, or intense competition.",
+  "usage_examples": [
+    "Got glass seats for the game tonight! 🏒🥅",
+    "Winter Olympics are finally starting 🏒❄️",
+    "Our team is absolutely going to crush them 🏒🔥"
+  ],
+  "chat_examples": [
+    {
+      "context": "NHL / Professional Sports",
+      "person_a": "Are you watching the playoffs?",
+      "person_b": "Of course! Game 7 is on right now, it's so tense 🏒🏆"
+    },
+    {
+      "context": "Playing Sports",
+      "person_a": "Where have you been all morning?",
+      "person_b": "I was at the rink for early morning practice 🏒⛸️"
+    },
+    {
+      "context": "Canadian Pride",
+      "person_a": "What is the best part of living up north?",
+      "person_b": "Poutine, maple syrup, and endless 🏒🇨🇦"
+    }
+  ],
+  "fun_fact": "This is one of the few sports emojis that includes both the equipment (the stick) and the object of play (the puck) in a single icon!",
+  "faqs": [
+    {
+      "q": "What does the 🏒 ice hockey stick emoji mean?",
+      "a": "It represents the sport of ice hockey, winter athletics, or attending an NHL game."
+    },
+    {
+      "q": "Is the 🏒 emoji only for ice hockey or field hockey too?",
+      "a": "It specifically represents ice hockey due to the flat black puck. Field hockey has its own separate emoji 🏑 featuring a curved stick and a ball."
+    },
+    {
+      "q": "Why do Canadians use the 🏒 emoji so much?",
+      "a": "Ice hockey is the official national winter sport of Canada and a massive part of their cultural identity, making it a staple emoji for Canadian pride."
+    },
+    {
+      "q": "Does 🏒 mean fighting or aggression?",
+      "a": "Sometimes! Because hockey is famous for on-ice brawls, people playfully use it to say they are 'ready to drop the gloves' and fight."
+    },
+    {
+      "q": "When is the 🏒 emoji most popular?",
+      "a": "It sees huge spikes in usage during the Winter Olympics and the NHL Stanley Cup Playoffs (April to June)."
+    },
+    {
+      "q": "What is the black object next to the stick in the 🏒 emoji?",
+      "a": "It is a hockey puck, made of vulcanized rubber, which players shoot into the net to score."
+    },
+    {
+      "q": "Can 🏒 be used for street hockey?",
+      "a": "Yes! While the puck implies ice, it is universally used as a catch-all for street, roller, and pond hockey."
+    },
+    {
+      "q": "What emojis go well with 🏒 for a sports post?",
+      "a": "Ice Skate ⛸️ (for the rink), Trophy 🏆 (for championships), and Flag: Canada 🇨🇦 (for national teams)."
+    }
+  ],
+  "when_to_use": "Use this to invite a friend to watch the playoffs, to celebrate a goal, or to show your Canadian national pride.",
+  "when_not_to_use": "It is a standard sports emoji with no negative contexts.",
+  "unicode_name": "ICE HOCKEY STICK AND PUCK",
+  "unicode_version": "Unicode 8.0",
+  "codepoint": "U+1F3D2",
+  "shortcodes": [
+    ":ice_hockey:"
+  ],
+  "related_emojis": [
+    "flag-canada",
+    "sports-medal",
+    "snowman"
+  ],
+  "detailed_meaning": [
+    "The Ice Hockey emoji 🏒 displays an L-shaped wooden or composite ice hockey stick positioned next to a flat, cylindrical black puck.",
+    "It is the digital icon for the world's fastest team sport. Primarily used by fans of the NHL to live-tweet games or celebrate a Stanley Cup victory, it also holds a special demographic significance. Much like the baseball represents American summer, the hockey stick is heavily tied to winter culture and Canadian national identity."
+  ],
+  "real_life_usage": [
+    "Used heavily by sports journalists reporting on trade deadlines or game scores.",
+    "Used by parents organizing carpools for youth hockey practice.",
+    "Used in the bios of die-hard NHL fans next to their team's colors."
+  ],
+  "tone_impact": [
+    "It adds an athletic, aggressive, cold-weather, and competitive tone.",
+    "It instantly sets a winter sports theme."
+  ],
+  "misuse": [
+    "Using it to represent field hockey is technically incorrect, as field hockey uses a round ball instead of a flat puck."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for sports banter and fan pride.",
+    "In professional settings, it is a fun way to discuss team-building outings to a local sports arena."
+  ],
+  "platform_appearance": [
+    "Universally shown as a stick and a black puck. The stick's tape color varies, with Apple using white tape and Google using black tape."
+  ]
+}

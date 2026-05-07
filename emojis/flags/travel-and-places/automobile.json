@@ -1,0 +1,101 @@
+{
+  "slug": "automobile",
+  "emoji": "🚗",
+  "name": "Automobile",
+  "category": "Travel & Places",
+  "meaning": "The Automobile emoji depicts a classic, side-profile view of a red car. It represents driving, road trips, daily commutes, terrible traffic, getting your driver's license, or ordering a rideshare (like Uber or Lyft).",
+  "usage_examples": [
+    "I am stuck in the worst traffic right now 🚗😤",
+    "Packed all the snacks, road trip time! 🚗🗺️",
+    "Just passed my driving test! 🚗💳"
+  ],
+  "chat_examples": [
+    {
+      "context": "Rideshares / Uber",
+      "person_a": "Are you almost at the restaurant?",
+      "person_b": "My 🚗 is pulling up right now, I will be there in five minutes."
+    },
+    {
+      "context": "Road Trips",
+      "person_a": "What are you doing for spring break?",
+      "person_b": "A bunch of us are renting a 🚗 and driving down the coast!"
+    },
+    {
+      "context": "Traffic / Commuting",
+      "person_a": "Did you make it to work on time?",
+      "person_b": "Barely. The highway was a complete parking lot today 🚗🙄"
+    }
+  ],
+  "fun_fact": "Almost all tech companies decided to color this emoji red to make it pop visually against white screens, making the red car the universal standard for driving!",
+  "faqs": [
+    {
+      "q": "What does the 🚗 car emoji mean?",
+      "a": "It represents driving, road trips, traffic, commuting, or buying a new car."
+    },
+    {
+      "q": "How is 🚗 different from 🏎️ (Racing Car)?",
+      "a": "The Racing Car 🏎️ implies extreme speed, motorsports, or luxury. The Automobile 🚗 is an everyday vehicle, used for normal commutes and road trips."
+    },
+    {
+      "q": "Is the 🚗 emoji used for Uber and Lyft?",
+      "a": "Absolutely! It is the most common way to text a friend to say 'my Uber is here' or 'I just ordered a ride.'"
+    },
+    {
+      "q": "What does 'calling shotgun' mean?",
+      "a": "It is slang for claiming the front passenger seat of a car before anyone else can take it, often followed by the 🚗 emoji."
+    },
+    {
+      "q": "Does 🚗 mean someone is running late?",
+      "a": "Often, yes. Sending a car alongside a dash emoji 💨 means someone is driving as fast as they can to get to a location."
+    },
+    {
+      "q": "When was the automobile emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🚗 for a road trip post?",
+      "a": "Luggage 🧳 (for packing), Highway 🛣️ (for the drive), and Fuel Pump ⛽ (for pit stops)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes, it is the standard emoji used when telling your boss you are stuck in traffic."
+    }
+  ],
+  "when_to_use": "Use this to complain about your morning commute, to announce you finally bought a new car, or to tell your friends you just ordered a rideshare.",
+  "when_not_to_use": "It is a highly functional, safe emoji with no negative contexts.",
+  "unicode_name": "AUTOMOBILE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F697",
+  "shortcodes": [
+    ":car:",
+    ":red_car:"
+  ],
+  "related_emojis": [
+    "taxi",
+    "police-car",
+    "motorcycle"
+  ],
+  "detailed_meaning": [
+    "The Automobile emoji 🚗 displays a generic, subcompact or sedan-style car viewed from the side profile, universally colored in bright red with dark windows and wheels.",
+    "It is the digital icon for mobility. Far more than just a vehicle, it represents the daily rhythm of modern life. It is the text you send when your rideshare arrives, the frustrating symbol of being stuck in gridlock traffic on a Monday morning, and the ultimate icon of freedom for teenagers who just secured their driver's license."
+  ],
+  "real_life_usage": [
+    "Used by teenagers on Instagram holding up their newly printed driver's license.",
+    "Used in group chats to claim the front passenger seat ('Shotgun! 🚗').",
+    "Used heavily to complain about rush hour traffic on Twitter."
+  ],
+  "tone_impact": [
+    "It adds a mobile, hurried, adventurous, or (if in traffic) frustrated tone.",
+    "It establishes that the user is currently in transit."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is essential for road trips and rideshares.",
+    "In professional settings, it is a highly acceptable excuse for running late to a morning meeting."
+  ],
+  "platform_appearance": [
+    "Universally shown as a red car facing left. The exact model varies, with Apple's looking like a modern hatchback and Google's looking like a slightly older sedan."
+  ]
+}

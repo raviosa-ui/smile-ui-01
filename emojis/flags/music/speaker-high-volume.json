@@ -1,0 +1,112 @@
+{
+  "slug": "speaker-high-volume",
+  "emoji": "🔊",
+  "name": "Speaker High Volume",
+  "category": "Music & Instruments",
+
+  "meaning": "The Speaker High Volume emoji depicts a speaker cone with three sound waves coming out of it. It represents loud music, turning up the volume, making an announcement, or paying close attention to the audio in a video.",
+
+  "usage_examples": [
+    "Turn this song up right now! 🔊🎶",
+    "Make sure your sound is on for this video 🔊",
+    "They played the music way too loud at the club 🔊"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Music / Hype",
+      "person_a": "Did you see the new album dropped at midnight?",
+      "person_b": "Yes! I've got it on blast in my room right now 🔊🔥"
+    },
+    {
+      "context": "Audio Instructions",
+      "person_a": "I can't tell what they are saying in this clip.",
+      "person_b": "Turn your volume all the way up, you can hear it in the background 🔊"
+    },
+    {
+      "context": "Loudness / Noise",
+      "person_a": "How is the concert?",
+      "person_b": "Amazing, but I'm standing right next to the speakers and I'm going deaf 🔊💀"
+    }
+  ],
+
+  "fun_fact": "This is the exact icon used on almost all computer and smartphone operating systems to indicate that the device's audio is turned on and set to maximum volume.",
+
+  "faqs": [
+    {
+      "q": "What does the 🔊 Speaker High Volume emoji mean?",
+      "a": "It means loud noise, turning up the volume, listening to music, or an instruction to 'turn your sound on.'"
+    },
+    {
+      "q": "Is the 🔊 emoji used for music?",
+      "a": "Yes! It is frequently used alongside musical notes to express that a song is so good it needs to be played at maximum volume."
+    },
+    {
+      "q": "Does 🔊 mean 'Listen closely'?",
+      "a": "Absolutely. When someone posts a video with this emoji, it usually means the audio is the most important part of the post."
+    },
+    {
+      "q": "What is the difference between 🔊 and 📢?",
+      "a": "The 🔊 (Speaker) is for digital audio, music, and device volume. The 📢 (Bullhorn/Megaphone) is for public announcements, protesting, or shouting."
+    },
+    {
+      "q": "Can 🔊 represent an alarm?",
+      "a": "Yes, it is often used to signify a loud, waking noise, like a morning alarm or a siren."
+    },
+    {
+      "q": "Is 🔊 used to describe loud people?",
+      "a": "Sometimes! In slang, calling someone 'too loud 🔊' means they are being obnoxious or drawing too much attention to themselves."
+    },
+    {
+      "q": "When was the speaker emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010 as part of the core UI symbol set."
+    },
+    {
+      "q": "What emojis pair well with 🔊?",
+      "a": "Musical Notes 🎶 (for loud music), Headphones 🎧 (for deep listening), and Trumpet 🎺 (for loud announcements)."
+    }
+  ],
+
+  "when_to_use": "Use this to hype up a great song, warn someone that a video is loud, or tell someone to listen closely to an audio clip.",
+  "when_not_to_use": "Avoid using it if you want to convey a quiet, peaceful, or 'do not disturb' aesthetic.",
+
+  "unicode_name": "SPEAKER WITH THREE SOUND WAVES",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F50A",
+  "shortcodes": [":loud_sound:"],
+
+  "related_emojis": [
+    "musical-notes",
+    "headphones",
+    "trumpet"
+  ],
+
+  "detailed_meaning": [
+    "The Speaker High Volume emoji 🔊 features a black or gray speaker cone emitting three distinct sound waves. It is a universal UI (User Interface) icon translated into everyday digital conversation.",
+    "It acts as a digital megaphone for your text. By adding this emoji, you are telling the reader that the statement is loud, proud, and impossible to ignore."
+  ],
+
+  "real_life_usage": [
+    "Used in TikTok captions: 'Sound ON for this one 🔊'.",
+    "Used by DJs and producers to announce a heavy bass drop.",
+    "Used to complain about noisy neighbors or loud construction."
+  ],
+
+  "tone_impact": [
+    "It adds a loud, energetic, and commanding tone.",
+    "It demands attention and implies high energy."
+  ],
+
+  "misuse": [
+    "Using it to announce a secret or sensitive piece of gossip contradicts the 'loud broadcast' nature of the emoji."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a great hype tool for music.",
+    "In professional settings, it is useful for UX/UI discussions or instructing users to unmute a webinar."
+  ],
+
+  "platform_appearance": [
+    "Virtually identical across all platforms, matching standard system volume icons."
+  ]
+}

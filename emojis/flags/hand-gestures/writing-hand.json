@@ -1,0 +1,96 @@
+{
+  "slug": "writing-hand",
+  "emoji": "✍️",
+  "name": "Writing Hand",
+  "category": "Hand Gestures",
+  "meaning": "The Writing Hand emoji depicts a right hand holding a pen and writing on a piece of paper. It represents studying, taking notes, signing a contract, or metaphorically 'taking notes' when someone gives excellent advice.",
+  "usage_examples": [
+    "I have to study all night for my finals ✍️📚",
+    "Wow, that is great advice. I am taking notes ✍️👀",
+    "Just signed the lease for my new apartment! ✍️🏡"
+  ],
+  "chat_examples": [
+    {
+      "context": "Studying / Working",
+      "person_a": "Are you coming to the party tonight?",
+      "person_b": "I wish! I'm stuck at the library writing this essay ✍️😭"
+    },
+    {
+      "context": "Taking Notes (Slang)",
+      "person_a": "The secret to a good relationship is communication and shared snacks.",
+      "person_b": "✍️ Shared snacks. Got it."
+    },
+    {
+      "context": "Signing / Official",
+      "person_a": "Did the paperwork go through?",
+      "person_b": "Yes! Just signed the dotted line today ✍️💼"
+    }
+  ],
+  "fun_fact": "This is one of the only hand gesture emojis that explicitly features an object (the pen/pencil). Across different platforms, the pen changes colors, with Apple featuring a classic blue ballpoint pen.",
+  "faqs": [
+    {
+      "q": "What does the ✍️ Writing Hand emoji mean?",
+      "a": "It means writing an essay, taking notes, studying, or signing an official document."
+    },
+    {
+      "q": "What does 'taking notes' mean in internet slang?",
+      "a": "When someone shares a great tip, a 'life hack,' or excellent advice, users reply with ✍️ to humorously show they are writing it down so they don't forget."
+    },
+    {
+      "q": "Is the ✍️ emoji used for school?",
+      "a": "Yes, it is the ultimate symbol for homework, exams, journaling, and late-night study sessions."
+    },
+    {
+      "q": "Can ✍️ mean signing a contract?",
+      "a": "Absolutely. It is frequently used to announce major life events like buying a house, getting married (signing the certificate), or starting a new job."
+    },
+    {
+      "q": "Is the writing hand left or right-handed?",
+      "a": "On all major platforms, the emoji depicts a right hand."
+    },
+    {
+      "q": "When was the writing hand emoji added?",
+      "a": "It was approved way back in Unicode 1.1 in 1993!"
+    },
+    {
+      "q": "What emojis pair well with ✍️?",
+      "a": "Nerd Face 🤓 (for studying), Eyes 👀 (for paying close attention), and Hundred Points 💯 (for acing a test)."
+    }
+  ],
+  "when_to_use": "Use this to complain about homework, announce that you signed a major document, or flatter a friend by pretending to take notes on their advice.",
+  "when_not_to_use": "It is a highly versatile and positive emoji with no negative contexts.",
+  "unicode_name": "WRITING HAND",
+  "unicode_version": "Unicode 1.1",
+  "codepoint": "U+270D",
+  "shortcodes": [
+    ":writing_hand:"
+  ],
+  "related_emojis": [
+    "nerd-face",
+    "eyes",
+    "ok-hand"
+  ],
+  "detailed_meaning": [
+    "The Writing Hand emoji ✍️ shows a hand gripping a pen, actively writing on a surface. It is a symbol of focus, documentation, and official commitment.",
+    "In digital culture, we don't 'write' as much as we type, so this emoji has taken on a metaphorical life. It represents paying deep attention and valuing the information someone else is sharing."
+  ],
+  "real_life_usage": [
+    "Used in the captions of back-to-school Instagram posts.",
+    "Used by authors participating in 'NaNoWriMo' (National Novel Writing Month).",
+    "Used humorously when a celebrity drops a skincare routine."
+  ],
+  "tone_impact": [
+    "It adds an attentive, studious, and committed tone.",
+    "It shows that the sender is highly focused on the task or the conversation."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for slang ('taking notes').",
+    "In professional settings, it is a polite way to say 'I am taking notes on this meeting' or 'I will sign the document shortly.'"
+  ],
+  "platform_appearance": [
+    "All platforms show a right hand writing with a pen. Apple uses a blue pen, Google uses a yellow pencil, and Microsoft uses a black pen."
+  ]
+}

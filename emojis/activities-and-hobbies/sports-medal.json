@@ -1,0 +1,101 @@
+{
+  "slug": "sports-medal",
+  "emoji": "🏅",
+  "name": "Sports Medal",
+  "category": "Activities & Hobbies",
+  "meaning": "The Sports Medal emoji depicts a gold medal hanging from a ribbon. It represents winning, sports championships, athletic achievements, first place, being the best, or the sarcastic phrase 'do you want a medal?'.",
+  "usage_examples": [
+    "We finally won the championship game! 🏅🏆",
+    "Just finished running my first marathon 🏅🏃‍♀️",
+    "Wow, you did the bare minimum. Do you want a medal? 🏅🙄"
+  ],
+  "chat_examples": [
+    {
+      "context": "Athletics / Winning",
+      "person_a": "How did the gymnastics meet go?",
+      "person_b": "Incredible! I took home gold in my floor routine 🏅✨"
+    },
+    {
+      "context": "Personal Achievement",
+      "person_a": "I finally got my inbox down to zero unread emails.",
+      "person_b": "You honestly deserve a 🏅 for that."
+    },
+    {
+      "context": "Sarcasm",
+      "person_a": "I actually woke up before noon today.",
+      "person_b": "Congratulations. Here is your 🏅."
+    }
+  ],
+  "fun_fact": "This emoji was originally created to celebrate the Olympic Games! It differs from the Military Medal 🎖️ because its ribbon design is specifically styled after international athletic competitions.",
+  "faqs": [
+    {
+      "q": "Does 🏅 mean 1st place?",
+      "a": "Yes! Because it is gold, it universally represents coming in 1st place or being the absolute best at a task."
+    },
+    {
+      "q": "How is 🏅 different from 🏆?",
+      "a": "The Trophy 🏆 is awarded to a team for winning a massive tournament or championship. The Sports Medal 🏅 is an individual award, worn around the neck for personal athletic achievement."
+    },
+    {
+      "q": "What does 🏅 mean when someone says 'you deserve a medal'?",
+      "a": "It means the person did something incredibly difficult, brave, or helpful, and they deserve massive recognition for their effort."
+    },
+    {
+      "q": "Is 🏅 used for military honors?",
+      "a": "No, there is a separate Military Medal 🎖️ emoji for armed forces. The Sports Medal is strictly for athletics and general accomplishments."
+    },
+    {
+      "q": "Why do people use 🏅 to sarcastically say 'congratulations'?",
+      "a": "If someone brags about doing something incredibly basic (like doing their own laundry), handing them a virtual 🏅 is a sarcastic way to say 'Wow, do you want a medal for acting like a normal adult?'"
+    },
+    {
+      "q": "Can 🏅 be used for non-sports achievements?",
+      "a": "Absolutely! People use it to celebrate graduating, hitting a sales goal, or finishing a tough project."
+    },
+    {
+      "q": "What does 🏅 mean in e-sports?",
+      "a": "In competitive gaming, it is used to signify reaching the 'Gold Tier' in ranked matchmaking, or winning a tournament."
+    },
+    {
+      "q": "What emojis pair well with 🏅 for a workout milestone?",
+      "a": "Flexed Biceps 💪 (for strength), Baseball ⚾ (for team sports), and First Place Medal 🥇 (to double up on the victory)."
+    }
+  ],
+  "when_to_use": "Use this to proudly announce you won a sports competition, to celebrate hitting a tough personal goal, or to sarcastically mock a friend for bragging.",
+  "when_not_to_use": "Avoid using it sarcastically if someone is genuinely proud of a small accomplishment, as it will come across as very mean-spirited.",
+  "unicode_name": "SPORTS MEDAL",
+  "unicode_version": "Unicode 7.0",
+  "codepoint": "U+1F3C5",
+  "shortcodes": [
+    ":sports_medal:",
+    ":medal:"
+  ],
+  "related_emojis": [
+    "baseball",
+    "trophy",
+    "first-place-medal"
+  ],
+  "detailed_meaning": [
+    "The Sports Medal emoji 🏅 displays a circular gold medal attached to a multi-colored ribbon (often red, white, and blue), designed to be worn around the neck.",
+    "It is the digital icon for individual victory. Rooted in Olympic tradition, it is the ultimate symbol for crossing the finish line. While athletes use it to document literal wins, the internet uses it to celebrate the 'Olympics of everyday life'—awarding it to friends for surviving a terrible workday or sarcastically handing it to someone who wants praise for doing the bare minimum."
+  ],
+  "real_life_usage": [
+    "Used to caption sweaty, post-marathon finish line photos.",
+    "Used in corporate Slack channels to praise the top salesperson of the month.",
+    "Used in highly sarcastic tweets mocking people for bragging."
+  ],
+  "tone_impact": [
+    "It adds a victorious, proud, athletic, or deeply sarcastic tone.",
+    "It acts as a digital award for an achievement."
+  ],
+  "misuse": [
+    "None, its sarcastic use is widely understood."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for athletic posts and sarcastic banter.",
+    "In professional settings, it is a fantastic way to recognize an employee's hard work and excellence."
+  ],
+  "platform_appearance": [
+    "Universally shown as a gold medal on a ribbon. Apple and Google use a starry design on the gold face, while Microsoft uses a cup engraving."
+  ]
+}

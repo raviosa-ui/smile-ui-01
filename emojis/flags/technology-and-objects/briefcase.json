@@ -1,0 +1,100 @@
+{
+  "slug": "briefcase",
+  "emoji": "💼",
+  "name": "Briefcase",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Briefcase emoji depicts a classic, rectangular leather bag with a handle. It represents work, corporate jobs, business trips, professional life, interviews, or the slang phrase 'getting down to business.'",
+  "usage_examples": [
+    "First day at the new corporate job today! 💼🏢",
+    "Alright everyone, let's get down to business 💼🤝",
+    "Packing my bags for the conference in Chicago 💼✈️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Work / Corporate Life",
+      "person_a": "How is the new job treating you?",
+      "person_b": "It is exhausting but I love it! Full corporate life now 💼☕"
+    },
+    {
+      "context": "Interviews",
+      "person_a": "Wish me luck, heading into the interview!",
+      "person_b": "You are going to do amazing! Get that job 💼💪"
+    },
+    {
+      "context": "Business Travel",
+      "person_a": "Are you going to the marketing summit?",
+      "person_b": "Yes, I fly out on Tuesday morning 💼🛫"
+    }
+  ],
+  "fun_fact": "Even though most modern workers carry backpacks or laptop bags, the classic leather briefcase remains the universal, globally recognized symbol for 'business' across all software and operating systems!",
+  "faqs": [
+    {
+      "q": "What does the 💼 Briefcase emoji mean?",
+      "a": "It means work, office jobs, professionalism, business meetings, or corporate travel."
+    },
+    {
+      "q": "What does 💼 mean in slang?",
+      "a": "Saying 'securing the bag' or 'handling business' is a slang way to say you are focusing on making money and succeeding at work."
+    },
+    {
+      "q": "Is the 💼 emoji used for interviews?",
+      "a": "Yes! It is the perfect emoji to use when wishing someone good luck on a job interview."
+    },
+    {
+      "q": "Does it mean someone is the boss?",
+      "a": "It can. It is often used alongside the Man/Woman in Suit emojis to represent management or executives."
+    },
+    {
+      "q": "Is it used for travel?",
+      "a": "Yes, paired with an airplane, it is the standard way to announce a business trip."
+    },
+    {
+      "q": "When was the briefcase emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 💼?",
+      "a": "Necktie 👔 (for corporate attire), Handshake 🤝 (for making deals), and Airplane ✈️ (for business travel)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Absolutely, it is the most appropriate, work-focused emoji available."
+    }
+  ],
+  "when_to_use": "Use this to announce you got a new job, to tell your friends you are busy working, or to playfully say you are 'getting down to business.'",
+  "when_not_to_use": "It is a highly safe, professional emoji with no negative contexts.",
+  "unicode_name": "BRIEFCASE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F4BC",
+  "shortcodes": [
+    ":briefcase:"
+  ],
+  "related_emojis": [
+    "necktie",
+    "money-bag",
+    "handshake"
+  ],
+  "detailed_meaning": [
+    "The Briefcase emoji 💼 displays a traditional, hard-sided leather briefcase, usually in brown or black, featuring a sturdy top handle and metal clasps.",
+    "It is the digital icon for professionalism. In an era where work-from-home and casual office attire are the norm, the briefcase stands as a nostalgic but powerful symbol of the corporate world, deal-making, and taking your career seriously."
+  ],
+  "real_life_usage": [
+    "Used in LinkedIn headlines to separate professional achievements.",
+    "Used to celebrate getting a promotion or signing an employment contract.",
+    "Used in group chats to explain why you can't hang out ('Sorry, stuck at work 💼')."
+  ],
+  "tone_impact": [
+    "It adds a professional, busy, serious, and ambitious tone.",
+    "It instantly frames the conversation around career and money."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is used to brag about a new job or complain about a long shift.",
+    "In professional settings, it is the universal symbol for commerce, meetings, and business deals."
+  ],
+  "platform_appearance": [
+    "Universally shown as a leather business case. Apple uses a rich brown leather, while Google uses a slightly darker, chocolate-brown shade."
+  ]
+}

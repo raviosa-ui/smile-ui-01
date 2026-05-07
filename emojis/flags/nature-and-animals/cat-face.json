@@ -1,0 +1,100 @@
+{
+  "slug": "cat-face",
+  "emoji": "🐱",
+  "name": "Cat Face",
+  "category": "Nature & Animals",
+  "meaning": "The Cat Face emoji depicts a friendly, cartoonish face of a cat looking straight ahead. It represents pets, felines, cuteness, independence, and the massive internet culture surrounding cat memes.",
+  "usage_examples": [
+    "Just adopted a new kitten today! 🐱🐾",
+    "I am definitely a cat person 🐱❤️",
+    "Staying in to cuddle with my furry friend 🐱🛋️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Pets / Animals",
+      "person_a": "What kind of pets do you have?",
+      "person_b": "I have two rescue 🐱 and a dog!"
+    },
+    {
+      "context": "Cuteness / Flirting",
+      "person_a": "You looked really nice today.",
+      "person_b": "Aww, thank you so much! 🐱✨"
+    },
+    {
+      "context": "Independence / Sass",
+      "person_a": "Are you going to the crowded party tonight?",
+      "person_b": "Nope, I'm staying home where it's quiet. Typical 🐱 behavior."
+    }
+  ],
+  "fun_fact": "Cats essentially built the modern internet! Before emojis even existed, early web users communicated using ASCII cat faces like :3, and today, the 🐱 is one of the most widely used animal emojis globally.",
+  "faqs": [
+    {
+      "q": "What does the 🐱 Cat Face emoji mean?",
+      "a": "It means cats, pets, cuteness, or having an independent, slightly sassy personality."
+    },
+    {
+      "q": "How is 🐱 different from 🐈?",
+      "a": "The Cat Face 🐱 is cartoonish and cute, mostly used to express emotion or say 'kitty.' The Full Cat 🐈 shows the entire animal and is used more literally for the species itself."
+    },
+    {
+      "q": "What does the 🐱 emoji mean in slang?",
+      "a": "Sometimes people use it to describe someone who is independent, aloof, or playfully sassy—mirroring a cat's real-life personality!"
+    },
+    {
+      "q": "Are there other cat emojis?",
+      "a": "Yes! Unicode actually created an entire subset of emotion-based cat faces, like the Smiling Cat Face with Heart-Eyes 😻 and the Crying Cat Face 😿."
+    },
+    {
+      "q": "Is the 🐱 emoji used for Halloween?",
+      "a": "Yes, especially the Black Cat 🐈‍⬛ variant, but the standard 🐱 is often paired with the Jack-O-Lantern 🎃 for spooky aesthetics."
+    },
+    {
+      "q": "When was the cat face emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🐱?",
+      "a": "Dog Face 🐶 (when talking about pets), Sparkles ✨ (for cuteness), and Fish 🐟 (for cat treats)."
+    },
+    {
+      "q": "Does Apple's emoji look different?",
+      "a": "Apple's version features a yellow-orange tabby cat, while Google's version is a solid yellow cat."
+    }
+  ],
+  "when_to_use": "Use this to talk about your pets, react to a cute animal video, or playfully describe yourself as a homebody who likes their independence.",
+  "when_not_to_use": "It is a highly safe, universally loved emoji with no negative contexts.",
+  "unicode_name": "CAT FACE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F431",
+  "shortcodes": [
+    ":cat:"
+  ],
+  "related_emojis": [
+    "dog-face",
+    "red-heart",
+    "sparkles"
+  ],
+  "detailed_meaning": [
+    "The Cat Face emoji 🐱 displays the cartoon head of a friendly feline, complete with pointed ears, whiskers, and a sweet, simplistic smile.",
+    "It is the digital icon for one of the world's most popular companions. Whether you are proudly declaring yourself a 'Cat Mom' or simply reacting to the endless stream of viral cat videos online, this emoji injects a sense of playful, cozy, and independent energy into any message."
+  ],
+  "real_life_usage": [
+    "Used in social media bios by devoted pet owners.",
+    "Used to caption photos of a pet sleeping in a sunbeam.",
+    "Used to soften a text message and make it look friendly."
+  ],
+  "tone_impact": [
+    "It adds a sweet, playful, and cozy tone.",
+    "It makes digital conversations feel warmer and more affectionate."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a daily requirement for pet owners and meme lovers.",
+    "In professional settings, it is wonderfully appropriate for 'Pet of the Week' Slack channels or casual team bonding."
+  ],
+  "platform_appearance": [
+    "Universally shown as a friendly cat face. Apple features an orange tabby, while Google and Microsoft use solid yellow felines."
+  ]
+}

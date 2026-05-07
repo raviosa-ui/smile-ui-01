@@ -1,0 +1,100 @@
+{
+  "slug": "compass",
+  "emoji": "🧭",
+  "name": "Compass",
+  "category": "Travel & Places",
+  "meaning": "The Compass emoji depicts a classic magnetic navigation compass. It represents exploration, travel, hiking, finding your way, orientation, or the metaphorical concept of a 'moral compass'.",
+  "usage_examples": [
+    "Ready to explore the wilderness this weekend 🧭🌲",
+    "I honestly have no idea what direction my life is going right now 🧭😵‍💫",
+    "Always trust your moral compass to do the right thing 🧭❤️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Exploration / Hiking",
+      "person_a": "Are we ready for the camping trip?",
+      "person_b": "Got the tent, the snacks, and the map. Let's go! 🧭🗺️"
+    },
+    {
+      "context": "Feeling Lost",
+      "person_a": "How is the new job going?",
+      "person_b": "I'm so confused. I feel like I'm wandering around without a 🧭."
+    },
+    {
+      "context": "Guidance / Mentorship",
+      "person_a": "Thank you so much for the advice today.",
+      "person_b": "Anytime! I'm always happy to help point you in the right direction 🧭"
+    }
+  ],
+  "fun_fact": "Before GPS on smartphones existed, explorers relied entirely on the Earth's magnetic fields! The red needle on a traditional compass always points toward Magnetic North.",
+  "faqs": [
+    {
+      "q": "What does the 🧭 compass emoji mean?",
+      "a": "It means travel, navigation, finding your way, hiking, or seeking guidance."
+    },
+    {
+      "q": "What does a 'moral compass' mean?",
+      "a": "It is a metaphor for a person's inner sense of right and wrong. Using the 🧭 emoji in this context means trusting your ethics."
+    },
+    {
+      "q": "How is 🧭 different from the Map 🗺️?",
+      "a": "The Map 🗺️ is about the destination and planning. The Compass 🧭 is about the journey, intuition, and finding the right path."
+    },
+    {
+      "q": "Do digital nomads use the 🧭 emoji?",
+      "a": "Yes! Travelers who work remotely around the world use it heavily in their bios to show they are constantly exploring new places."
+    },
+    {
+      "q": "Can 🧭 mean someone is a good leader?",
+      "a": "Absolutely. Calling a manager or mentor your 'compass' is a massive compliment, meaning they guide the team to success."
+    },
+    {
+      "q": "When was the compass emoji added?",
+      "a": "It was approved relatively recently in Unicode 11.0 in 2018."
+    },
+    {
+      "q": "Does 🧭 mean going off the grid?",
+      "a": "Yes, it is heavily associated with 'survivalist' or deep-woods camping aesthetics, escaping technology and relying on nature."
+    },
+    {
+      "q": "What emojis pair well with 🧭?",
+      "a": "Evergreen Tree 🌲 (for the wilderness), World Map 🗺️ (for charting a course), and Backpack 🎒 (for hiking)."
+    }
+  ],
+  "when_to_use": "Use this to document a backcountry hiking trip, to thank a mentor for guiding you, or to express feeling lost and needing direction in life.",
+  "when_not_to_use": "It is a highly inspiring, safe emoji with no negative contexts.",
+  "unicode_name": "COMPASS",
+  "unicode_version": "Unicode 11.0",
+  "codepoint": "U+1F9ED",
+  "shortcodes": [
+    ":compass:"
+  ],
+  "related_emojis": [
+    "world-map",
+    "evergreen-tree",
+    "backpack"
+  ],
+  "detailed_meaning": [
+    "The Compass emoji 🧭 displays a circular navigation instrument encased in a metallic silver or gold rim, featuring a starburst dial and a prominent red-and-white magnetic needle.",
+    "Acting as a universal metaphor for guidance, this emoji transcends its literal function as a hiking tool. It captures the deeply human desire for direction. Whether an entrepreneur is navigating the confusing early days of a startup, a traveler is physically charting a course through a foreign city, or a friend is seeking ethical advice, the compass represents the comforting reassurance of finally finding 'true north.'"
+  ],
+  "real_life_usage": [
+    "Used in the bios of wilderness guides and survivalist content creators.",
+    "Used by motivational speakers discussing leadership and vision.",
+    "Used metaphorically when writing journaling posts about feeling 'lost in life.'"
+  ],
+  "tone_impact": [
+    "It adds an adventurous, philosophical, guiding, and focused tone.",
+    "It establishes a sense of purpose and moving forward."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is perfect for camping trips and expressing life confusion.",
+    "In professional settings, it is a highly praised metaphor for leadership, strategy, and corporate vision."
+  ],
+  "platform_appearance": [
+    "Universally shown as an analog magnetic compass. Apple's version looks like an antique brass pocket compass, while Google's looks modern and silver."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "family",
+  "emoji": "👪",
+  "name": "Family",
+  "category": "People & Professions",
+  "meaning": "The Family emoji depicts a standard family unit, typically shown as a mother, father, and a male child. It represents family bonding, parents, domestic life, family reunions, or taking time off to be with loved ones.",
+  "usage_examples": [
+    "So excited for the big reunion this weekend 👪🎉",
+    "Nothing is more important than family 👪❤️",
+    "Taking the kids out to dinner tonight 👪🍕"
+  ],
+  "chat_examples": [
+    {
+      "context": "Family Events",
+      "person_a": "What are you doing for the holidays?",
+      "person_b": "Just staying home and spending some quality time with the 👪!"
+    },
+    {
+      "context": "Parenting",
+      "person_a": "How is the new house treating you?",
+      "person_b": "It's great! Plenty of room for the whole 👪 to run around."
+    },
+    {
+      "context": "Time Off",
+      "person_a": "Are you logging on tomorrow?",
+      "person_b": "Nope, taking a PTO day for some 👪 time."
+    }
+  ],
+  "fun_fact": "Because there are so many variations of modern families, Unicode introduced special code combinations (ZWJs) that allow users to generate almost any family structure, including single parents and same-sex couples!",
+  "faqs": [
+    {
+      "q": "What does the 👪 Family emoji mean?",
+      "a": "It represents a family unit, parenting, domestic life, and spending time with relatives."
+    },
+    {
+      "q": "Does 👪 only represent a mom, dad, and son?",
+      "a": "While that is the default image, it is widely used as a generic catch-all symbol to mean 'family' in general, regardless of the sender's actual family structure."
+    },
+    {
+      "q": "Are there other family emojis?",
+      "a": "Yes! You can find dozens of variations, including families with two moms, two dads, single parents, and families with multiple children."
+    },
+    {
+      "q": "Can you change the skin tone of the 👪 emoji?",
+      "a": "On some platforms, yes, though many default to yellow because combining multiple different skin tones into one emoji is technically complex."
+    },
+    {
+      "q": "Is it used for family reunions?",
+      "a": "Absolutely, it is the standard emoji for discussing large family gatherings and holidays."
+    },
+    {
+      "q": "When was the family emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 👪?",
+      "a": "House 🏠 (for domestic life), Red Heart ❤️ (for love), and Family: Man, Boy 👨‍👦 (for specific family bonds)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes, it is highly professional and frequently used to announce family leave or vacations."
+    }
+  ],
+  "when_to_use": "Use this to express gratitude for your loved ones, to plan a family dinner, or to announce that you are taking time off work to be with your kids.",
+  "when_not_to_use": "It is a universally safe, wholesome emoji with no negative contexts.",
+  "unicode_name": "FAMILY",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F46A",
+  "shortcodes": [
+    ":family:"
+  ],
+  "related_emojis": [
+    "family-man-boy",
+    "house",
+    "red-heart"
+  ],
+  "detailed_meaning": [
+    "The Family emoji 👪 displays the faces and shoulders of an adult man, an adult woman, and a male child, standing closely together.",
+    "It is the digital icon for domestic unity. Regardless of how the specific avatars are drawn, this emoji serves as the universal shorthand for the concept of 'kinship.' It is used globally to prioritize domestic life over work and to celebrate the bonds of parenthood."
+  ],
+  "real_life_usage": [
+    "Used in social media bios to denote that someone is a proud parent.",
+    "Used in out-of-office autoreplies ('On vacation spending time with the 👪').",
+    "Used to caption matching holiday pajama photos."
+  ],
+  "tone_impact": [
+    "It adds a wholesome, loving, domestic, and priority-driven tone.",
+    "It grounds a conversation in personal and family values."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a daily essential for parents and relatives.",
+    "In professional settings, it is the standard way to reference maternity/paternity leave or PTO."
+  ],
+  "platform_appearance": [
+    "Universally shown as a man, woman, and boy. Platforms vary the positioning, with Apple placing the child in the front center."
+  ]
+}

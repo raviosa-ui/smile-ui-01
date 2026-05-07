@@ -1,0 +1,100 @@
+{
+  "slug": "hamburger",
+  "emoji": "🍔",
+  "name": "Hamburger",
+  "category": "Food & Drink",
+  "meaning": "The Hamburger emoji depicts a classic cheeseburger with a beef patty, cheese, lettuce, and tomato between two sesame seed buns. It represents fast food, summer barbecues, cheat meals, American cuisine, and extreme hunger.",
+  "usage_examples": [
+    "I am so hungry I could eat a horse right now 🍔🤤",
+    "Firing up the grill for dinner! 🍔🔥",
+    "Let's grab fast food on the way back 🍔🍟"
+  ],
+  "chat_examples": [
+    {
+      "context": "Cravings",
+      "person_a": "What are you in the mood to eat?",
+      "person_b": "Honestly, just a massive 🍔 and some fries."
+    },
+    {
+      "context": "Barbecue / Cookout",
+      "person_a": "What time is the party on Saturday?",
+      "person_b": "Come over around 4! We will have 🍔 and hot dogs ready."
+    },
+    {
+      "context": "Cheat Day",
+      "person_a": "Did you hit the gym today?",
+      "person_b": "Yes, which means I earned this 🍔 tonight! 💪"
+    }
+  ],
+  "fun_fact": "In 2017, Google had to release an urgent update to this emoji because they accidentally placed the cheese UNDER the burger patty instead of on top. The internet was outraged, and Google's CEO jokingly promised to drop everything to fix the 'burger crisis'!",
+  "faqs": [
+    {
+      "q": "What does the 🍔 Hamburger emoji mean?",
+      "a": "It means fast food, summer cookouts, 'cheat days', or having a massive appetite."
+    },
+    {
+      "q": "Is it a hamburger or a cheeseburger?",
+      "a": "While the official Unicode name is 'Hamburger,' almost every major platform designs it with a visible slice of yellow cheese, making it a cheeseburger!"
+    },
+    {
+      "q": "Is the 🍔 emoji used to represent America?",
+      "a": "Yes! Because the burger is deeply tied to American culture and fast-food globalization, people often use it alongside the US Flag 🇺🇸 to represent 'Americana.'"
+    },
+    {
+      "q": "What is the 'Google Burger Emoji Controversy'?",
+      "a": "In 2017, internet users noticed Google's emoji put the cheese underneath the meat patty. People were so passionately upset about the incorrect 'stacking order' that Google officially redesigned it."
+    },
+    {
+      "q": "When was the hamburger emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🍔?",
+      "a": "French Fries 🍟 (for a combo meal), Fire 🔥 (for grilling), and Drooling Face 🤤 (for cravings)."
+    },
+    {
+      "q": "Can it be used for vegetarians?",
+      "a": "While it specifically shows meat, people often use it generically for 'burgers' of any kind, including veggie burgers."
+    },
+    {
+      "q": "Is the 🍔 emoji safe for work?",
+      "a": "Yes, it is completely safe and widely used to coordinate office lunches."
+    }
+  ],
+  "when_to_use": "Use this when you are organizing a weekend BBQ, suggesting a casual lunch spot, or expressing a massive junk-food craving.",
+  "when_not_to_use": "It is a highly safe, universally loved food emoji with no negative contexts.",
+  "unicode_name": "HAMBURGER",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F354",
+  "shortcodes": [
+    ":hamburger:"
+  ],
+  "related_emojis": [
+    "french-fries",
+    "hot-dog",
+    "pizza"
+  ],
+  "detailed_meaning": [
+    "The Hamburger emoji 🍔 features a towering burger nestled between two sesame seed buns. The standard stacking order (top to bottom) is usually bun, lettuce, tomato, cheese, meat patty, bun.",
+    "It is the digital king of comfort food. It represents casual dining, the nostalgic smell of a backyard grill, and the universal satisfaction of giving in to a fast-food craving."
+  ],
+  "real_life_usage": [
+    "Used in group chats to quickly vote on what type of restaurant to visit.",
+    "Used by fitness influencers documenting their weekend 'cheat meals.'",
+    "Used in summer invitations for Fourth of July or Memorial Day cookouts."
+  ],
+  "tone_impact": [
+    "It adds a hungry, casual, and highly social tone.",
+    "It lowers the formality of plans, indicating a relaxed, messy, and fun environment."
+  ],
+  "misuse": [
+    "None, except perhaps arguing over the correct stacking order of the ingredients!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for organizing meals with friends.",
+    "In professional settings, it is a friendly, casual way to suggest an informal team lunch."
+  ],
+  "platform_appearance": [
+    "All major platforms show a cheeseburger with sesame seeds. Google previously placed the cheese on the bottom, but fixed it to rest on top of the patty in 2017."
+  ]
+}

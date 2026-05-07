@@ -1,0 +1,112 @@
+{
+  "slug": "musical-note",
+  "emoji": "🎵",
+  "name": "Musical Note",
+  "category": "Music & Instruments",
+
+  "meaning": "The Musical Note emoji depicts a single eighth note (quaver). It represents a singular beat, a musical tone, listening to a track, or a sound notification (like a 'ding').",
+
+  "usage_examples": [
+    "Turn up the volume! 🎵🔊",
+    "Did you hear that notification? 🎵📱",
+    "Just one more song 🎵"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Listening to a track",
+      "person_a": "What are you doing?",
+      "person_b": "Just listening to the new album 🎵🎧"
+    },
+    {
+      "context": "Tone / Sound Effect",
+      "person_a": "Is your phone on silent?",
+      "person_b": "No, I have the ringer on 🎵"
+    },
+    {
+      "context": "Beat / Rhythm",
+      "person_a": "This beat is so catchy.",
+      "person_b": "I know, it's been stuck in my head all day 🎵"
+    }
+  ],
+
+  "fun_fact": "Because Apple's iconic iTunes logo (and later Apple Music) featured a double eighth note, the single musical note emoji became a popular shorthand for downloading or streaming digital music.",
+
+  "faqs": [
+    {
+      "q": "What does the 🎵 Musical Note emoji mean?",
+      "a": "It means a single sound, a beat, listening to a song, or a phone notification tone."
+    },
+    {
+      "q": "What is the difference between 🎵 and 🎶?",
+      "a": "The 🎵 (Single Note) is for a specific beat, tone, or track. The 🎶 (Multiple Notes) is for a continuous melody, singing, or quoting lyrics."
+    },
+    {
+      "q": "Is the 🎵 emoji used for ringtones?",
+      "a": "Yes! Because it signifies a single tone, it is often used to refer to a phone's ringer, alarm, or notification sound."
+    },
+    {
+      "q": "Can 🎵 represent the Apple Music app?",
+      "a": "Yes, many users associate it with Apple Music or iTunes due to the visual similarity to their app icons."
+    },
+    {
+      "q": "Does 🎵 mean you are singing?",
+      "a": "Sometimes, but the Multiple Notes 🎶 or the Microphone 🎤 are much better choices for expressing the act of singing."
+    },
+    {
+      "q": "What is an eighth note?",
+      "a": "In music theory, the symbol shown in the emoji (a note with one flag) is called an eighth note or a quaver, representing a short beat."
+    },
+    {
+      "q": "When was the single musical note added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🎵?",
+      "a": "Speaker High Volume 🔊 (for playing music loud), Mobile Phone 📱 (for ringtones), and Headphones 🎧."
+    }
+  ],
+
+  "when_to_use": "Use this to signify turning on a song, referencing a notification sound, or setting a musical 'vibe' for your message.",
+  "when_not_to_use": "Avoid using it when you want to quote song lyrics, as the 🎶 (Multiple Notes) is the universally accepted format for lyrics.",
+
+  "unicode_name": "MUSICAL NOTE",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F3B5",
+  "shortcodes": [":musical_note:"],
+
+  "related_emojis": [
+    "musical-notes",
+    "headphones",
+    "speaker-high-volume"
+  ],
+
+  "detailed_meaning": [
+    "The Musical Note emoji 🎵 features a single eighth note. While it physically represents a fraction of a beat in sheet music, digitally it represents the concept of a singular audio track or sound.",
+    "It is a minimal, clean way to inject a musical element into a sentence without overwhelming the text with the 'singing' vibes of multiple notes."
+  ],
+
+  "real_life_usage": [
+    "Used in UI designs to indicate where a user can toggle sound on or off.",
+    "Used to casually mention a good song on a playlist.",
+    "Used to represent an alarm clock sound or a phone ringing."
+  ],
+
+  "tone_impact": [
+    "It adds a simple, rhythmic, and auditory tone.",
+    "It cues the reader to think about sound."
+  ],
+
+  "misuse": [
+    "Using it to bracket lyrics (🎵 like this 🎵) is less common and looks slightly weirder than the standard (🎶 like this 🎶)."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a great, simple emoji for music lovers.",
+    "In professional settings, it is often used in UX/UI design contexts or when discussing audio files."
+  ],
+
+  "platform_appearance": [
+    "Apple and Google show it in black, but Microsoft and Samsung often color it blue or purple."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "family-man-boy",
+  "emoji": "👨‍👦",
+  "name": "Family: Man, Boy",
+  "category": "People & Professions",
+  "meaning": "The Family: Man, Boy emoji depicts a male adult standing next to a male child. It represents a father and son, single fathers, paternal bonds, family outings, and parenting.",
+  "usage_examples": [
+    "Spending the whole weekend with my little guy 👨‍👦⚾",
+    "Happy Father's Day! 👨‍👦💙",
+    "So proud of the young man he is becoming 👨‍👦🎓"
+  ],
+  "chat_examples": [
+    {
+      "context": "Parenting / Bonding",
+      "person_a": "What are you and your son doing today?",
+      "person_b": "Just hanging out at the house and playing video games 👨‍👦🎮"
+    },
+    {
+      "context": "Father's Day",
+      "person_a": "Did you get your dad a gift yet?",
+      "person_b": "Yes! Taking him out to his favorite restaurant tonight 👨‍👦🍽️"
+    },
+    {
+      "context": "Pride / Growth",
+      "person_a": "I can't believe how tall your son has gotten!",
+      "person_b": "I know, he is almost as tall as me now! 👨‍👦📏"
+    }
+  ],
+  "fun_fact": "This emoji is created using a 'Zero Width Joiner' (ZWJ)—a hidden piece of code that glues the Man 👨 emoji and the Boy 👦 emoji together into a single family portrait!",
+  "faqs": [
+    {
+      "q": "What does the 👨‍👦 Family: Man, Boy emoji mean?",
+      "a": "It represents a father and his son, celebrating paternal love, single fatherhood, or family bonding."
+    },
+    {
+      "q": "Is the 👨‍👦 emoji used for Father's Day?",
+      "a": "Yes! It is one of the most popular emojis used in June to celebrate dads, grandpas, and father figures."
+    },
+    {
+      "q": "Does it only mean father and son?",
+      "a": "Not necessarily! While that is the most common use, it can also represent a big brother and little brother, or an uncle and his nephew."
+    },
+    {
+      "q": "Can you change the skin tone of this emoji?",
+      "a": "Yes! On most modern platforms, you can select specific skin tones for both the adult and the child."
+    },
+    {
+      "q": "How is it different from the standard Family 👪 emoji?",
+      "a": "The standard Family emoji shows a mother, father, and child. This specific emoji highlights a two-person, male-centric family dynamic."
+    },
+    {
+      "q": "When was this family emoji added?",
+      "a": "It was approved in Unicode 4.0 in 2003 (as part of the larger family combinations update)."
+    },
+    {
+      "q": "What emojis pair well with 👨‍👦?",
+      "a": "House 🏠 (for family home), Blue Heart 💙 (for love), and Soccer Ball ⚽ (for playing sports together)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Absolutely, it is a wonderful emoji to use when discussing family time or taking parental leave."
+    }
+  ],
+  "when_to_use": "Use this to celebrate Father's Day, to share a story about your son, or to proudly show off a family portrait on social media.",
+  "when_not_to_use": "It is a universally positive, wholesome emoji with no negative contexts.",
+  "unicode_name": "FAMILY: MAN, BOY",
+  "unicode_version": "Unicode 4.0",
+  "codepoint": "U+1F468 U+200D U+1F466",
+  "shortcodes": [
+    ":family_man_boy:"
+  ],
+  "related_emojis": [
+    "house",
+    "family",
+    "man"
+  ],
+  "detailed_meaning": [
+    "The Family: Man, Boy emoji 👨‍👦 displays the head and shoulders of a grown man alongside a younger boy, smiling together as a unit.",
+    "It is the digital icon for paternal connection. It was created to ensure digital representation for all types of family structures, specifically honoring single fathers, male guardians, and the special, enduring bond between a father and his son."
+  ],
+  "real_life_usage": [
+    "Used in heartfelt Instagram captions honoring a parent on Father's Day.",
+    "Used by proud dads documenting their son's sports games or graduations.",
+    "Used in group chats when excusing oneself for 'dad duty.'"
+  ],
+  "tone_impact": [
+    "It adds a loving, proud, family-oriented, and wholesome tone.",
+    "It emphasizes familial loyalty and connection."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for family photo dumps and parenting stories.",
+    "In professional settings, it is a respectful way to announce time off for childcare or family events."
+  ],
+  "platform_appearance": [
+    "Universally shown as a man and a boy. Google and Apple align them closely together to emphasize closeness, while Microsoft places them in a slightly wider portrait style."
+  ]
+}

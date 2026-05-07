@@ -1,0 +1,108 @@
+{
+  "slug": "doughnut",
+  "emoji": "🍩",
+  "name": "Doughnut",
+  "category": "Food & Drink",
+
+  "meaning": "The Doughnut (or Donut) emoji depicts a classic ring-shaped pastry covered in chocolate or pink icing and colorful sprinkles. It represents sweet treats, sugar cravings, bakeries, morning office meetings, and Homer Simpson.",
+
+  "usage_examples": [
+    "Brought treats for the office today! 🍩☕",
+    "My sweet tooth is out of control right now 🍩",
+    "Time for a coffee break 🍩"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Treats / Breakfast",
+      "person_a": "I'm stopping by the bakery on my way to your house.",
+      "person_b": "Please grab me a glazed donut! 🍩"
+    },
+    {
+      "context": "Office Culture",
+      "person_a": "Why is everyone in the breakroom?",
+      "person_b": "The boss brought in two dozen donuts 🍩🙌"
+    },
+    {
+      "context": "Cravings",
+      "person_a": "I am trying so hard to eat healthy today.",
+      "person_b": "Stay strong! Don't let the sugar tempt you 🍩🚫"
+    }
+  ],
+
+  "fun_fact": "This emoji has a massive cult following in the tech world! The 'Blender Donut' is a famous beginner tutorial for 3D modeling software, meaning millions of digital artists associate this emoji with learning to code and design.",
+
+  "faqs": [
+    {
+      "q": "What does the 🍩 Doughnut emoji mean?",
+      "a": "It means sweets, desserts, breakfast pastries, bakeries, or treating yourself to a cheat meal."
+    },
+    {
+      "q": "Why is the 🍩 emoji usually pink?",
+      "a": "The pink frosting with sprinkles is heavily inspired by 'The Simpsons' (Homer Simpson's favorite food), making it the most iconic and recognizable pop-culture donut."
+    },
+    {
+      "q": "Is the 🍩 emoji used in 3D art?",
+      "a": "Yes! The 'Blender Guru Donut Tutorial' is a rite of passage for 3D digital artists, making this emoji a badge of honor for beginners learning the software."
+    },
+    {
+      "q": "Does 🍩 mean police?",
+      "a": "It can be used humorously to reference the classic trope of police officers loving coffee and donuts, though this is mostly seen in movies and TV."
+    },
+    {
+      "q": "Is it spelled donut or doughnut?",
+      "a": "Both are correct! 'Doughnut' is the traditional spelling, while 'donut' is the simplified American spelling. The emoji covers both."
+    },
+    {
+      "q": "When was the doughnut emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🍩?",
+      "a": "Cupcake 🧁 (for baked goods), Birthday Cake 🎂 (for sugar rushes), and Sparkles ✨."
+    }
+  ],
+
+  "when_to_use": "Use this to announce you brought breakfast for the team, to talk about your sugar cravings, or to celebrate finishing a 3D modeling tutorial.",
+  "when_not_to_use": "It is a universally safe and happy emoji with no negative connotations.",
+
+  "unicode_name": "DOUGHNUT",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F369",
+  "shortcodes": [":doughnut:"],
+
+  "related_emojis": [
+    "cupcake",
+    "birthday-cake",
+    "sparkles"
+  ],
+
+  "detailed_meaning": [
+    "The Doughnut emoji 🍩 shows a fluffy, fried dough ring topped with sweet frosting and colorful sprinkles.",
+    "It is a symbol of indulgence and casual sharing. Unlike a fancy cake, a box of donuts implies a relaxed, everyday treat meant to be shared with coworkers or friends over a cup of coffee."
+  ],
+
+  "real_life_usage": [
+    "Used in Slack channels to announce free food in the office breakroom.",
+    "Used by 3D artists on Twitter to post their first Blender rendering.",
+    "Used in Instagram captions by local artisanal bakeries."
+  ],
+
+  "tone_impact": [
+    "It adds a sweet, cheerful, and generous tone.",
+    "It makes messages feel friendly and casual."
+  ],
+
+  "misuse": [
+    "None!"
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, it is a fun 'treat yourself' icon.",
+    "In professional settings, it is the absolute best way to make friends quickly by announcing you brought breakfast to the office."
+  ],
+
+  "platform_appearance": [
+    "Apple, Google, and Samsung all use a pink strawberry-frosted donut with sprinkles. Microsoft uses a chocolate-frosted version."
+  ]
+}

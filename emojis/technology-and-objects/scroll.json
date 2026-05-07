@@ -1,0 +1,100 @@
+{
+  "slug": "scroll",
+  "emoji": "📜",
+  "name": "Scroll",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Scroll emoji depicts an ancient roll of parchment paper with wooden ends. It represents history, ancient documents, rules, declarations, diplomas, fantasy lore, or the internet slang 'receipts' (proof of someone's past words).",
+  "usage_examples": [
+    "Let me check the official rules of the game 📜🎲",
+    "I have literally kept every single text message as proof 📜👀",
+    "Studying ancient history all night 📜🏛️"
+  ],
+  "chat_examples": [
+    {
+      "context": "Internet Drama / Proof",
+      "person_a": "He said he never promised to pay us back.",
+      "person_b": "I have the 📜 right here! I screenshotted his text from last month."
+    },
+    {
+      "context": "Rules / Decrees",
+      "person_a": "Can I bring my dog to the apartment?",
+      "person_b": "You will have to check the lease agreement 📜"
+    },
+    {
+      "context": "Graduation / Diplomas",
+      "person_a": "I finally passed my thesis defense!",
+      "person_b": "Congratulations! Get that degree! 📜🎓"
+    }
+  ],
+  "fun_fact": "In internet culture, the Scroll is the ultimate symbol for pulling out 'the receipts'—bringing up a long, undeniable list of facts, screenshots, or proof to win an argument!",
+  "faqs": [
+    {
+      "q": "What does the 📜 Scroll emoji mean?",
+      "a": "It means ancient history, legal documents, rules, graduation diplomas, or proof in an argument."
+    },
+    {
+      "q": "What does 📜 mean in internet slang?",
+      "a": "It means you have the 'receipts' (proof) or a long list of grievances. Saying 'pulling out the scroll' means you are about to present an undeniable list of facts."
+    },
+    {
+      "q": "Is the 📜 emoji used for graduations?",
+      "a": "Yes! Because many university diplomas are handed out rolled up like a scroll, it is heavily used alongside the Graduation Cap 🎓."
+    },
+    {
+      "q": "How is 📜 different from 📖?",
+      "a": "The Open Book 📖 represents modern reading, studying, or storytelling. The Scroll 📜 represents ancient history, lore, strict rules, or a literal diploma."
+    },
+    {
+      "q": "Can it be used for religious texts?",
+      "a": "Yes, many users use it to represent reading ancient scriptures, Torah scrolls, or other historical religious documents."
+    },
+    {
+      "q": "When was the scroll emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 📜?",
+      "a": "Graduation Cap 🎓 (for degrees), Classical Building 🏛️ (for history), and Open Book 📖 (for lore)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Yes, it is often used playfully to refer to a very long email or a list of corporate guidelines."
+    }
+  ],
+  "when_to_use": "Use this to dramatically present proof in an argument, to celebrate getting your college degree, or to discuss historical topics.",
+  "when_not_to_use": "It is a safe emoji with no negative contexts, though using it to bring up past drama can be seen as aggressive.",
+  "unicode_name": "SCROLL",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F4DC",
+  "shortcodes": [
+    ":scroll:"
+  ],
+  "related_emojis": [
+    "open-book",
+    "graduation-cap",
+    "books"
+  ],
+  "detailed_meaning": [
+    "The Scroll emoji 📜 displays a rolled-up piece of beige parchment or papyrus paper, featuring wooden dowels at the top and bottom, and slightly unrolled to reveal text.",
+    "It is the digital icon for established truth. While it historically represents ancient literature or a university diploma, the internet uses it as a metaphor for a 'long list.' Whether it is a list of unwritten rules, fantasy game lore, or a massive thread of screenshots proving someone wrong, the scroll implies that the information is permanent and undeniable."
+  ],
+  "real_life_usage": [
+    "Used to caption graduation day photos ('Secured the 📜').",
+    "Used heavily in TikTok comments to say someone is pulling out 'the receipts' in a drama.",
+    "Used by history and mythology buffs discussing ancient texts."
+  ],
+  "tone_impact": [
+    "It adds a historical, official, dramatic, or definitive tone.",
+    "It frames the accompanying text as an undeniable rule or piece of evidence."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for graduations and internet drama.",
+    "In professional settings, it is playfully used to refer to long policies or contracts."
+  ],
+  "platform_appearance": [
+    "Universally shown as an unrolled parchment scroll. Some platforms include a red ribbon tied around the middle or top."
+  ]
+}

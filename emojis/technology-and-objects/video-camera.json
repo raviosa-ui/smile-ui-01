@@ -1,0 +1,100 @@
+{
+  "slug": "video-camera",
+  "emoji": "📹",
+  "name": "Video Camera",
+  "category": "Technology & Everyday Objects",
+  "meaning": "The Video Camera emoji depicts a classic, handheld digital camcorder. It represents recording a video, home movies, vlogging, the film industry, or the slang concept of getting 'caught on tape.'",
+  "usage_examples": [
+    "Make sure you get a video of them blowing out the candles! 📹🎂",
+    "Editing my new vlog, it will be up tomorrow! 📹💻",
+    "I have the whole argument recorded on my phone 📹👀"
+  ],
+  "chat_examples": [
+    {
+      "context": "Recording Memories",
+      "person_a": "Did you bring the camera to the graduation?",
+      "person_b": "Yes! I am going to record the whole ceremony 📹🎓"
+    },
+    {
+      "context": "Vlogging / Content Creation",
+      "person_a": "What are you doing in the city today?",
+      "person_b": "Just shooting some B-roll for my next YouTube video 📹🏙️"
+    },
+    {
+      "context": "Having Proof",
+      "person_a": "He said he didn't trip over the chair.",
+      "person_b": "He's lying, I literally caught the whole thing on video 📹😂"
+    }
+  ],
+  "fun_fact": "Even though modern video is almost entirely shot on smartphones, the classic 1990s-style camcorder remains the universal UI icon for 'video recording' across the entire internet!",
+  "faqs": [
+    {
+      "q": "What does the 📹 Video Camera emoji mean?",
+      "a": "It means recording a video, vlogging, filming an event, or having video evidence of something."
+    },
+    {
+      "q": "How is 📹 different from 🎥?",
+      "a": "The Movie Camera 🎥 represents professional Hollywood filmmaking and cinemas. The Video Camera 📹 represents personal recording, vlogging, home videos, or smartphone videos."
+    },
+    {
+      "q": "Is the 📹 emoji used by YouTubers?",
+      "a": "Yes! Content creators use it constantly to announce that they are filming a new vlog or that a new video is live on their channel."
+    },
+    {
+      "q": "What does it mean in internet drama?",
+      "a": "If someone says 'I have the 📹,' it means they recorded a fight, argument, or embarrassing moment and have undeniable proof."
+    },
+    {
+      "q": "Can it be used for security cameras?",
+      "a": "Sometimes, though the CCTV 🎦 emoji is more specific for surveillance."
+    },
+    {
+      "q": "When was the video camera emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 📹?",
+      "a": "Clapper Board 🎬 (for editing/filming), Laptop 💻 (for uploading vlogs), and Popcorn 🍿 (for watching a dramatic video)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Absolutely, it is commonly used by marketing and social media teams when discussing video assets."
+    }
+  ],
+  "when_to_use": "Use this to tell friends a new vlog is posted, to remind someone to record a special moment, or to playfully threaten that you caught their embarrassing mistake on video.",
+  "when_not_to_use": "It is a highly literal and safe emoji with no negative contexts.",
+  "unicode_name": "VIDEO CAMERA",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F4F9",
+  "shortcodes": [
+    ":video_camera:"
+  ],
+  "related_emojis": [
+    "movie-camera",
+    "clapper-board",
+    "camera-with-flash"
+  ],
+  "detailed_meaning": [
+    "The Video Camera emoji 📹 displays a grey or black handheld digital camcorder, featuring a flip-out viewing screen and a prominent front lens.",
+    "It is the digital icon for moving memories. In an era where everyone is a content creator, this emoji bridges the gap between old-school home movies and modern TikToks. It signifies the intentional act of hitting 'Record'—whether to preserve a beautiful family milestone or to capture chaotic internet drama."
+  ],
+  "real_life_usage": [
+    "Used in the titles of YouTube 'Day in the Life' vlogs.",
+    "Used to caption Instagram Reels documenting a recent vacation.",
+    "Used in group chats to demand someone send the video of last night's party."
+  ],
+  "tone_impact": [
+    "It adds a creative, documentarian, or 'gotcha' tone.",
+    "It highlights that visual evidence or entertainment is available."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is essential for content creators and sharing memories.",
+    "In professional settings, it is the standard icon for discussing video marketing or Zoom recordings."
+  ],
+  "platform_appearance": [
+    "Universally shown as a handheld camcorder facing left. Apple's version is dark grey with a highly detailed flip-out screen."
+  ]
+}

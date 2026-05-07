@@ -1,0 +1,112 @@
+{
+  "slug": "pill",
+  "emoji": "💊",
+  "name": "Pill",
+  "category": "Sick & Unwell",
+
+  "meaning": "The Pill emoji depicts a two-colored medicine capsule. Literally, it means medication, healthcare, prescriptions, or getting healthy. Culturally, it is heavily used to represent taking a 'chill pill' (calming down), the phrase 'a hard pill to swallow' (an unpleasant truth), or the 'Red Pill/Blue Pill' concept from The Matrix.",
+
+  "usage_examples": [
+    "Time to take my vitamins! 💊",
+    "You seriously need to take a chill pill 💊",
+    "That feedback was a tough pill to swallow 💊"
+  ],
+
+  "chat_examples": [
+    {
+      "context": "Health and Medicine",
+      "person_a": "My head is throbbing.",
+      "person_b": "Drink some water and take some ibuprofen 💊"
+    },
+    {
+      "context": "Calming someone down",
+      "person_a": "I can't believe they lost my luggage! I am furious!",
+      "person_b": "Breathe. Take a chill pill, we will call the airline 💊🧘"
+    },
+    {
+      "context": "The Matrix Reference (Slang)",
+      "person_a": "I just watched a 3-hour documentary on simulation theory.",
+      "person_b": "Welcome to the real world. You took the red pill 💊🐇"
+    }
+  ],
+
+  "fun_fact": "In almost all major platforms (Apple, Google, Microsoft), the pill is colored half-red and half-yellow. This specific color combination is iconic and makes it instantly recognizable as a medicinal capsule.",
+
+  "faqs": [
+    {
+      "q": "What does the 💊 Pill emoji mean?",
+      "a": "It means medicine, healing, vitamins, and healthcare. It is also heavily used in popular idioms like 'taking a chill pill' or 'a hard pill to swallow.'"
+    },
+    {
+      "q": "What does 'take a chill pill' mean?",
+      "a": "It is a slang phrase telling someone to calm down, stop overreacting, and relax. Sending a 💊 is a funny visual way to deliver this message."
+    },
+    {
+      "q": "What does 'Red Pill / Blue Pill' mean with the 💊 emoji?",
+      "a": "Originating from the movie *The Matrix*, taking the 'Red Pill' means waking up to an uncomfortable truth, while the 'Blue Pill' represents blissful ignorance."
+    },
+    {
+      "q": "What does 'a hard pill to swallow' mean?",
+      "a": "It is an idiom used when someone has to accept a difficult, unpleasant, but undeniably true fact. The 💊 emoji acts as a visual punchline for this phrase."
+    },
+    {
+      "q": "Is the 💊 emoji used for fitness?",
+      "a": "Yes! Fitness influencers and health coaches use it frequently to remind their followers to take their daily vitamins and daily supplements."
+    },
+    {
+      "q": "Can 💊 represent mental health?",
+      "a": "Absolutely. It is widely used in mental health communities online as a positive, destigmatized reminder to take daily anti-anxiety or antidepressant medications."
+    },
+    {
+      "q": "Is the 💊 emoji safe for social media?",
+      "a": "Yes, for medical, wellness, and idiomatic use. However, platforms do flag it if it is used in the context of illegal or unprescribed substances."
+    },
+    {
+      "q": "What emojis pair well with 💊?",
+      "a": "Water Drop 💧 (for swallowing pills), Bed 🛏️ (for resting and recovering), and the Yoga position 🧘 (for taking a 'chill pill')."
+    }
+  ],
+
+  "when_to_use": "Use this to remind someone to take their medication, to tell a stressed friend to calm down, or to acknowledge an uncomfortable truth.",
+  "when_not_to_use": "Avoid using it when discussing serious substance abuse issues, as the cartoonish nature of the emoji can trivialize the topic.",
+
+  "unicode_name": "PILL",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F48A",
+  "shortcodes": [":pill:"],
+
+  "related_emojis": [
+    "syringe",
+    "hospital",
+    "face-with-thermometer"
+  ],
+
+  "detailed_meaning": [
+    "The Pill emoji 💊 displays a classic pharmaceutical capsule, split down the middle with two distinct colors (usually red and yellow). It represents the modern medical industry and the concept of chemical healing.",
+    "Because of the English language's heavy reliance on pill-based idioms ('chill pill', 'bitter pill', 'magic pill'), this emoji is incredibly versatile for expressing psychological and emotional states, not just physical sickness."
+  ],
+
+  "real_life_usage": [
+    "Used by fitness and wellness accounts when discussing supplements and vitamins.",
+    "Used in mental health communities online as a reminder to take daily antidepressants or anxiety medication.",
+    "Used to punctuate a brutally honest opinion on Twitter ('Hard pill to swallow: you are the toxic one 💊')."
+  ],
+
+  "tone_impact": [
+    "When used literally, it is caring and health-conscious.",
+    "When used idiomatically, it can be blunt, sassy, or deeply philosophical."
+  ],
+
+  "misuse": [
+    "Sending this completely out of context can easily make people think you are talking about illegal party drugs."
+  ],
+
+  "professional_vs_casual": [
+    "In casual settings, the 'chill pill' and 'hard truth' usages are very popular.",
+    "In professional settings, it is best reserved for actual discussions about healthcare, pharmaceuticals, or sick leave."
+  ],
+
+  "platform_appearance": [
+    "The red-and-yellow color scheme is nearly universal, making it one of the most consistent emojis across all operating systems."
+  ]
+}

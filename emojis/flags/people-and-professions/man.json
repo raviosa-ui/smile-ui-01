@@ -1,0 +1,100 @@
+{
+  "slug": "man",
+  "emoji": "👨",
+  "name": "Man",
+  "category": "People & Professions",
+  "meaning": "The Man emoji depicts the face and shoulders of an adult human male. It represents men, fathers, masculinity, the male gender, or serves as a generic avatar for a male user.",
+  "usage_examples": [
+    "Hanging out with the guys tonight 👨🍻",
+    "My dad is the hardest working person I know 👨💼",
+    "As a man, I completely agree with this 👨💯"
+  ],
+  "chat_examples": [
+    {
+      "context": "Gender / Identity",
+      "person_a": "Who is coming to the retreat?",
+      "person_b": "It's a men's group, so just me and the other guys 👨🌲"
+    },
+    {
+      "context": "Fathers / Family",
+      "person_a": "Is your dad coming to the game?",
+      "person_b": "Yes! He wouldn't miss it for the world 👨⚾"
+    },
+    {
+      "context": "General Avatar",
+      "person_a": "Can you ask that guy over there for directions?",
+      "person_b": "Which one? The 👨 in the blue shirt?"
+    }
+  ],
+  "fun_fact": "This base emoji is used as a 'building block' in code! When combined with a zero-width joiner (ZWJ) and another emoji, it creates professions (like 👨 + 💻 = 👨‍💻 Male Technologist).",
+  "faqs": [
+    {
+      "q": "What does the 👨 Man emoji mean?",
+      "a": "It represents an adult male, masculinity, a father figure, or is used as a generic profile avatar."
+    },
+    {
+      "q": "Can you change the skin tone of the 👨 emoji?",
+      "a": "Yes! You can press and hold the emoji to select from five different skin tone modifiers."
+    },
+    {
+      "q": "How is 👨 different from 👦 or 👴?",
+      "a": "The Boy 👦 represents a male child. The Old Man 👴 represents an elderly male. The Man 👨 specifically represents an adult male in the prime of life."
+    },
+    {
+      "q": "Is the 👨 emoji used for dads?",
+      "a": "Yes, especially on Father's Day, it is frequently used to represent a father or father figure."
+    },
+    {
+      "q": "How is it used to make other emojis?",
+      "a": "In Unicode, combining this face with a tool or object creates a professional emoji, like a male firefighter, doctor, or astronaut."
+    },
+    {
+      "q": "When was the man emoji added?",
+      "a": "It was approved early on in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 👨?",
+      "a": "Woman 👩 (for couples/parents), Boy 👦 (for father/son), and Briefcase 💼 (for businessmen)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Absolutely, it is a standard, neutral demographic emoji."
+    }
+  ],
+  "when_to_use": "Use this to represent a male friend or family member, to specify male demographics, or to create male-focused combinations.",
+  "when_not_to_use": "It is a highly neutral and safe emoji with no negative contexts.",
+  "unicode_name": "MAN",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F468",
+  "shortcodes": [
+    ":man:"
+  ],
+  "related_emojis": [
+    "woman",
+    "boy",
+    "older-man"
+  ],
+  "detailed_meaning": [
+    "The Man emoji 👨 displays the portrait of an adult male featuring short hair and a neutral or slight smile.",
+    "It is the digital icon for adult masculinity. As one of the foundational demographic emojis, it serves a highly functional purpose. It is used to quickly identify gender in a story, celebrate fatherhood, or act as the base structural element for dozens of other male-identifying profession emojis."
+  ],
+  "real_life_usage": [
+    "Used in social media bios to denote gender identity.",
+    "Used by wives and children to caption appreciation posts for husbands and fathers.",
+    "Used in generic discussions about 'guys' or men's topics."
+  ],
+  "tone_impact": [
+    "It adds a straightforward, literal, and identifying tone.",
+    "It clarifies the demographic subject of a message."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a great shorthand for talking about your dad or a male friend.",
+    "In professional settings, it is a perfectly standard way to represent a male employee or demographic group."
+  ],
+  "platform_appearance": [
+    "Universally shown as a man with short hair. On Apple devices, he has brown hair and a mustache, while Google's version is clean-shaven."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "beer-mug",
+  "emoji": "🍺",
+  "name": "Beer Mug",
+  "category": "Food & Drink",
+  "meaning": "The Beer Mug emoji depicts a large, frosty glass mug filled with golden beer and topped with a thick, frothy head of foam. It represents drinking, pubs, bars, parties, celebrating the weekend, and relaxing after a hard day of work.",
+  "usage_examples": [
+    "I desperately need a drink after today 🍺😩",
+    "Meeting the guys at the pub to watch the game 🍺⚽",
+    "Cheers to the weekend! 🍺🎉"
+  ],
+  "chat_examples": [
+    {
+      "context": "After Work",
+      "person_a": "This shift is never going to end.",
+      "person_b": "Hang in there! We are getting 🍺 the second we clock out."
+    },
+    {
+      "context": "Sports / Hanging Out",
+      "person_a": "Are you watching the game tonight?",
+      "person_b": "Yeah, come over! I have pizza and 🍺"
+    },
+    {
+      "context": "Celebration",
+      "person_a": "I finally submitted my final thesis!",
+      "person_b": "Congratulations!! Time to celebrate 🍺🙌"
+    }
+  ],
+  "fun_fact": "In Germany, this specific type of large dimpled glass mug is called a 'Maß,' which is famously used to serve massive quantities of beer during Oktoberfest!",
+  "faqs": [
+    {
+      "q": "What does the 🍺 Beer Mug emoji mean?",
+      "a": "It means drinking alcohol, hanging out at a bar, celebrating, or unwinding after work."
+    },
+    {
+      "q": "How is 🍺 different from 🍻?",
+      "a": "The single Beer Mug 🍺 represents the drink itself or a personal craving. The Clinking Beer Mugs 🍻 represent a toast, teamwork, and socializing with friends."
+    },
+    {
+      "q": "Is the 🍺 emoji used for sports?",
+      "a": "Yes! It is heavily associated with 'pub culture,' meaning it is constantly used alongside soccer, football, and rugby emojis."
+    },
+    {
+      "q": "Does it mean getting drunk?",
+      "a": "It can imply a wild party, but it is just as often used to symbolize having a single, casual, relaxing drink."
+    },
+    {
+      "q": "When is the 🍺 emoji used most?",
+      "a": "Its usage skyrockets every Friday afternoon as people clock out of work, as well as during major sporting events."
+    },
+    {
+      "q": "When was the beer mug emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🍺?",
+      "a": "Pizza 🍕 (for casual dinners), Clinking Glasses 🥂 (for cheers), and Party Popper 🎉 (for celebrating)."
+    },
+    {
+      "q": "Is it safe for work?",
+      "a": "Usually, yes, if your workplace has a relaxed culture around 'Happy Hour.' However, be cautious using it with strict clients."
+    }
+  ],
+  "when_to_use": "Use this to invite a friend to the bar, celebrate the arrival of Friday, or show that you are relaxing and watching sports.",
+  "when_not_to_use": "Avoid using it in strictly professional emails or when discussing serious matters where alcohol references are inappropriate.",
+  "unicode_name": "BEER MUG",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F37A",
+  "shortcodes": [
+    ":beer:"
+  ],
+  "related_emojis": [
+    "clinking-glasses",
+    "pizza",
+    "hamburger"
+  ],
+  "detailed_meaning": [
+    "The Beer Mug emoji 🍺 features a heavy, traditional glass stein with a thick handle, filled with golden amber liquid and overflowing with white foam.",
+    "It is the digital icon for 'off-the-clock' relaxation. More than just a beverage, the beer mug symbolizes a transition from the stress of the workday into the freedom and socialization of the weekend."
+  ],
+  "real_life_usage": [
+    "Used in group chats to rally friends for a Friday night 'Happy Hour'.",
+    "Used by sports fans discussing the game at the local pub.",
+    "Used on social media to signify the start of a vacation."
+  ],
+  "tone_impact": [
+    "It adds a relaxed, social, and celebratory tone.",
+    "It signifies that formal rules and stress have been temporarily suspended."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is the ultimate weekend and hangout emoji.",
+    "In professional settings, it is often used on Friday afternoons in Slack channels to wish coworkers a good weekend."
+  ],
+  "platform_appearance": [
+    "Universally shown as a frosty glass mug with a handle and foam. Apple and Google both feature condensation details on the glass."
+  ]
+}

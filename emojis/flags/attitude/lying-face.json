@@ -1,0 +1,100 @@
+{
+  "slug": "lying-face",
+  "emoji": "🤥",
+  "name": "Lying Face",
+  "category": "Attitude",
+  "meaning": "The Lying Face emoji depicts a yellow face with a long, growing nose, directly referencing the fairy tale of Pinocchio. It is used to indicate that someone is lying, being deceitful, exaggerating, or 'capping'.",
+  "usage_examples": [
+    "I know you aren't actually 'five minutes away' 🤥",
+    "Stop lying to me! 🤥🛑",
+    "Yeah right, I totally believe you 🤥🙄"
+  ],
+  "chat_examples": [
+    {
+      "context": "Calling out a lie",
+      "person_a": "I haven't even opened my textbook yet, I'm going to fail.",
+      "person_b": "🤥 You literally study for three hours every night."
+    },
+    {
+      "context": "Internet Slang (Cap)",
+      "person_a": "I can easily beat you in that game.",
+      "person_b": "Major cap 🤥🧢 You don't even know the controls."
+    },
+    {
+      "context": "Sarcasm",
+      "person_a": "I only spent fifty dollars at the mall.",
+      "person_b": "Oh, only fifty? Sure 🤥🛍️"
+    }
+  ],
+  "fun_fact": "This emoji is a direct visual reference to Pinocchio, the wooden puppet from the 1883 Italian children's novel whose nose would grow longer every time he told a lie!",
+  "faqs": [
+    {
+      "q": "What does the 🤥 Lying Face emoji mean?",
+      "a": "It means someone is telling a lie, making a false claim, or heavily exaggerating the truth."
+    },
+    {
+      "q": "How does 🤥 relate to the 🧢 Cap emoji?",
+      "a": "They mean the exact same thing in internet slang! 'Cap' means a lie, so people frequently use the Billed Cap 🧢 and the Lying Face 🤥 together to call out 'fake news'."
+    },
+    {
+      "q": "Is sending 🤥 an insult?",
+      "a": "It depends. Between friends, it is usually playful teasing about exaggerating a story. If sent to a stranger during a serious debate, it is a direct insult calling them a liar."
+    },
+    {
+      "q": "Why does the emoji have a long nose?",
+      "a": "It is based on the famous story of Pinocchio, whose nose grew longer with every lie he told."
+    },
+    {
+      "q": "Can 🤥 be used for sarcasm?",
+      "a": "Yes! You can use it when telling an obvious lie yourself as a joke (e.g., 'I am definitely going to the gym today 🤥')."
+    },
+    {
+      "q": "What does it mean on TikTok?",
+      "a": "If a TikTok comment section is filled with 🤥 emojis, it means the audience believes the creator staged the video or faked the story."
+    },
+    {
+      "q": "When was the lying face emoji added?",
+      "a": "It was approved in Unicode 9.0 in 2016."
+    },
+    {
+      "q": "What emojis pair well with 🤥?",
+      "a": "Billed Cap 🧢 (for 'cap'), Face with Rolling Eyes 🙄 (for annoyance), and Clown Face 🤡 (for foolishness)."
+    }
+  ],
+  "when_to_use": "Use this to playfully call out a friend for exaggerating, to accuse someone of spreading false information, or to flag obvious clickbait.",
+  "when_not_to_use": "Avoid using it in highly sensitive or professional disputes, as accusing a coworker or partner of being a liar via emoji will quickly escalate a conflict.",
+  "unicode_name": "LYING FACE",
+  "unicode_version": "Unicode 9.0",
+  "codepoint": "U+1F925",
+  "shortcodes": [
+    ":lying_face:"
+  ],
+  "related_emojis": [
+    "billed-cap",
+    "clown-face",
+    "face-with-rolling-eyes"
+  ],
+  "detailed_meaning": [
+    "The Lying Face emoji 🤥 features a frowning yellow face with a wooden-looking nose that extends outward from the screen, mimicking the classic Pinocchio trope.",
+    "It acts as the internet's lie detector. In a culture full of fake news, clickbait, and exaggerated flexing on social media, this emoji allows users to swiftly and visually reject a false narrative."
+  ],
+  "real_life_usage": [
+    "Used heavily in YouTube and TikTok comments to call out staged videos.",
+    "Used in group chats when someone claims they 'forgot to hit send.'",
+    "Used alongside the 🧢 emoji to debunk rumors."
+  ],
+  "tone_impact": [
+    "It adds an accusatory, skeptical, and highly blunt tone.",
+    "It shuts down false narratives immediately."
+  ],
+  "misuse": [
+    "Using it sincerely in a corporate email to challenge a colleague's data is highly unprofessional."
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a hilarious way to catch friends in small fibs.",
+    "In professional settings, it should be avoided entirely."
+  ],
+  "platform_appearance": [
+    "Universally depicted with a long nose. Apple and Microsoft give the nose a slight shadow to emphasize its wooden length."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "slug": "backpack",
+  "emoji": "🎒",
+  "name": "Backpack",
+  "category": "Clothing & Accessories",
+  "meaning": "The Backpack emoji depicts a standard school bag or travel rucksack. It represents school, studying, hiking, travel, and carrying a heavy load.",
+  "usage_examples": [
+    "First day of school tomorrow! 🎒📚",
+    "Packing my bags for the weekend trip 🎒✈️",
+    "Ready to hike the trails today 🎒🌲"
+  ],
+  "chat_examples": [
+    {
+      "context": "School / College",
+      "person_a": "Are you ready for the new semester?",
+      "person_b": "Got my books, my laptop, and my backpack. Let's do this! 🎒✏️"
+    },
+    {
+      "context": "Travel / Hiking",
+      "person_a": "What are you bringing on the trip?",
+      "person_b": "Just packing light. Everything fits in my 🎒"
+    },
+    {
+      "context": "Slang (Carrying the team)",
+      "person_a": "You scored all our points today!",
+      "person_b": "My back hurts from putting the whole team in my backpack 🎒💪"
+    }
+  ],
+  "fun_fact": "In multiplayer video games, if one player is doing all the work to help their bad teammates win, they are said to be 'putting the team in their backpack.'",
+  "faqs": [
+    {
+      "q": "What does the 🎒 Backpack emoji mean?",
+      "a": "It means school, education, hiking, traveling, or carrying a heavy load."
+    },
+    {
+      "q": "What does it mean in gaming?",
+      "a": "In gaming, 'backpacking' someone means you are carrying a less-skilled player to victory. Players use the 🎒 emoji to brag about doing all the work."
+    },
+    {
+      "q": "Is the 🎒 emoji used for travel?",
+      "a": "Yes! Backpacking is a very popular, budget-friendly way to travel the world, so travelers use this heavily in their social media bios."
+    },
+    {
+      "q": "Does 🎒 represent hiking?",
+      "a": "Absolutely. It is the perfect emoji for outdoor adventures, camping, and hitting the trails."
+    },
+    {
+      "q": "When do students use this emoji the most?",
+      "a": "Its usage spikes heavily in late August and early September during 'Back to School' season."
+    },
+    {
+      "q": "Is there a briefcase emoji?",
+      "a": "Yes, while the Backpack 🎒 represents students and casual travel, the Briefcase 💼 represents formal business and office jobs."
+    },
+    {
+      "q": "When was the backpack emoji added?",
+      "a": "It was approved in Unicode 6.0 in 2010."
+    },
+    {
+      "q": "What emojis pair well with 🎒?",
+      "a": "Books 📚 (for school), Airplane ✈️ (for travel), and Evergreen Tree 🌲 (for hiking)."
+    }
+  ],
+  "when_to_use": "Use this to announce you are going back to school, leaving on a hiking trip, or jokingly complaining about carrying your friends in a video game.",
+  "when_not_to_use": "It is a highly safe emoji with no slang-based negative connotations.",
+  "unicode_name": "SCHOOL BACKPACK",
+  "unicode_version": "Unicode 6.0",
+  "codepoint": "U+1F392",
+  "shortcodes": [
+    ":school_satchel:"
+  ],
+  "related_emojis": [
+    "open-book",
+    "airplane",
+    "evergreen-tree"
+  ],
+  "detailed_meaning": [
+    "The Backpack emoji 🎒 displays a brightly colored bag with straps, designed to be worn on the back. Most platforms depict it as a traditional school satchel or a modern dome backpack.",
+    "It is a symbol of preparation and journeys. It represents the transition of going back to school, the excitement of traveling the world with only what you can carry, and the heavy load of responsibility."
+  ],
+  "real_life_usage": [
+    "Used in 'Back to School' marketing and Instagram posts.",
+    "Used by travel vloggers to document their backpacking trips across Europe.",
+    "Used by gamers to brag about 'carrying' their team."
+  ],
+  "tone_impact": [
+    "It adds an adventurous, studious, and prepared tone.",
+    "It signifies that a journey or project is beginning."
+  ],
+  "misuse": [
+    "None!"
+  ],
+  "professional_vs_casual": [
+    "In casual settings, it is a staple for students, hikers, and travelers.",
+    "In professional settings, the Briefcase 💼 is preferred, though start-up culture sometimes embraces the backpack."
+  ],
+  "platform_appearance": [
+    "Apple and Google show a red, dome-shaped modern backpack. Microsoft shows a traditional Japanese randoseru (leather school bag) in red."
+  ]
+}
