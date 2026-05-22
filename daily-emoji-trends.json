@@ -1,21 +1,33 @@
 [
   {
+    "query": "football",
+    "value": "Viral",
+    "slug": "football",
+    "hasPage": false
+  },
+  {
     "query": "rainbow flag",
     "value": "High",
     "slug": "rainbow-flag",
     "hasPage": true
   },
   {
-    "query": "melting face",
-    "value": "Viral",
-    "slug": "melting-face",
-    "hasPage": true
+    "query": "fathers day",
+    "value": "High",
+    "slug": "fathers-day",
+    "hasPage": false
   },
   {
     "query": "sun",
     "value": "High",
     "slug": "sun",
     "hasPage": true
+  },
+  {
+    "query": "beach",
+    "value": "High",
+    "slug": "beach",
+    "hasPage": false
   },
   {
     "query": "ice cream",
@@ -36,33 +48,33 @@
     "hasPage": true
   },
   {
-    "query": "fire",
-    "value": "High",
-    "slug": "fire",
-    "hasPage": true
+    "query": "crying laughing",
+    "value": "Evergreen",
+    "slug": "crying-laughing",
+    "hasPage": false
   },
   {
     "query": "skull",
-    "value": "High",
+    "value": "Viral",
     "slug": "skull",
     "hasPage": true
   },
   {
+    "query": "melting face",
+    "value": "Viral",
+    "slug": "melting-face",
+    "hasPage": true
+  },
+  {
     "query": "sparkles",
-    "value": "High",
+    "value": "Evergreen",
     "slug": "sparkles",
     "hasPage": true
   },
   {
-    "query": "crying laughing face",
+    "query": "fire",
     "value": "Evergreen",
-    "slug": "crying-laughing-face",
-    "hasPage": false
-  },
-  {
-    "query": "pleading face",
-    "value": "Viral",
-    "slug": "pleading-face",
+    "slug": "fire",
     "hasPage": true
   },
   {
@@ -72,9 +84,9 @@
     "hasPage": true
   },
   {
-    "query": "thinking face",
-    "value": "Evergreen",
-    "slug": "thinking-face",
+    "query": "finger heart",
+    "value": "Viral",
+    "slug": "finger-heart",
     "hasPage": true
   },
   {
@@ -84,10 +96,10 @@
     "hasPage": true
   },
   {
-    "query": "palm tree",
+    "query": "airplane",
     "value": "High",
-    "slug": "palm-tree",
-    "hasPage": false
+    "slug": "airplane",
+    "hasPage": true
   },
   {
     "query": "face with tears of joy",
@@ -96,27 +108,15 @@
     "hasPage": true
   },
   {
-    "query": "heart eyes",
-    "value": "Evergreen",
-    "slug": "heart-eyes",
-    "hasPage": false
-  },
-  {
-    "query": "exploding head",
-    "value": "Viral",
-    "slug": "exploding-head",
-    "hasPage": true
-  },
-  {
-    "query": "side eye",
-    "value": "Viral",
-    "slug": "side-eye",
-    "hasPage": false
-  },
-  {
-    "query": "wedding ring",
+    "query": "pride",
     "value": "High",
-    "slug": "wedding-ring",
+    "slug": "pride",
     "hasPage": false
+  },
+  {
+    "query": "trophy",
+    "value": "High",
+    "slug": "trophy",
+    "hasPage": true
   }
 ]
