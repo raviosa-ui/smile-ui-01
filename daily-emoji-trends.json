@@ -6,21 +6,21 @@
     "hasPage": true
   },
   {
+    "query": "skull",
+    "value": "Viral",
+    "slug": "skull",
+    "hasPage": true
+  },
+  {
+    "query": "peeking eye",
+    "value": "High",
+    "slug": "peeking-eye",
+    "hasPage": false
+  },
+  {
     "query": "pleading face",
     "value": "High",
     "slug": "pleading-face",
-    "hasPage": true
-  },
-  {
-    "query": "shushing face",
-    "value": "High",
-    "slug": "shushing-face",
-    "hasPage": true
-  },
-  {
-    "query": "smiling face with tear",
-    "value": "High",
-    "slug": "smiling-face-with-tear",
     "hasPage": true
   },
   {
@@ -30,15 +30,15 @@
     "hasPage": true
   },
   {
-    "query": "eyes",
+    "query": "exploding head",
     "value": "High",
-    "slug": "eyes",
+    "slug": "exploding-head",
     "hasPage": true
   },
   {
-    "query": "fire",
-    "value": "Viral",
-    "slug": "fire",
+    "query": "shushing face",
+    "value": "High",
+    "slug": "shushing-face",
     "hasPage": true
   },
   {
@@ -46,24 +46,6 @@
     "value": "High",
     "slug": "sparkles",
     "hasPage": true
-  },
-  {
-    "query": "skull",
-    "value": "Viral",
-    "slug": "skull",
-    "hasPage": true
-  },
-  {
-    "query": "graduation cap",
-    "value": "Seasonal",
-    "slug": "graduation-cap",
-    "hasPage": true
-  },
-  {
-    "query": "bouquet",
-    "value": "Seasonal",
-    "slug": "bouquet",
-    "hasPage": false
   },
   {
     "query": "sun",
@@ -78,21 +60,39 @@
     "hasPage": false
   },
   {
-    "query": "butterfly",
+    "query": "ice cream",
     "value": "Seasonal",
-    "slug": "butterfly",
+    "slug": "ice-cream",
     "hasPage": true
   },
   {
-    "query": "picnic basket",
+    "query": "flower",
     "value": "Seasonal",
-    "slug": "picnic-basket",
+    "slug": "flower",
     "hasPage": false
   },
   {
-    "query": "face with tears of joy",
-    "value": "Evergreen",
-    "slug": "face-with-tears-of-joy",
+    "query": "graduation cap",
+    "value": "Seasonal",
+    "slug": "graduation-cap",
+    "hasPage": true
+  },
+  {
+    "query": "barbecue grill",
+    "value": "Seasonal",
+    "slug": "barbecue-grill",
+    "hasPage": false
+  },
+  {
+    "query": "travel luggage",
+    "value": "Seasonal",
+    "slug": "travel-luggage",
+    "hasPage": false
+  },
+  {
+    "query": "tropical drink",
+    "value": "Seasonal",
+    "slug": "tropical-drink",
     "hasPage": true
   },
   {
@@ -102,21 +102,21 @@
     "hasPage": true
   },
   {
+    "query": "crying laughing",
+    "value": "Evergreen",
+    "slug": "crying-laughing",
+    "hasPage": false
+  },
+  {
     "query": "thumbs up",
     "value": "Evergreen",
     "slug": "thumbs-up",
     "hasPage": true
   },
   {
-    "query": "heart eyes",
+    "query": "fire",
     "value": "Evergreen",
-    "slug": "heart-eyes",
-    "hasPage": false
-  },
-  {
-    "query": "sparkling heart",
-    "value": "Evergreen",
-    "slug": "sparkling-heart",
+    "slug": "fire",
     "hasPage": true
   }
 ]
