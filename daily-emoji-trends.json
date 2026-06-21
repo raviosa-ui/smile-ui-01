@@ -13,8 +13,20 @@
   },
   {
     "query": "pleading face",
-    "value": "High",
+    "value": "Viral",
     "slug": "pleading-face",
+    "hasPage": true
+  },
+  {
+    "query": "eyes",
+    "value": "Viral",
+    "slug": "eyes",
+    "hasPage": true
+  },
+  {
+    "query": "loudly crying face",
+    "value": "Viral",
+    "slug": "loudly-crying-face",
     "hasPage": true
   },
   {
@@ -24,27 +36,9 @@
     "hasPage": true
   },
   {
-    "query": "face with hand over mouth",
-    "value": "High",
-    "slug": "face-with-hand-over-mouth",
-    "hasPage": true
-  },
-  {
-    "query": "eyes",
-    "value": "High",
-    "slug": "eyes",
-    "hasPage": true
-  },
-  {
-    "query": "partying face",
-    "value": "High",
-    "slug": "partying-face",
-    "hasPage": true
-  },
-  {
-    "query": "woozy face",
-    "value": "High",
-    "slug": "woozy-face",
+    "query": "graduation cap",
+    "value": "Seasonal",
+    "slug": "graduation-cap",
     "hasPage": true
   },
   {
@@ -54,28 +48,22 @@
     "hasPage": true
   },
   {
+    "query": "beach",
+    "value": "Seasonal",
+    "slug": "beach",
+    "hasPage": false
+  },
+  {
     "query": "ice cream",
     "value": "Seasonal",
     "slug": "ice-cream",
     "hasPage": true
   },
   {
-    "query": "palm tree",
+    "query": "airplane",
     "value": "Seasonal",
-    "slug": "palm-tree",
-    "hasPage": false
-  },
-  {
-    "query": "graduation cap",
-    "value": "Seasonal",
-    "slug": "graduation-cap",
+    "slug": "airplane",
     "hasPage": true
-  },
-  {
-    "query": "rainbow",
-    "value": "Seasonal",
-    "slug": "rainbow",
-    "hasPage": false
   },
   {
     "query": "red heart",
@@ -84,15 +72,15 @@
     "hasPage": true
   },
   {
-    "query": "laughing crying face",
-    "value": "Evergreen",
-    "slug": "laughing-crying-face",
-    "hasPage": false
+    "query": "fire",
+    "value": "High",
+    "slug": "fire",
+    "hasPage": true
   },
   {
-    "query": "fire",
+    "query": "smiling face with heart-eyes",
     "value": "Evergreen",
-    "slug": "fire",
+    "slug": "smiling-face-with-heart-eyes",
     "hasPage": true
   },
   {
@@ -102,21 +90,33 @@
     "hasPage": true
   },
   {
-    "query": "thinking face",
+    "query": "party popper",
     "value": "Evergreen",
-    "slug": "thinking-face",
+    "slug": "party-popper",
     "hasPage": true
   },
   {
-    "query": "sparkles",
+    "query": "sparkling heart",
     "value": "Evergreen",
-    "slug": "sparkles",
+    "slug": "sparkling-heart",
     "hasPage": true
   },
   {
-    "query": "money bag",
+    "query": "praying hands",
     "value": "Evergreen",
-    "slug": "money-bag",
+    "slug": "praying-hands",
+    "hasPage": false
+  },
+  {
+    "query": "crying laughing",
+    "value": "Evergreen",
+    "slug": "crying-laughing",
+    "hasPage": false
+  },
+  {
+    "query": "rocket",
+    "value": "High",
+    "slug": "rocket",
     "hasPage": true
   }
 ]
