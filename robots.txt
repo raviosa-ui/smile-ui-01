@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /cdn-cgi/
+Disallow: /*${*
 
 # Sitemaps help Google find your content faster
 Sitemap: https://smileymeaning.com/sitemap.xml
