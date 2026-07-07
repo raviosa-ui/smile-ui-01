@@ -316,19 +316,27 @@
       else { lockedMatches.push(match); }
     });
 
-    let htmlContent = '';
+    suggestionsBox.innerHTML = '';
+
     publishedMatches.forEach(match => {
-      htmlContent += `<div class="suggestion-item active-link" onclick="window.location.href='/emoji/${match.slug}/'">
-        <span><span style="font-size:1.2rem;margin-right:8px;">${match.emoji}</span> ${formatName(match.slug)}</span>
-        <span class="active-badge">Read</span></div>`;
-    });
-    lockedMatches.forEach(match => {
-      htmlContent += `<div class="suggestion-item locked-link">
-        <span><span style="font-size:1.2rem;margin-right:8px;">${match.emoji}</span> ${formatName(match.slug)}</span>
-        <span class="locked-badge">Soon</span></div>`;
+      const a = document.createElement('a');
+      a.href = '/emoji/' + match.slug + '/';
+      a.className = 'suggestion-item active-link';
+      a.innerHTML = '<span><span style="font-size:1.2rem;margin-right:8px;">'
+        + match.emoji + '</span> ' + formatName(match.slug) + '</span>'
+        + '<span class="active-badge">Read</span>';
+      suggestionsBox.appendChild(a);
     });
 
-    suggestionsBox.innerHTML = htmlContent;
+    lockedMatches.forEach(match => {
+      const div = document.createElement('div');
+      div.className = 'suggestion-item locked-link';
+      div.innerHTML = '<span><span style="font-size:1.2rem;margin-right:8px;">'
+        + match.emoji + '</span> ' + formatName(match.slug) + '</span>'
+        + '<span class="locked-badge">Soon</span>';
+      suggestionsBox.appendChild(div);
+    });
+
     suggestionsBox.style.display = 'block';
     twemoji.parse(suggestionsBox, { base: 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@15.1.0/assets/', folder: 'svg', ext: '.svg' });
   });
