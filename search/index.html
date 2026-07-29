@@ -182,7 +182,7 @@
         
         publishedMatches.forEach(match => {
           html += `
-            <a href="/emoji/${match.slug}/" class="emoji-card">
+            <a href="${'/emoji/' + match.slug + '/'}" class="emoji-card">
               <span class="icon">${match.emoji}</span>
               <h3>${formatName(match.slug)}</h3>
               <span class="badge active">Read Meaning</span>
@@ -216,7 +216,7 @@
 
         randomPicks.forEach(match => {
           html += `
-            <a href="/emoji/${match.slug}/" class="emoji-card">
+            <a href="${'/emoji/' + match.slug + '/'}" class="emoji-card">
               <span class="icon">${match.emoji}</span>
               <h3>${formatName(match.slug)}</h3>
               <span class="badge active">Read Meaning</span>

@@ -306,7 +306,7 @@ based on real search-interest trends.
 
         // LOGIC: If clickable, use <a href>. If not, use <div class="disabled">
         const tagType = isClickable ? 'a' : 'div';
-        const hrefAttr = isClickable ? `href="/emoji/${slug}/"` : '';
+        const hrefAttr = isClickable ? 'href="' + '/emoji/' + slug + '/"' : '';
         const arrow = isClickable ? '➜' : '🔒'; // Show Lock if not clickable
         const cursorStyle = isClickable ? '' : 'style="cursor: default; opacity: 0.7;"';
         const badge = isClickable ? '<span class="trend-badge">🔥 Trending</span>' : '<span class="trend-badge" style="background:#eee; color:#777;">Coming Soon</span>';
