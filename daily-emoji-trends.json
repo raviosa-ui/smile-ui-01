@@ -1,122 +1,122 @@
 [
   {
-    "query": "melting face",
-    "value": "Viral",
-    "slug": "melting-face",
-    "hasPage": true
-  },
-  {
-    "query": "shaking face",
-    "value": "High",
-    "slug": "shaking-face",
-    "hasPage": true
-  },
-  {
-    "query": "pink heart",
-    "value": "Viral",
-    "slug": "pink-heart",
-    "hasPage": true
-  },
-  {
     "query": "graduation cap",
-    "value": "Seasonal",
+    "value": "Seasonal Peak",
     "slug": "graduation-cap",
     "hasPage": true
   },
   {
-    "query": "pensive face",
-    "value": "High",
-    "slug": "pensive-face",
+    "query": "melting face",
+    "value": "Viral Ongoing",
+    "slug": "melting-face",
     "hasPage": true
   },
   {
-    "query": "face with spiral eyes",
-    "value": "Viral",
-    "slug": "face-with-spiral-eyes",
+    "query": "sun",
+    "value": "Seasonal High",
+    "slug": "sun",
     "hasPage": true
   },
   {
     "query": "red heart",
-    "value": "Evergreen",
+    "value": "Evergreen Top",
     "slug": "red-heart",
     "hasPage": true
   },
   {
-    "query": "sun with face",
-    "value": "Seasonal",
-    "slug": "sun-with-face",
-    "hasPage": true
-  },
-  {
-    "query": "face with tears of joy",
-    "value": "Evergreen",
-    "slug": "face-with-tears-of-joy",
-    "hasPage": true
-  },
-  {
-    "query": "pleading face",
-    "value": "High",
-    "slug": "pleading-face",
-    "hasPage": true
-  },
-  {
-    "query": "flower bouquet",
-    "value": "Seasonal",
-    "slug": "flower-bouquet",
-    "hasPage": false
-  },
-  {
-    "query": "fire",
-    "value": "Evergreen",
-    "slug": "fire",
-    "hasPage": true
-  },
-  {
-    "query": "ice cream",
-    "value": "Seasonal",
-    "slug": "ice-cream",
-    "hasPage": true
-  },
-  {
-    "query": "thumbs up",
-    "value": "Evergreen",
-    "slug": "thumbs-up",
-    "hasPage": true
-  },
-  {
-    "query": "heart hands",
-    "value": "Viral",
-    "slug": "heart-hands",
-    "hasPage": true
-  },
-  {
-    "query": "butterfly",
-    "value": "Seasonal",
-    "slug": "butterfly",
-    "hasPage": true
-  },
-  {
-    "query": "sparkles",
-    "value": "Evergreen",
-    "slug": "sparkles",
-    "hasPage": true
-  },
-  {
-    "query": "beach with umbrella",
-    "value": "Seasonal",
-    "slug": "beach-with-umbrella",
+    "query": "party popper",
+    "value": "Seasonal High",
+    "slug": "party-popper",
     "hasPage": true
   },
   {
     "query": "skull",
-    "value": "Evergreen",
+    "value": "Viral Persistent",
     "slug": "skull",
     "hasPage": true
   },
   {
-    "query": "party popper",
-    "value": "Evergreen",
-    "slug": "party-popper",
+    "query": "pleading face",
+    "value": "Viral Regular",
+    "slug": "pleading-face",
+    "hasPage": true
+  },
+  {
+    "query": "beach with umbrella",
+    "value": "Seasonal Rising",
+    "slug": "beach-with-umbrella",
+    "hasPage": true
+  },
+  {
+    "query": "american flag",
+    "value": "Seasonal Spike",
+    "slug": "american-flag",
+    "hasPage": false
+  },
+  {
+    "query": "fire",
+    "value": "Evergreen Trendy",
+    "slug": "fire",
+    "hasPage": true
+  },
+  {
+    "query": "smiling face with sunglasses",
+    "value": "Seasonal High",
+    "slug": "smiling-face-with-sunglasses",
+    "hasPage": true
+  },
+  {
+    "query": "airplane",
+    "value": "Seasonal Planning",
+    "slug": "airplane",
+    "hasPage": true
+  },
+  {
+    "query": "red flag",
+    "value": "Viral Steady",
+    "slug": "red-flag",
+    "hasPage": false
+  },
+  {
+    "query": "thumbs up",
+    "value": "Evergreen Basic",
+    "slug": "thumbs-up",
+    "hasPage": true
+  },
+  {
+    "query": "flower bouquet",
+    "value": "Seasonal Gentle",
+    "slug": "flower-bouquet",
+    "hasPage": false
+  },
+  {
+    "query": "ice cream",
+    "value": "Seasonal Rising",
+    "slug": "ice-cream",
+    "hasPage": true
+  },
+  {
+    "query": "thinking face",
+    "value": "Viral Consistent",
+    "slug": "thinking-face",
+    "hasPage": true
+  },
+  {
+    "query": "hundred points",
+    "value": "Evergreen Cool",
+    "slug": "hundred-points",
+    "hasPage": true
+  },
+  {
+    "query": "hamburger",
+    "value": "Seasonal Cookout",
+    "slug": "hamburger",
+    "hasPage": true
+  },
+  {
+    "query": "sparkles",
+    "value": "Evergreen Positive",
+    "slug": "sparkles",
     "hasPage": true
   }
 ]
