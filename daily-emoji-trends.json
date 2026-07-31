@@ -1,122 +1,122 @@
 [
   {
+    "query": "rainbow flag",
+    "value": "Seasonal",
+    "slug": "rainbow-flag",
+    "hasPage": true
+  },
+  {
     "query": "graduation cap",
-    "value": "Seasonal Peak",
+    "value": "Seasonal",
     "slug": "graduation-cap",
     "hasPage": true
   },
   {
-    "query": "melting face",
-    "value": "Viral Ongoing",
-    "slug": "melting-face",
-    "hasPage": true
-  },
-  {
     "query": "sun",
-    "value": "Seasonal High",
+    "value": "Seasonal",
     "slug": "sun",
     "hasPage": true
   },
   {
-    "query": "red heart",
-    "value": "Evergreen Top",
-    "slug": "red-heart",
-    "hasPage": true
-  },
-  {
-    "query": "party popper",
-    "value": "Seasonal High",
-    "slug": "party-popper",
-    "hasPage": true
-  },
-  {
-    "query": "skull",
-    "value": "Viral Persistent",
-    "slug": "skull",
-    "hasPage": true
-  },
-  {
-    "query": "pleading face",
-    "value": "Viral Regular",
-    "slug": "pleading-face",
-    "hasPage": true
-  },
-  {
-    "query": "beach with umbrella",
-    "value": "Seasonal Rising",
-    "slug": "beach-with-umbrella",
-    "hasPage": true
-  },
-  {
-    "query": "american flag",
-    "value": "Seasonal Spike",
-    "slug": "american-flag",
-    "hasPage": false
-  },
-  {
-    "query": "fire",
-    "value": "Evergreen Trendy",
-    "slug": "fire",
-    "hasPage": true
-  },
-  {
-    "query": "smiling face with sunglasses",
-    "value": "Seasonal High",
-    "slug": "smiling-face-with-sunglasses",
-    "hasPage": true
-  },
-  {
-    "query": "airplane",
-    "value": "Seasonal Planning",
-    "slug": "airplane",
-    "hasPage": true
-  },
-  {
-    "query": "red flag",
-    "value": "Viral Steady",
-    "slug": "red-flag",
-    "hasPage": false
-  },
-  {
-    "query": "thumbs up",
-    "value": "Evergreen Basic",
-    "slug": "thumbs-up",
-    "hasPage": true
-  },
-  {
-    "query": "flower bouquet",
-    "value": "Seasonal Gentle",
-    "slug": "flower-bouquet",
-    "hasPage": false
-  },
-  {
     "query": "ice cream",
-    "value": "Seasonal Rising",
+    "value": "Seasonal",
     "slug": "ice-cream",
     "hasPage": true
   },
   {
-    "query": "thinking face",
-    "value": "Viral Consistent",
-    "slug": "thinking-face",
+    "query": "watermelon",
+    "value": "High",
+    "slug": "watermelon",
     "hasPage": true
   },
   {
-    "query": "hundred points",
-    "value": "Evergreen Cool",
-    "slug": "hundred-points",
+    "query": "melting face",
+    "value": "Viral",
+    "slug": "melting-face",
     "hasPage": true
   },
   {
-    "query": "hamburger",
-    "value": "Seasonal Cookout",
-    "slug": "hamburger",
+    "query": "fire",
+    "value": "High",
+    "slug": "fire",
+    "hasPage": true
+  },
+  {
+    "query": "skull",
+    "value": "Viral",
+    "slug": "skull",
+    "hasPage": true
+  },
+  {
+    "query": "palestine flag",
+    "value": "Viral",
+    "slug": "palestine-flag",
+    "hasPage": false
+  },
+  {
+    "query": "crying laughing",
+    "value": "Evergreen",
+    "slug": "crying-laughing",
+    "hasPage": false
+  },
+  {
+    "query": "red heart",
+    "value": "Evergreen",
+    "slug": "red-heart",
     "hasPage": true
   },
   {
     "query": "sparkles",
-    "value": "Evergreen Positive",
+    "value": "Evergreen",
     "slug": "sparkles",
+    "hasPage": true
+  },
+  {
+    "query": "pleading face",
+    "value": "High",
+    "slug": "pleading-face",
+    "hasPage": true
+  },
+  {
+    "query": "eyes",
+    "value": "High",
+    "slug": "eyes",
+    "hasPage": true
+  },
+  {
+    "query": "sweating face",
+    "value": "High",
+    "slug": "sweating-face",
+    "hasPage": false
+  },
+  {
+    "query": "beach umbrella",
+    "value": "Seasonal",
+    "slug": "beach-umbrella",
+    "hasPage": false
+  },
+  {
+    "query": "beer mug",
+    "value": "Seasonal",
+    "slug": "beer-mug",
+    "hasPage": true
+  },
+  {
+    "query": "party popper",
+    "value": "Evergreen",
+    "slug": "party-popper",
+    "hasPage": true
+  },
+  {
+    "query": "thumbs up",
+    "value": "Evergreen",
+    "slug": "thumbs-up",
+    "hasPage": true
+  },
+  {
+    "query": "robot",
+    "value": "High",
+    "slug": "robot",
     "hasPage": true
   }
 ]
