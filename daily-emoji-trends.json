@@ -1,5 +1,17 @@
 [
   {
+    "query": "shushing face",
+    "value": "Viral",
+    "slug": "shushing-face",
+    "hasPage": true
+  },
+  {
+    "query": "face with peeking eye",
+    "value": "Viral",
+    "slug": "face-with-peeking-eye",
+    "hasPage": true
+  },
+  {
     "query": "melting face",
     "value": "Viral",
     "slug": "melting-face",
@@ -12,45 +24,33 @@
     "hasPage": true
   },
   {
-    "query": "bomb",
-    "value": "Viral",
-    "slug": "bomb",
-    "hasPage": false
-  },
-  {
-    "query": "grey heart",
-    "value": "Viral",
-    "slug": "grey-heart",
-    "hasPage": true
-  },
-  {
-    "query": "robot",
-    "value": "High",
-    "slug": "robot",
-    "hasPage": true
-  },
-  {
-    "query": "sparkles",
-    "value": "High",
-    "slug": "sparkles",
-    "hasPage": true
-  },
-  {
-    "query": "crying laughing",
-    "value": "High",
-    "slug": "crying-laughing",
-    "hasPage": false
-  },
-  {
     "query": "fire",
     "value": "High",
     "slug": "fire",
     "hasPage": true
   },
   {
-    "query": "flower",
+    "query": "pleading face",
+    "value": "High",
+    "slug": "pleading-face",
+    "hasPage": true
+  },
+  {
+    "query": "grimacing face",
+    "value": "High",
+    "slug": "grimacing-face",
+    "hasPage": false
+  },
+  {
+    "query": "graduation cap",
     "value": "Seasonal",
-    "slug": "flower",
+    "slug": "graduation-cap",
+    "hasPage": true
+  },
+  {
+    "query": "bouquet",
+    "value": "Seasonal",
+    "slug": "bouquet",
     "hasPage": false
   },
   {
@@ -60,33 +60,15 @@
     "hasPage": true
   },
   {
-    "query": "graduation cap",
-    "value": "Seasonal",
-    "slug": "graduation-cap",
-    "hasPage": true
-  },
-  {
-    "query": "ice cream",
-    "value": "Seasonal",
-    "slug": "ice-cream",
-    "hasPage": true
-  },
-  {
     "query": "butterfly",
     "value": "Seasonal",
     "slug": "butterfly",
     "hasPage": true
   },
   {
-    "query": "seedling",
+    "query": "wedding rings",
     "value": "Seasonal",
-    "slug": "seedling",
-    "hasPage": true
-  },
-  {
-    "query": "grilling",
-    "value": "Seasonal",
-    "slug": "grilling",
+    "slug": "wedding-rings",
     "hasPage": false
   },
   {
@@ -108,15 +90,33 @@
     "hasPage": true
   },
   {
-    "query": "party popper",
+    "query": "crying laughing face",
     "value": "Evergreen",
+    "slug": "crying-laughing-face",
+    "hasPage": false
+  },
+  {
+    "query": "sparkles",
+    "value": "Evergreen",
+    "slug": "sparkles",
+    "hasPage": true
+  },
+  {
+    "query": "praying hands",
+    "value": "Evergreen",
+    "slug": "praying-hands",
+    "hasPage": false
+  },
+  {
+    "query": "party popper",
+    "value": "High",
     "slug": "party-popper",
     "hasPage": true
   },
   {
-    "query": "star",
-    "value": "Evergreen",
-    "slug": "star",
+    "query": "rocket",
+    "value": "High",
+    "slug": "rocket",
     "hasPage": true
   }
 ]
