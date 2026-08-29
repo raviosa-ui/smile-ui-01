@@ -12,34 +12,16 @@
     "hasPage": true
   },
   {
-    "query": "rainbow flag",
-    "value": "Viral",
-    "slug": "rainbow-flag",
+    "query": "pleading face",
+    "value": "High",
+    "slug": "pleading-face",
     "hasPage": true
   },
   {
-    "query": "heart hands",
+    "query": "crying laughing",
     "value": "High",
-    "slug": "heart-hands",
-    "hasPage": true
-  },
-  {
-    "query": "face with spiral eyes",
-    "value": "High",
-    "slug": "face-with-spiral-eyes",
-    "hasPage": true
-  },
-  {
-    "query": "shushing face",
-    "value": "High",
-    "slug": "shushing-face",
-    "hasPage": true
-  },
-  {
-    "query": "pinched fingers",
-    "value": "High",
-    "slug": "pinched-fingers",
-    "hasPage": true
+    "slug": "crying-laughing",
+    "hasPage": false
   },
   {
     "query": "fire",
@@ -48,46 +30,28 @@
     "hasPage": true
   },
   {
-    "query": "graduation cap",
+    "query": "sparkles",
     "value": "High",
-    "slug": "graduation-cap",
-    "hasPage": true
-  },
-  {
-    "query": "sun",
-    "value": "High",
-    "slug": "sun",
-    "hasPage": true
-  },
-  {
-    "query": "beach",
-    "value": "High",
-    "slug": "beach",
-    "hasPage": false
-  },
-  {
-    "query": "ice cream",
-    "value": "High",
-    "slug": "ice-cream",
-    "hasPage": true
-  },
-  {
-    "query": "wedding ring",
-    "value": "High",
-    "slug": "wedding-ring",
-    "hasPage": false
-  },
-  {
-    "query": "crying face",
-    "value": "High",
-    "slug": "crying-face",
+    "slug": "sparkles",
     "hasPage": true
   },
   {
     "query": "red heart",
-    "value": "High",
+    "value": "Evergreen",
     "slug": "red-heart",
     "hasPage": true
+  },
+  {
+    "query": "star",
+    "value": "High",
+    "slug": "star",
+    "hasPage": true
+  },
+  {
+    "query": "eye roll",
+    "value": "High",
+    "slug": "eye-roll",
+    "hasPage": false
   },
   {
     "query": "thinking face",
@@ -96,27 +60,63 @@
     "hasPage": true
   },
   {
-    "query": "face with hand over mouth",
-    "value": "High",
-    "slug": "face-with-hand-over-mouth",
+    "query": "graduation cap",
+    "value": "Seasonal",
+    "slug": "graduation-cap",
     "hasPage": true
   },
   {
+    "query": "sun",
+    "value": "Seasonal",
+    "slug": "sun",
+    "hasPage": true
+  },
+  {
+    "query": "ice cream",
+    "value": "Seasonal",
+    "slug": "ice-cream",
+    "hasPage": true
+  },
+  {
+    "query": "beach",
+    "value": "Seasonal",
+    "slug": "beach",
+    "hasPage": false
+  },
+  {
+    "query": "airplane",
+    "value": "Seasonal",
+    "slug": "airplane",
+    "hasPage": true
+  },
+  {
+    "query": "thumbs up",
+    "value": "Evergreen",
+    "slug": "thumbs-up",
+    "hasPage": true
+  },
+  {
+    "query": "folded hands",
+    "value": "Evergreen",
+    "slug": "folded-hands",
+    "hasPage": true
+  },
+  {
+    "query": "smiling face",
+    "value": "Evergreen",
+    "slug": "smiling-face",
+    "hasPage": false
+  },
+  {
     "query": "party popper",
-    "value": "Medium",
+    "value": "Evergreen",
     "slug": "party-popper",
     "hasPage": true
   },
   {
-    "query": "palm tree",
-    "value": "Medium",
-    "slug": "palm-tree",
-    "hasPage": false
-  },
-  {
-    "query": "thumbs up",
-    "value": "Medium",
-    "slug": "thumbs-up",
+    "query": "ghost",
+    "value": "High",
+    "slug": "ghost",
     "hasPage": true
   }
 ]
