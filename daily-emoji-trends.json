@@ -1,15 +1,9 @@
 [
   {
-    "query": "rainbow flag",
-    "value": "Seasonal",
-    "slug": "rainbow-flag",
-    "hasPage": true
-  },
-  {
-    "query": "sun",
-    "value": "Seasonal",
-    "slug": "sun",
-    "hasPage": true
+    "query": "pride flag",
+    "value": "Viral",
+    "slug": "pride-flag",
+    "hasPage": false
   },
   {
     "query": "melting face",
@@ -18,34 +12,58 @@
     "hasPage": true
   },
   {
-    "query": "skull",
+    "query": "fire",
     "value": "Viral",
+    "slug": "fire",
+    "hasPage": true
+  },
+  {
+    "query": "heart hands",
+    "value": "Viral",
+    "slug": "heart-hands",
+    "hasPage": true
+  },
+  {
+    "query": "summer",
+    "value": "High",
+    "slug": "summer",
+    "hasPage": false
+  },
+  {
+    "query": "skull",
+    "value": "High",
     "slug": "skull",
     "hasPage": true
   },
   {
-    "query": "graduation cap",
-    "value": "Seasonal",
-    "slug": "graduation-cap",
-    "hasPage": true
-  },
-  {
-    "query": "face with tears of joy",
-    "value": "Evergreen",
-    "slug": "face-with-tears-of-joy",
-    "hasPage": true
-  },
-  {
     "query": "red heart",
-    "value": "Evergreen",
+    "value": "High",
     "slug": "red-heart",
     "hasPage": true
   },
   {
-    "query": "crying face",
+    "query": "crying laughing",
     "value": "High",
-    "slug": "crying-face",
+    "slug": "crying-laughing",
+    "hasPage": false
+  },
+  {
+    "query": "pleading face",
+    "value": "High",
+    "slug": "pleading-face",
     "hasPage": true
+  },
+  {
+    "query": "sun",
+    "value": "High",
+    "slug": "sun",
+    "hasPage": true
+  },
+  {
+    "query": "beach",
+    "value": "High",
+    "slug": "beach",
+    "hasPage": false
   },
   {
     "query": "sparkles",
@@ -54,69 +72,51 @@
     "hasPage": true
   },
   {
-    "query": "beach",
-    "value": "Seasonal",
-    "slug": "beach",
-    "hasPage": false
-  },
-  {
-    "query": "ice cream",
-    "value": "Seasonal",
-    "slug": "ice-cream",
-    "hasPage": true
-  },
-  {
-    "query": "eyes",
-    "value": "Viral",
-    "slug": "eyes",
-    "hasPage": true
-  },
-  {
-    "query": "pleading face",
-    "value": "Viral",
-    "slug": "pleading-face",
-    "hasPage": true
-  },
-  {
-    "query": "thumbs up",
-    "value": "Evergreen",
-    "slug": "thumbs-up",
-    "hasPage": true
-  },
-  {
-    "query": "sweat smile",
+    "query": "thinking face",
     "value": "High",
-    "slug": "sweat-smile",
-    "hasPage": false
-  },
-  {
-    "query": "partying face",
-    "value": "High",
-    "slug": "partying-face",
+    "slug": "thinking-face",
     "hasPage": true
   },
   {
-    "query": "family",
-    "value": "Seasonal",
-    "slug": "family",
+    "query": "loudly crying face",
+    "value": "High",
+    "slug": "loudly-crying-face",
+    "hasPage": true
+  },
+  {
+    "query": "rainbow",
+    "value": "High",
+    "slug": "rainbow",
+    "hasPage": true
+  },
+  {
+    "query": "graduation cap",
+    "value": "Medium",
+    "slug": "graduation-cap",
     "hasPage": true
   },
   {
     "query": "watermelon",
-    "value": "Seasonal",
+    "value": "Medium",
     "slug": "watermelon",
     "hasPage": true
   },
   {
-    "query": "ocean wave",
-    "value": "Seasonal",
-    "slug": "ocean-wave",
+    "query": "strawberry",
+    "value": "Medium",
+    "slug": "strawberry",
+    "hasPage": true
+  },
+  {
+    "query": "clown",
+    "value": "Medium",
+    "slug": "clown",
     "hasPage": false
   },
   {
-    "query": "sunglasses",
-    "value": "High",
-    "slug": "sunglasses",
+    "query": "shushing face",
+    "value": "Medium",
+    "slug": "shushing-face",
     "hasPage": true
   }
 ]
