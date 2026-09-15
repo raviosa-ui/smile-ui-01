@@ -12,10 +12,40 @@
     "hasPage": true
   },
   {
-    "query": "face holding back tears",
+    "query": "shaking face",
     "value": "Viral",
-    "slug": "face-holding-back-tears",
+    "slug": "shaking-face",
     "hasPage": true
+  },
+  {
+    "query": "pink heart",
+    "value": "Viral",
+    "slug": "pink-heart",
+    "hasPage": true
+  },
+  {
+    "query": "eyes",
+    "value": "High",
+    "slug": "eyes",
+    "hasPage": true
+  },
+  {
+    "query": "nail polish",
+    "value": "High",
+    "slug": "nail-polish",
+    "hasPage": true
+  },
+  {
+    "query": "fire",
+    "value": "High",
+    "slug": "fire",
+    "hasPage": true
+  },
+  {
+    "query": "laughing crying",
+    "value": "High",
+    "slug": "laughing-crying",
+    "hasPage": false
   },
   {
     "query": "rainbow flag",
@@ -36,9 +66,9 @@
     "hasPage": false
   },
   {
-    "query": "ice cream",
+    "query": "graduation cap",
     "value": "Seasonal",
-    "slug": "ice-cream",
+    "slug": "graduation-cap",
     "hasPage": true
   },
   {
@@ -48,39 +78,15 @@
     "hasPage": true
   },
   {
-    "query": "graduation cap",
+    "query": "ice cream",
     "value": "Seasonal",
-    "slug": "graduation-cap",
-    "hasPage": true
-  },
-  {
-    "query": "sparkles",
-    "value": "High",
-    "slug": "sparkles",
-    "hasPage": true
-  },
-  {
-    "query": "exploding head",
-    "value": "High",
-    "slug": "exploding-head",
+    "slug": "ice-cream",
     "hasPage": true
   },
   {
     "query": "red heart",
     "value": "Evergreen",
     "slug": "red-heart",
-    "hasPage": true
-  },
-  {
-    "query": "face with tears of joy",
-    "value": "Evergreen",
-    "slug": "face-with-tears-of-joy",
-    "hasPage": true
-  },
-  {
-    "query": "fire",
-    "value": "Evergreen",
-    "slug": "fire",
     "hasPage": true
   },
   {
@@ -96,15 +102,15 @@
     "hasPage": true
   },
   {
-    "query": "rolling on the floor laughing",
+    "query": "thinking face",
     "value": "Evergreen",
-    "slug": "rolling-on-the-floor-laughing",
+    "slug": "thinking-face",
     "hasPage": true
   },
   {
-    "query": "smiling face with sunglasses",
+    "query": "sparkles",
     "value": "Evergreen",
-    "slug": "smiling-face-with-sunglasses",
+    "slug": "sparkles",
     "hasPage": true
   },
   {
@@ -112,11 +118,5 @@
     "value": "Evergreen",
     "slug": "party-popper",
     "hasPage": true
-  },
-  {
-    "query": "check mark",
-    "value": "Evergreen",
-    "slug": "check-mark",
-    "hasPage": false
   }
 ]
