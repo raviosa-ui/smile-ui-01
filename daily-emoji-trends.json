@@ -1,9 +1,15 @@
 [
   {
-    "query": "melting face",
+    "query": "red flag",
     "value": "Viral",
-    "slug": "melting-face",
-    "hasPage": true
+    "slug": "red-flag",
+    "hasPage": false
+  },
+  {
+    "query": "blue flag",
+    "value": "Viral",
+    "slug": "blue-flag",
+    "hasPage": false
   },
   {
     "query": "pleading face",
@@ -12,57 +18,39 @@
     "hasPage": true
   },
   {
-    "query": "skull",
-    "value": "Viral",
-    "slug": "skull",
-    "hasPage": true
-  },
-  {
-    "query": "eyes",
-    "value": "Viral",
-    "slug": "eyes",
-    "hasPage": true
-  },
-  {
-    "query": "shrug",
+    "query": "grimacing face",
     "value": "High",
-    "slug": "shrug",
+    "slug": "grimacing-face",
+    "hasPage": true
+  },
+  {
+    "query": "clown",
+    "value": "Viral",
+    "slug": "clown",
     "hasPage": false
   },
   {
-    "query": "exploding head",
+    "query": "dotted line face",
+    "value": "Viral",
+    "slug": "dotted-line-face",
+    "hasPage": true
+  },
+  {
+    "query": "side eye",
     "value": "High",
-    "slug": "exploding-head",
+    "slug": "side-eye",
+    "hasPage": false
+  },
+  {
+    "query": "melting face",
+    "value": "High",
+    "slug": "melting-face",
     "hasPage": true
   },
   {
-    "query": "face with tears of joy",
-    "value": "Evergreen",
-    "slug": "face-with-tears-of-joy",
-    "hasPage": true
-  },
-  {
-    "query": "rainbow flag",
+    "query": "flower bouquet",
     "value": "Seasonal",
-    "slug": "rainbow-flag",
-    "hasPage": true
-  },
-  {
-    "query": "sun",
-    "value": "Seasonal",
-    "slug": "sun",
-    "hasPage": true
-  },
-  {
-    "query": "ice cream",
-    "value": "Seasonal",
-    "slug": "ice-cream",
-    "hasPage": true
-  },
-  {
-    "query": "beach",
-    "value": "Seasonal",
-    "slug": "beach",
+    "slug": "flower-bouquet",
     "hasPage": false
   },
   {
@@ -72,21 +60,39 @@
     "hasPage": true
   },
   {
-    "query": "grill",
+    "query": "sun",
     "value": "Seasonal",
-    "slug": "grill",
+    "slug": "sun",
+    "hasPage": true
+  },
+  {
+    "query": "taco",
+    "value": "Seasonal",
+    "slug": "taco",
+    "hasPage": true
+  },
+  {
+    "query": "united states flag",
+    "value": "Seasonal",
+    "slug": "united-states-flag",
     "hasPage": false
   },
   {
-    "query": "wedding ring",
+    "query": "brain",
     "value": "Seasonal",
-    "slug": "wedding-ring",
-    "hasPage": false
+    "slug": "brain",
+    "hasPage": true
   },
   {
     "query": "red heart",
     "value": "Evergreen",
     "slug": "red-heart",
+    "hasPage": true
+  },
+  {
+    "query": "face with tears of joy",
+    "value": "Evergreen",
+    "slug": "face-with-tears-of-joy",
     "hasPage": true
   },
   {
@@ -96,27 +102,21 @@
     "hasPage": true
   },
   {
+    "query": "sparkles",
+    "value": "Evergreen",
+    "slug": "sparkles",
+    "hasPage": true
+  },
+  {
     "query": "thinking face",
     "value": "Evergreen",
     "slug": "thinking-face",
     "hasPage": true
   },
   {
-    "query": "sparkling heart",
-    "value": "High",
-    "slug": "sparkling-heart",
-    "hasPage": true
-  },
-  {
-    "query": "thumbs up",
+    "query": "party popper",
     "value": "Evergreen",
-    "slug": "thumbs-up",
-    "hasPage": true
-  },
-  {
-    "query": "clapping hands",
-    "value": "Evergreen",
-    "slug": "clapping-hands",
+    "slug": "party-popper",
     "hasPage": true
   }
 ]
