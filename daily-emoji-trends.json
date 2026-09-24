@@ -1,14 +1,26 @@
 [
   {
-    "query": "red flag",
-    "value": "Viral",
-    "slug": "red-flag",
-    "hasPage": false
+    "query": "melting face",
+    "value": "High",
+    "slug": "melting-face",
+    "hasPage": true
   },
   {
-    "query": "blue flag",
+    "query": "shaking face",
     "value": "Viral",
-    "slug": "blue-flag",
+    "slug": "shaking-face",
+    "hasPage": true
+  },
+  {
+    "query": "skull",
+    "value": "Viral",
+    "slug": "skull",
+    "hasPage": true
+  },
+  {
+    "query": "tears of joy",
+    "value": "Evergreen",
+    "slug": "tears-of-joy",
     "hasPage": false
   },
   {
@@ -18,45 +30,39 @@
     "hasPage": true
   },
   {
-    "query": "grimacing face",
+    "query": "face with hand over mouth",
     "value": "High",
-    "slug": "grimacing-face",
+    "slug": "face-with-hand-over-mouth",
     "hasPage": true
   },
   {
-    "query": "clown",
+    "query": "face with symbols on mouth",
     "value": "Viral",
-    "slug": "clown",
-    "hasPage": false
+    "slug": "face-with-symbols-on-mouth",
+    "hasPage": true
   },
   {
-    "query": "dotted line face",
+    "query": "partying face",
+    "value": "High",
+    "slug": "partying-face",
+    "hasPage": true
+  },
+  {
+    "query": "finger heart",
     "value": "Viral",
-    "slug": "dotted-line-face",
+    "slug": "finger-heart",
     "hasPage": true
-  },
-  {
-    "query": "side eye",
-    "value": "High",
-    "slug": "side-eye",
-    "hasPage": false
-  },
-  {
-    "query": "melting face",
-    "value": "High",
-    "slug": "melting-face",
-    "hasPage": true
-  },
-  {
-    "query": "flower bouquet",
-    "value": "Seasonal",
-    "slug": "flower-bouquet",
-    "hasPage": false
   },
   {
     "query": "graduation cap",
     "value": "Seasonal",
     "slug": "graduation-cap",
+    "hasPage": true
+  },
+  {
+    "query": "sunflower",
+    "value": "Seasonal",
+    "slug": "sunflower",
     "hasPage": true
   },
   {
@@ -66,21 +72,21 @@
     "hasPage": true
   },
   {
-    "query": "taco",
+    "query": "strawberry",
     "value": "Seasonal",
-    "slug": "taco",
+    "slug": "strawberry",
     "hasPage": true
   },
   {
-    "query": "united states flag",
+    "query": "flower bouquet",
     "value": "Seasonal",
-    "slug": "united-states-flag",
+    "slug": "flower-bouquet",
     "hasPage": false
   },
   {
-    "query": "brain",
-    "value": "Seasonal",
-    "slug": "brain",
+    "query": "sparkles",
+    "value": "High",
+    "slug": "sparkles",
     "hasPage": true
   },
   {
@@ -90,9 +96,9 @@
     "hasPage": true
   },
   {
-    "query": "face with tears of joy",
+    "query": "thumbs up",
     "value": "Evergreen",
-    "slug": "face-with-tears-of-joy",
+    "slug": "thumbs-up",
     "hasPage": true
   },
   {
@@ -102,21 +108,15 @@
     "hasPage": true
   },
   {
-    "query": "sparkles",
+    "query": "clapping hands",
     "value": "Evergreen",
-    "slug": "sparkles",
+    "slug": "clapping-hands",
     "hasPage": true
   },
   {
     "query": "thinking face",
     "value": "Evergreen",
     "slug": "thinking-face",
-    "hasPage": true
-  },
-  {
-    "query": "party popper",
-    "value": "Evergreen",
-    "slug": "party-popper",
     "hasPage": true
   }
 ]
