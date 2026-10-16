@@ -1,83 +1,5 @@
 [
   {
-    "query": "the tortured poets department",
-    "value": "Viral",
-    "slug": "the-tortured-poets-department",
-    "hasPage": false
-  },
-  {
-    "query": "crying face",
-    "value": "Viral",
-    "slug": "crying-face",
-    "hasPage": true
-  },
-  {
-    "query": "robot",
-    "value": "High",
-    "slug": "robot",
-    "hasPage": true
-  },
-  {
-    "query": "basketball",
-    "value": "High",
-    "slug": "basketball",
-    "hasPage": false
-  },
-  {
-    "query": "popcorn",
-    "value": "High",
-    "slug": "popcorn",
-    "hasPage": true
-  },
-  {
-    "query": "money bag",
-    "value": "High",
-    "slug": "money-bag",
-    "hasPage": true
-  },
-  {
-    "query": "fire",
-    "value": "High",
-    "slug": "fire",
-    "hasPage": true
-  },
-  {
-    "query": "graduation cap",
-    "value": "Seasonal",
-    "slug": "graduation-cap",
-    "hasPage": true
-  },
-  {
-    "query": "bouquet",
-    "value": "Seasonal",
-    "slug": "bouquet",
-    "hasPage": false
-  },
-  {
-    "query": "sun",
-    "value": "Seasonal",
-    "slug": "sun",
-    "hasPage": true
-  },
-  {
-    "query": "beach",
-    "value": "Seasonal",
-    "slug": "beach",
-    "hasPage": false
-  },
-  {
-    "query": "flower",
-    "value": "Seasonal",
-    "slug": "flower",
-    "hasPage": false
-  },
-  {
-    "query": "american flag",
-    "value": "Seasonal",
-    "slug": "american-flag",
-    "hasPage": false
-  },
-  {
     "query": "red heart",
     "value": "Evergreen",
     "slug": "red-heart",
@@ -90,33 +12,111 @@
     "hasPage": true
   },
   {
-    "query": "sparkles",
+    "query": "thinking face",
     "value": "Evergreen",
+    "slug": "thinking-face",
+    "hasPage": true
+  },
+  {
+    "query": "fire",
+    "value": "Evergreen",
+    "slug": "fire",
+    "hasPage": true
+  },
+  {
+    "query": "sparkles",
+    "value": "High",
     "slug": "sparkles",
+    "hasPage": true
+  },
+  {
+    "query": "melting face",
+    "value": "Viral",
+    "slug": "melting-face",
+    "hasPage": true
+  },
+  {
+    "query": "pleading face",
+    "value": "High",
+    "slug": "pleading-face",
+    "hasPage": true
+  },
+  {
+    "query": "graduation cap",
+    "value": "Seasonal",
+    "slug": "graduation-cap",
+    "hasPage": true
+  },
+  {
+    "query": "sun",
+    "value": "Seasonal",
+    "slug": "sun",
+    "hasPage": true
+  },
+  {
+    "query": "ice cream",
+    "value": "Seasonal",
+    "slug": "ice-cream",
+    "hasPage": true
+  },
+  {
+    "query": "rainbow flag",
+    "value": "Seasonal",
+    "slug": "rainbow-flag",
+    "hasPage": true
+  },
+  {
+    "query": "rocket",
+    "value": "Trending",
+    "slug": "rocket",
+    "hasPage": true
+  },
+  {
+    "query": "robot",
+    "value": "Trending",
+    "slug": "robot",
+    "hasPage": true
+  },
+  {
+    "query": "skull",
+    "value": "Viral",
+    "slug": "skull",
+    "hasPage": true
+  },
+  {
+    "query": "party popper",
+    "value": "High",
+    "slug": "party-popper",
+    "hasPage": true
+  },
+  {
+    "query": "beach with umbrella",
+    "value": "Seasonal",
+    "slug": "beach-with-umbrella",
+    "hasPage": true
+  },
+  {
+    "query": "money bag",
+    "value": "Evergreen",
+    "slug": "money-bag",
+    "hasPage": true
+  },
+  {
+    "query": "black heart",
+    "value": "Evergreen",
+    "slug": "black-heart",
+    "hasPage": true
+  },
+  {
+    "query": "microphone",
+    "value": "Trending",
+    "slug": "microphone",
     "hasPage": true
   },
   {
     "query": "thumbs up",
     "value": "Evergreen",
     "slug": "thumbs-up",
-    "hasPage": true
-  },
-  {
-    "query": "party popper",
-    "value": "Evergreen",
-    "slug": "party-popper",
-    "hasPage": true
-  },
-  {
-    "query": "melting face",
-    "value": "High",
-    "slug": "melting-face",
-    "hasPage": true
-  },
-  {
-    "query": "skull",
-    "value": "High",
-    "slug": "skull",
     "hasPage": true
   }
 ]
