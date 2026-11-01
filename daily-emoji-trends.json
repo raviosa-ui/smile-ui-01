@@ -6,15 +6,9 @@
     "hasPage": true
   },
   {
-    "query": "crying laughing",
-    "value": "High",
-    "slug": "crying-laughing",
-    "hasPage": false
-  },
-  {
-    "query": "red heart",
-    "value": "High",
-    "slug": "red-heart",
+    "query": "pleading face",
+    "value": "Viral",
+    "slug": "pleading-face",
     "hasPage": true
   },
   {
@@ -24,9 +18,9 @@
     "hasPage": true
   },
   {
-    "query": "fire",
-    "value": "High",
-    "slug": "fire",
+    "query": "rainbow flag",
+    "value": "Viral",
+    "slug": "rainbow-flag",
     "hasPage": true
   },
   {
@@ -48,75 +42,81 @@
     "hasPage": true
   },
   {
+    "query": "red heart",
+    "value": "High",
+    "slug": "red-heart",
+    "hasPage": true
+  },
+  {
+    "query": "face with tears of joy",
+    "value": "High",
+    "slug": "face-with-tears-of-joy",
+    "hasPage": true
+  },
+  {
+    "query": "fire",
+    "value": "High",
+    "slug": "fire",
+    "hasPage": true
+  },
+  {
     "query": "thinking face",
     "value": "High",
     "slug": "thinking-face",
     "hasPage": true
   },
   {
-    "query": "pleading face",
-    "value": "Viral",
-    "slug": "pleading-face",
+    "query": "eyes",
+    "value": "High",
+    "slug": "eyes",
     "hasPage": true
   },
   {
-    "query": "sparkles",
+    "query": "smiling face with hearts",
     "value": "High",
-    "slug": "sparkles",
-    "hasPage": true
-  },
-  {
-    "query": "flower bouquet",
-    "value": "Medium",
-    "slug": "flower-bouquet",
-    "hasPage": false
-  },
-  {
-    "query": "ice cream",
-    "value": "High",
-    "slug": "ice-cream",
-    "hasPage": true
-  },
-  {
-    "query": "travel",
-    "value": "High",
-    "slug": "travel",
-    "hasPage": false
-  },
-  {
-    "query": "star eyes",
-    "value": "High",
-    "slug": "star-eyes",
-    "hasPage": false
-  },
-  {
-    "query": "shaking face",
-    "value": "High",
-    "slug": "shaking-face",
-    "hasPage": true
-  },
-  {
-    "query": "pink heart",
-    "value": "High",
-    "slug": "pink-heart",
+    "slug": "smiling-face-with-hearts",
     "hasPage": true
   },
   {
     "query": "thumbs up",
-    "value": "Medium",
+    "value": "High",
     "slug": "thumbs-up",
     "hasPage": true
   },
   {
-    "query": "money bag",
+    "query": "money mouth face",
+    "value": "High",
+    "slug": "money-mouth-face",
+    "hasPage": false
+  },
+  {
+    "query": "sparkles",
     "value": "Medium",
-    "slug": "money-bag",
+    "slug": "sparkles",
     "hasPage": true
   },
   {
-    "query": "ghost",
+    "query": "pinched fingers",
     "value": "Medium",
-    "slug": "ghost",
+    "slug": "pinched-fingers",
+    "hasPage": true
+  },
+  {
+    "query": "cocktail",
+    "value": "Medium",
+    "slug": "cocktail",
+    "hasPage": false
+  },
+  {
+    "query": "clapping hands",
+    "value": "Medium",
+    "slug": "clapping-hands",
+    "hasPage": true
+  },
+  {
+    "query": "partying face",
+    "value": "Medium",
+    "slug": "partying-face",
     "hasPage": true
   }
 ]
