@@ -1,75 +1,15 @@
 [
   {
     "query": "melting face",
-    "value": "Viral",
+    "value": "High",
     "slug": "melting-face",
     "hasPage": true
   },
   {
     "query": "skull",
-    "value": "Viral",
+    "value": "High",
     "slug": "skull",
     "hasPage": true
-  },
-  {
-    "query": "rizz",
-    "value": "Viral",
-    "slug": "rizz",
-    "hasPage": false
-  },
-  {
-    "query": "shushing face",
-    "value": "Viral",
-    "slug": "shushing-face",
-    "hasPage": true
-  },
-  {
-    "query": "silly face",
-    "value": "Viral",
-    "slug": "silly-face",
-    "hasPage": false
-  },
-  {
-    "query": "graduation cap",
-    "value": "High",
-    "slug": "graduation-cap",
-    "hasPage": true
-  },
-  {
-    "query": "sun",
-    "value": "High",
-    "slug": "sun",
-    "hasPage": true
-  },
-  {
-    "query": "flower",
-    "value": "High",
-    "slug": "flower",
-    "hasPage": false
-  },
-  {
-    "query": "butterfly",
-    "value": "High",
-    "slug": "butterfly",
-    "hasPage": true
-  },
-  {
-    "query": "picnic basket",
-    "value": "High",
-    "slug": "picnic-basket",
-    "hasPage": false
-  },
-  {
-    "query": "grilling",
-    "value": "High",
-    "slug": "grilling",
-    "hasPage": false
-  },
-  {
-    "query": "tulip",
-    "value": "High",
-    "slug": "tulip",
-    "hasPage": false
   },
   {
     "query": "red heart",
@@ -78,10 +18,10 @@
     "hasPage": true
   },
   {
-    "query": "crying laughing",
+    "query": "crying face",
     "value": "High",
-    "slug": "crying-laughing",
-    "hasPage": false
+    "slug": "crying-face",
+    "hasPage": true
   },
   {
     "query": "fire",
@@ -90,21 +30,15 @@
     "hasPage": true
   },
   {
-    "query": "thumbs up",
-    "value": "High",
-    "slug": "thumbs-up",
-    "hasPage": true
-  },
-  {
-    "query": "sparkle",
-    "value": "High",
-    "slug": "sparkle",
+    "query": "hands forming heart",
+    "value": "Viral",
+    "slug": "hands-forming-heart",
     "hasPage": false
   },
   {
-    "query": "folded hands",
-    "value": "High",
-    "slug": "folded-hands",
+    "query": "saluting face",
+    "value": "Medium",
+    "slug": "saluting-face",
     "hasPage": true
   },
   {
@@ -114,9 +48,75 @@
     "hasPage": true
   },
   {
-    "query": "money bag",
+    "query": "sun",
     "value": "High",
-    "slug": "money-bag",
+    "slug": "sun",
+    "hasPage": true
+  },
+  {
+    "query": "ice cream",
+    "value": "High",
+    "slug": "ice-cream",
+    "hasPage": true
+  },
+  {
+    "query": "graduation cap",
+    "value": "High",
+    "slug": "graduation-cap",
+    "hasPage": true
+  },
+  {
+    "query": "beach",
+    "value": "High",
+    "slug": "beach",
+    "hasPage": false
+  },
+  {
+    "query": "thinking face",
+    "value": "High",
+    "slug": "thinking-face",
+    "hasPage": true
+  },
+  {
+    "query": "sparkles",
+    "value": "High",
+    "slug": "sparkles",
+    "hasPage": true
+  },
+  {
+    "query": "eyes",
+    "value": "High",
+    "slug": "eyes",
+    "hasPage": true
+  },
+  {
+    "query": "hundred points",
+    "value": "High",
+    "slug": "hundred-points",
+    "hasPage": true
+  },
+  {
+    "query": "devil",
+    "value": "Medium",
+    "slug": "devil",
+    "hasPage": false
+  },
+  {
+    "query": "shaking face",
+    "value": "Medium",
+    "slug": "shaking-face",
+    "hasPage": true
+  },
+  {
+    "query": "moai",
+    "value": "Viral",
+    "slug": "moai",
+    "hasPage": true
+  },
+  {
+    "query": "airplane",
+    "value": "High",
+    "slug": "airplane",
     "hasPage": true
   }
 ]
