@@ -1,56 +1,32 @@
 [
   {
-    "query": "melting face",
-    "value": "High",
-    "slug": "melting-face",
+    "query": "hot face",
+    "value": "Viral",
+    "slug": "hot-face",
     "hasPage": true
   },
   {
-    "query": "skull",
+    "query": "quill",
     "value": "Viral",
-    "slug": "skull",
-    "hasPage": true
-  },
-  {
-    "query": "shy face",
-    "value": "Viral",
-    "slug": "shy-face",
+    "slug": "quill",
     "hasPage": false
   },
   {
-    "query": "pleading face",
+    "query": "black heart",
     "value": "Viral",
-    "slug": "pleading-face",
+    "slug": "black-heart",
     "hasPage": true
   },
   {
-    "query": "smiling face with tear",
+    "query": "brain",
     "value": "Viral",
-    "slug": "smiling-face-with-tear",
+    "slug": "brain",
     "hasPage": true
   },
   {
-    "query": "face with peeking eye",
+    "query": "grimacing face",
     "value": "Viral",
-    "slug": "face-with-peeking-eye",
-    "hasPage": true
-  },
-  {
-    "query": "saluting face",
-    "value": "High",
-    "slug": "saluting-face",
-    "hasPage": true
-  },
-  {
-    "query": "clown face",
-    "value": "Viral",
-    "slug": "clown-face",
-    "hasPage": true
-  },
-  {
-    "query": "rainbow flag",
-    "value": "High",
-    "slug": "rainbow-flag",
+    "slug": "grimacing-face",
     "hasPage": true
   },
   {
@@ -66,10 +42,34 @@
     "hasPage": true
   },
   {
+    "query": "palm tree",
+    "value": "High",
+    "slug": "palm-tree",
+    "hasPage": false
+  },
+  {
     "query": "graduation cap",
     "value": "High",
     "slug": "graduation-cap",
     "hasPage": true
+  },
+  {
+    "query": "rainbow flag",
+    "value": "High",
+    "slug": "rainbow-flag",
+    "hasPage": true
+  },
+  {
+    "query": "watermelon",
+    "value": "High",
+    "slug": "watermelon",
+    "hasPage": true
+  },
+  {
+    "query": "sunglasses face",
+    "value": "High",
+    "slug": "sunglasses-face",
+    "hasPage": false
   },
   {
     "query": "red heart",
@@ -78,15 +78,9 @@
     "hasPage": true
   },
   {
-    "query": "thumbs up",
+    "query": "face with tears of joy",
     "value": "High",
-    "slug": "thumbs-up",
-    "hasPage": true
-  },
-  {
-    "query": "sparkles",
-    "value": "High",
-    "slug": "sparkles",
+    "slug": "face-with-tears-of-joy",
     "hasPage": true
   },
   {
@@ -96,27 +90,33 @@
     "hasPage": true
   },
   {
-    "query": "party popper",
-    "value": "High",
-    "slug": "party-popper",
-    "hasPage": true
-  },
-  {
     "query": "thinking face",
     "value": "High",
     "slug": "thinking-face",
     "hasPage": true
   },
   {
-    "query": "crying laughing face",
+    "query": "partying face",
     "value": "High",
-    "slug": "crying-laughing-face",
-    "hasPage": false
+    "slug": "partying-face",
+    "hasPage": true
   },
   {
-    "query": "beach",
+    "query": "sparkles",
     "value": "High",
-    "slug": "beach",
-    "hasPage": false
+    "slug": "sparkles",
+    "hasPage": true
+  },
+  {
+    "query": "skull",
+    "value": "High",
+    "slug": "skull",
+    "hasPage": true
+  },
+  {
+    "query": "money bag",
+    "value": "High",
+    "slug": "money-bag",
+    "hasPage": true
   }
 ]
