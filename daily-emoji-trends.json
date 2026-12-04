@@ -25,14 +25,8 @@
   },
   {
     "query": "melting face",
-    "value": "Viral",
+    "value": "High",
     "slug": "melting-face",
-    "hasPage": true
-  },
-  {
-    "query": "clown face",
-    "value": "Viral",
-    "slug": "clown-face",
     "hasPage": true
   },
   {
@@ -42,32 +36,32 @@
     "hasPage": true
   },
   {
-    "query": "rolling on the floor laughing",
-    "value": "Evergreen",
-    "slug": "rolling-on-the-floor-laughing",
-    "hasPage": true
-  },
-  {
-    "query": "folded hands",
-    "value": "High",
-    "slug": "folded-hands",
-    "hasPage": true
-  },
-  {
-    "query": "thinking face",
-    "value": "High",
-    "slug": "thinking-face",
-    "hasPage": true
-  },
-  {
     "query": "pleading face",
     "value": "Viral",
     "slug": "pleading-face",
     "hasPage": true
   },
   {
-    "query": "sparkling heart",
+    "query": "clown face",
     "value": "High",
+    "slug": "clown-face",
+    "hasPage": true
+  },
+  {
+    "query": "folded hands",
+    "value": "Evergreen",
+    "slug": "folded-hands",
+    "hasPage": true
+  },
+  {
+    "query": "party popper",
+    "value": "Seasonal",
+    "slug": "party-popper",
+    "hasPage": true
+  },
+  {
+    "query": "sparkling heart",
+    "value": "Evergreen",
     "slug": "sparkling-heart",
     "hasPage": true
   },
@@ -78,45 +72,51 @@
     "hasPage": true
   },
   {
+    "query": "shrugging face",
+    "value": "Evergreen",
+    "slug": "shrugging-face",
+    "hasPage": false
+  },
+  {
+    "query": "face holding back tears",
+    "value": "Viral",
+    "slug": "face-holding-back-tears",
+    "hasPage": true
+  },
+  {
     "query": "hundred points",
     "value": "High",
     "slug": "hundred-points",
     "hasPage": true
   },
   {
-    "query": "party popper",
+    "query": "cherry blossom",
     "value": "Seasonal",
-    "slug": "party-popper",
+    "slug": "cherry-blossom",
     "hasPage": true
   },
   {
-    "query": "wrapped gift",
+    "query": "seedling",
     "value": "Seasonal",
-    "slug": "wrapped-gift",
+    "slug": "seedling",
     "hasPage": true
   },
   {
-    "query": "christmas tree",
+    "query": "sunflower",
     "value": "Seasonal",
-    "slug": "christmas-tree",
-    "hasPage": false
-  },
-  {
-    "query": "snowman",
-    "value": "Seasonal",
-    "slug": "snowman",
+    "slug": "sunflower",
     "hasPage": true
   },
   {
-    "query": "snowflake",
-    "value": "Seasonal",
-    "slug": "snowflake",
+    "query": "loudly crying face",
+    "value": "Evergreen",
+    "slug": "loudly-crying-face",
     "hasPage": true
   },
   {
-    "query": "smiling face with hearts",
-    "value": "High",
-    "slug": "smiling-face-with-hearts",
+    "query": "drooling face",
+    "value": "Viral",
+    "slug": "drooling-face",
     "hasPage": true
   }
 ]
