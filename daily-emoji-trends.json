@@ -30,33 +30,27 @@
     "hasPage": true
   },
   {
+    "query": "face with tears of joy",
+    "value": "Evergreen",
+    "slug": "face-with-tears-of-joy",
+    "hasPage": true
+  },
+  {
     "query": "pleading face",
     "value": "High",
     "slug": "pleading-face",
     "hasPage": true
   },
   {
-    "query": "rolling on the floor laughing",
-    "value": "Evergreen",
-    "slug": "rolling-on-the-floor-laughing",
+    "query": "eyes",
+    "value": "High",
+    "slug": "eyes",
     "hasPage": true
   },
   {
     "query": "folded hands",
-    "value": "High",
+    "value": "Evergreen",
     "slug": "folded-hands",
-    "hasPage": true
-  },
-  {
-    "query": "smiling face with hearts",
-    "value": "High",
-    "slug": "smiling-face-with-hearts",
-    "hasPage": true
-  },
-  {
-    "query": "clown face",
-    "value": "Viral",
-    "slug": "clown-face",
     "hasPage": true
   },
   {
@@ -66,33 +60,9 @@
     "hasPage": true
   },
   {
-    "query": "christmas tree",
+    "query": "clinking glasses",
     "value": "Seasonal",
-    "slug": "christmas-tree",
-    "hasPage": false
-  },
-  {
-    "query": "santa claus",
-    "value": "Seasonal",
-    "slug": "santa-claus",
-    "hasPage": false
-  },
-  {
-    "query": "wrapped gift",
-    "value": "Seasonal",
-    "slug": "wrapped-gift",
-    "hasPage": true
-  },
-  {
-    "query": "snowman without snow",
-    "value": "Seasonal",
-    "slug": "snowman-without-snow",
-    "hasPage": false
-  },
-  {
-    "query": "snowflake",
-    "value": "Seasonal",
-    "slug": "snowflake",
+    "slug": "clinking-glasses",
     "hasPage": true
   },
   {
@@ -102,21 +72,51 @@
     "hasPage": true
   },
   {
+    "query": "shrugging",
+    "value": "High",
+    "slug": "shrugging",
+    "hasPage": false
+  },
+  {
+    "query": "face holding back tears",
+    "value": "Viral",
+    "slug": "face-holding-back-tears",
+    "hasPage": true
+  },
+  {
+    "query": "clown face",
+    "value": "Viral",
+    "slug": "clown-face",
+    "hasPage": true
+  },
+  {
+    "query": "hundred points",
+    "value": "High",
+    "slug": "hundred-points",
+    "hasPage": true
+  },
+  {
+    "query": "grinning squinting face",
+    "value": "High",
+    "slug": "grinning-squinting-face",
+    "hasPage": false
+  },
+  {
     "query": "drooling face",
     "value": "Viral",
     "slug": "drooling-face",
     "hasPage": true
   },
   {
-    "query": "shrugging",
-    "value": "Evergreen",
-    "slug": "shrugging",
-    "hasPage": false
+    "query": "star struck",
+    "value": "High",
+    "slug": "star-struck",
+    "hasPage": true
   },
   {
-    "query": "face with peeking eye",
-    "value": "High",
-    "slug": "face-with-peeking-eye",
+    "query": "ghost",
+    "value": "Evergreen",
+    "slug": "ghost",
     "hasPage": true
   }
 ]
