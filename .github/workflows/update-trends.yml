@@ -1,9 +1,9 @@
 name: Daily Emoji Trend Fetcher
 
 on:
-  schedule:
-    - cron: '0 8 * * *' # Runs every day at 8:00 AM UTC
-  workflow_dispatch: # Allows manual trigger button
+  # Daily schedule turned off: the "trends" were invented by Gemini, not measured.
+  # Run manually only if the page is rebuilt on real data.
+  workflow_dispatch:
 
 permissions:
   contents: write

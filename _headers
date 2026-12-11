@@ -1,0 +1,20 @@
+# Source files that are served because the repo root is deployed.
+# Keep them out of search results.
+/scripts/*
+  X-Robots-Tag: noindex
+/templates/*
+  X-Robots-Tag: noindex
+/emojis/*
+  X-Robots-Tag: noindex
+/generate%20emoji%20js%20files/*
+  X-Robots-Tag: noindex
+/sitemap%20generator/*
+  X-Robots-Tag: noindex
+/build-site.js
+  X-Robots-Tag: noindex
+/fetch-trends.js
+  X-Robots-Tag: noindex
+/package.json
+  X-Robots-Tag: noindex
+/data/*
+  X-Robots-Tag: noindex

@@ -1,80 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
-      <loc>https://smileymeaning.com/category/</loc>
-      <lastmod>2026-04-20</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>  
- <url>
-      <loc>https://smileymeaning.com/category/nature-and-animals/</loc>
-      <lastmod>2026-03-07</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-<url>
-      <loc>https://smileymeaning.com/category/anger/</loc>
-      <lastmod>2026-02-21</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/celebration/</loc>
-      <lastmod>2026-02-21</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/fear/</loc>
-      <lastmod>2026-02-21</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/hearts/</loc>
-      <lastmod>2026-02-24</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/joy/</loc>
-      <lastmod>2026-02-21</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/love/</loc>
-      <lastmod>2026-02-21</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/sadness/</loc>
-      <lastmod>2026-02-21</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/surprise/</loc>
-      <lastmod>2026-02-21</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
-    <url>
-      <loc>https://smileymeaning.com/category/thinking/</loc>
-      <lastmod>2026-03-08</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.7</priority>
-    </url>
-  
+    <loc>https://smileymeaning.com/category/anger/</loc>
+    <lastmod>2026-02-21</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/attitude/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/celebration/</loc>
+    <lastmod>2026-02-21</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/fear/</loc>
+    <lastmod>2026-02-21</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/flags/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/hand-gestures/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/joy/</loc>
+    <lastmod>2026-02-21</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/love/</loc>
+    <lastmod>2026-02-21</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/music/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/nature-and-animals/</loc>
+    <lastmod>2026-03-07</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/sick/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/technology-and-objects/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/thinking/</loc>
+    <lastmod>2026-03-08</lastmod>
+  </url>
+  <url>
+    <loc>https://smileymeaning.com/category/travel-and-places/</loc>
+    <lastmod>2026-12-11</lastmod>
+  </url>
 </urlset>
