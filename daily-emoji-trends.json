@@ -18,6 +18,12 @@
     "hasPage": true
   },
   {
+    "query": "face with tears of joy",
+    "value": "Evergreen",
+    "slug": "face-with-tears-of-joy",
+    "hasPage": true
+  },
+  {
     "query": "skull",
     "value": "Viral",
     "slug": "skull",
@@ -31,26 +37,20 @@
   },
   {
     "query": "pleading face",
-    "value": "Viral",
+    "value": "High",
     "slug": "pleading-face",
     "hasPage": true
   },
   {
+    "query": "shrugging",
+    "value": "Evergreen",
+    "slug": "shrugging",
+    "hasPage": false
+  },
+  {
     "query": "clown face",
-    "value": "High",
+    "value": "Viral",
     "slug": "clown-face",
-    "hasPage": true
-  },
-  {
-    "query": "folded hands",
-    "value": "Evergreen",
-    "slug": "folded-hands",
-    "hasPage": true
-  },
-  {
-    "query": "face with tears of joy",
-    "value": "Evergreen",
-    "slug": "face-with-tears-of-joy",
     "hasPage": true
   },
   {
@@ -60,44 +60,44 @@
     "hasPage": true
   },
   {
-    "query": "rolling on the floor laughing",
-    "value": "Evergreen",
-    "slug": "rolling-on-the-floor-laughing",
-    "hasPage": true
-  },
-  {
-    "query": "hot face",
-    "value": "Seasonal",
-    "slug": "hot-face",
-    "hasPage": true
-  },
-  {
-    "query": "sun",
-    "value": "Seasonal",
-    "slug": "sun",
-    "hasPage": true
-  },
-  {
-    "query": "beaming face with smiling eyes",
+    "query": "woozy face",
     "value": "High",
-    "slug": "beaming-face-with-smiling-eyes",
+    "slug": "woozy-face",
     "hasPage": true
   },
   {
-    "query": "clinking glasses",
+    "query": "smiling face with hearts",
     "value": "Seasonal",
-    "slug": "clinking-glasses",
+    "slug": "smiling-face-with-hearts",
     "hasPage": true
   },
   {
-    "query": "palm tree",
+    "query": "cherry blossom",
     "value": "Seasonal",
-    "slug": "palm-tree",
-    "hasPage": false
+    "slug": "cherry-blossom",
+    "hasPage": true
+  },
+  {
+    "query": "sunflower",
+    "value": "Seasonal",
+    "slug": "sunflower",
+    "hasPage": true
+  },
+  {
+    "query": "drooling face",
+    "value": "High",
+    "slug": "drooling-face",
+    "hasPage": true
+  },
+  {
+    "query": "party popper",
+    "value": "Evergreen",
+    "slug": "party-popper",
+    "hasPage": true
   },
   {
     "query": "hundred points",
-    "value": "High",
+    "value": "Evergreen",
     "slug": "hundred-points",
     "hasPage": true
   },
@@ -108,15 +108,15 @@
     "hasPage": true
   },
   {
-    "query": "shrugging",
-    "value": "High",
-    "slug": "shrugging",
-    "hasPage": false
+    "query": "folded hands",
+    "value": "Evergreen",
+    "slug": "folded-hands",
+    "hasPage": true
   },
   {
-    "query": "party popper",
-    "value": "Seasonal",
-    "slug": "party-popper",
+    "query": "smiling face with sunglasses",
+    "value": "High",
+    "slug": "smiling-face-with-sunglasses",
     "hasPage": true
   }
 ]
