@@ -1,5 +1,14 @@
 User-agent: *
 Allow: /
 
-# Sitemaps help Google find your content faster
+# Source files and generators, not pages
+Disallow: /scripts/
+Disallow: /templates/
+Disallow: /emojis/
+Disallow: /generate%20emoji%20js%20files/
+Disallow: /sitemap%20generator/
+Disallow: /build-site.js
+Disallow: /fetch-trends.js
+Disallow: /package.json
+
 Sitemap: https://smileymeaning.com/sitemap.xml

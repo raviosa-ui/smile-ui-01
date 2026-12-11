@@ -87,6 +87,7 @@ categories.forEach(categoryFolder => {
 
   // 4. Generate the HTML for each JSON file
 emojiFiles.forEach(file => {
+    if (process.env.ONLY && !process.env.ONLY.split(",").includes(file.replace(/\.json$/, ""))) return;
     const filePath = path.join(categoryPath, file);
     let e;
     try {
@@ -104,36 +105,36 @@ emojiFiles.forEach(file => {
     const canonical = `${SITE_URL}/emoji/${e.slug}/`;
 
     html = html
-      .replaceAll("{{PAGE_TITLE}}", title)
-      .replaceAll("{{META_DESCRIPTION}}", desc)
-      .replaceAll("{{OG_TITLE}}", title)
-      .replaceAll("{{OG_DESCRIPTION}}", desc)
-      .replaceAll("{{TWITTER_TITLE}}", title)
-      .replaceAll("{{TWITTER_DESCRIPTION}}", desc)
-      .replaceAll("{{CANONICAL_URL}}", canonical)
-      .replaceAll("{{EMOJI}}", e.emoji)
-      .replaceAll("{{EMOJI_NAME}}", e.name)
-      .replaceAll("{{CATEGORY}}", e.category)
-      .replaceAll("{{JSONLD_DESCRIPTION}}", desc)
-      .replace("{{H1}}", title)
-      .replace("{{INTRO_MEANING}}", `<p>${e.meaning}</p>`)
-      .replace("{{CHAT_EXAMPLES}}", buildChatExamples(e.chat_examples))
-      .replace("{{USAGE_EXAMPLES}}", buildUsageExamples(e.usage_examples))
+      .replaceAll("{{PAGE_TITLE}}", () => title)
+      .replaceAll("{{META_DESCRIPTION}}", () => desc)
+      .replaceAll("{{OG_TITLE}}", () => title)
+      .replaceAll("{{OG_DESCRIPTION}}", () => desc)
+      .replaceAll("{{TWITTER_TITLE}}", () => title)
+      .replaceAll("{{TWITTER_DESCRIPTION}}", () => desc)
+      .replaceAll("{{CANONICAL_URL}}", () => canonical)
+      .replaceAll("{{EMOJI}}", () => e.emoji)
+      .replaceAll("{{EMOJI_NAME}}", () => e.name)
+      .replaceAll("{{CATEGORY}}", () => String(e.category || "").toLowerCase().replace(/&/g, " ").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""))
+      .replaceAll("{{JSONLD_DESCRIPTION}}", () => desc)
+      .replace("{{H1}}", () => title)
+      .replace("{{INTRO_MEANING}}", () => `<p>${e.meaning}</p>`)
+      .replace("{{CHAT_EXAMPLES}}", () => buildChatExamples(e.chat_examples))
+      .replace("{{USAGE_EXAMPLES}}", () => buildUsageExamples(e.usage_examples))
       
       // All content pulled purely from the JSON arrays
-      .replace("{{DETAILED_MEANING}}", buildParagraphs(e.detailed_meaning))
-      .replace("{{REAL_LIFE_USAGE}}", buildParagraphs(e.real_life_usage))
-      .replace("{{TONE_IMPACT}}", buildParagraphs(e.tone_impact))
-      .replace("{{MISUSE}}", buildParagraphs(e.misuse))
-      .replace("{{PROFESSIONAL_VS_CASUAL}}", buildParagraphs(e.professional_vs_casual))
-      .replace("{{PLATFORM_DISCLAIMER}}", buildParagraphs(e.platform_appearance))
+      .replace("{{DETAILED_MEANING}}", () => buildParagraphs(e.detailed_meaning))
+      .replace("{{REAL_LIFE_USAGE}}", () => buildParagraphs(e.real_life_usage))
+      .replace("{{TONE_IMPACT}}", () => buildParagraphs(e.tone_impact))
+      .replace("{{MISUSE}}", () => buildParagraphs(e.misuse))
+      .replace("{{PROFESSIONAL_VS_CASUAL}}", () => buildParagraphs(e.professional_vs_casual))
+      .replace("{{PLATFORM_DISCLAIMER}}", () => buildParagraphs(e.platform_appearance))
 
-      .replace("{{FUN_FACT}}", e.fun_fact ? `<p>${e.fun_fact}</p>` : "")
-      .replace("{{FAQ}}", buildFAQSection(e.faqs))
-      .replace("{{WHEN_TO_USE}}", e.when_to_use || "")
-      .replace("{{WHEN_NOT_TO_USE}}", e.when_not_to_use || "")
-      .replace("{{UNICODE_INFO}}", buildUnicodeInfo(e))
-      .replace("{{RELATED_EMOJIS}}", buildRelated(e.related_emojis));
+      .replace("{{FUN_FACT}}", () => e.fun_fact ? `<p>${e.fun_fact}</p>` : "")
+      .replace("{{FAQ}}", () => buildFAQSection(e.faqs))
+      .replace("{{WHEN_TO_USE}}", () => e.when_to_use || "")
+      .replace("{{WHEN_NOT_TO_USE}}", () => e.when_not_to_use || "")
+      .replace("{{UNICODE_INFO}}", () => buildUnicodeInfo(e))
+      .replace("{{RELATED_EMOJIS}}", () => buildRelated(e.related_emojis));
 
     // 5. Save the generated HTML
     const outDir = path.join(outputBaseDir, e.slug);
@@ -145,3 +146,6 @@ emojiFiles.forEach(file => {
 });
 
 console.log(`✅ Success! Generated ${totalGenerated} total emoji pages.`);
+// Post-build SEO pass: noindex list, empty-section cleanup, meta descriptions,
+// /all-emojis/ links, homepage links and sitemaps. See scripts/seo-build.js.
+require("./scripts/seo-build.js");

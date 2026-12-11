@@ -20,9 +20,11 @@ body {
   color: var(--text-dark);      /* Changed from #111 */
   background: var(--vintage-bg); /* Changed from #fff to Cream */
   line-height: 1.6;
-  /* ADD THESE 3 LINES FOR SECURITY */
+}
+/* Stop accidental highlighting on buttons and nav only; page text stays copyable */
+.top-nav, .logo, .copy-emoji-btn, .btn, .btn-mix, .option-btn,
+.choice, .nav-arrow, .daily-btn, .share-btn, .level-card, .category-card {
   -webkit-user-select: none;
-  -ms-user-select: none;
   user-select: none;
 }
 h1, h2, h3, h4, .logo {
